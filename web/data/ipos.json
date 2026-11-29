@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-28T19:43:50+00:00",
+  "scrapedAt": "2026-11-29T06:28:33+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/11/2026/2026-27/0/all/0?search=&v=14-08",
@@ -51,7 +51,7 @@
         "value": 3.0,
         "percent": 3.03,
         "xLot": 3600.0,
-        "updatedOn": "28-Nov 23:37"
+        "updatedOn": "29-Nov 11:37"
       },
       "subscription": {
         "total": 0.8,
@@ -136,7 +136,7 @@
         "value": 3.5,
         "percent": 1.83,
         "xLot": 273.0,
-        "updatedOn": "28-Nov 23:37"
+        "updatedOn": "29-Nov 11:37"
       },
       "subscription": {
         "total": 1.49,
@@ -233,16 +233,16 @@
       "freshIssueCr": 600.0,
       "ofsCr": null,
       "dates": {
-        "open": "2027-03-08",
-        "close": null,
-        "allotment": null,
-        "listing": null
+        "open": "2026-12-04",
+        "close": "2026-12-08",
+        "allotment": "2026-12-09",
+        "listing": "2026-12-11"
       },
       "gmp": {
         "value": 0.0,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "28-Nov 5:55"
+        "updatedOn": "29-Nov 5:55"
       },
       "subscription": {
         "total": null,
@@ -297,7 +297,7 @@
         "value": 5.0,
         "percent": 5.56,
         "xLot": 8000.0,
-        "updatedOn": "28-Nov 23:37"
+        "updatedOn": "29-Nov 11:37"
       },
       "subscription": {
         "total": null,
@@ -352,7 +352,7 @@
         "value": 19.0,
         "percent": 29.23,
         "xLot": 4275.0,
-        "updatedOn": "28-Nov 23:37"
+        "updatedOn": "29-Nov 11:37"
       },
       "subscription": {
         "total": null,
@@ -407,7 +407,7 @@
         "value": 1.5,
         "percent": 1.35,
         "xLot": 202.5,
-        "updatedOn": "28-Nov 23:37"
+        "updatedOn": "29-Nov 11:37"
       },
       "subscription": {
         "total": null,
@@ -462,7 +462,7 @@
         "value": 24.0,
         "percent": 13.33,
         "xLot": 19200.0,
-        "updatedOn": "28-Nov 23:37"
+        "updatedOn": "29-Nov 11:37"
       },
       "subscription": {
         "total": null,
@@ -517,7 +517,7 @@
         "value": 30.0,
         "percent": 17.44,
         "xLot": 2610.0,
-        "updatedOn": "28-Nov 23:37"
+        "updatedOn": "29-Nov 11:37"
       },
       "subscription": {
         "total": null,
