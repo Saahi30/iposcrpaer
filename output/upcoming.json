@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-29T20:09:28+00:00",
+  "scrapedAt": "2026-11-30T07:09:06+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/11/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,11 +15,11 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 6,
+    "upcoming": 7,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 6
+    "total": 7
   },
   "ipos": [
     {
@@ -31,15 +31,15 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": null,
-        "max": null,
-        "display": null
+        "min": 450.0,
+        "max": 473.0,
+        "display": "₹450–473"
       },
-      "lotSize": null,
-      "issueSize": "₹0.0 Cr",
-      "issueSizeCr": 0.0,
+      "lotSize": 31,
+      "issueSize": "₹1112.60 Cr",
+      "issueSizeCr": 1112.6,
       "freshIssueCr": 600.0,
-      "ofsCr": null,
+      "ofsCr": 512.6,
       "dates": {
         "open": "2026-12-04",
         "close": "2026-12-08",
@@ -47,10 +47,10 @@
         "listing": "2026-12-11"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "29-Nov 5:55"
+        "value": 90.0,
+        "percent": 19.03,
+        "xLot": 2790.0,
+        "updatedOn": "30-Nov 12:02"
       },
       "subscription": {
         "total": null,
@@ -76,6 +76,61 @@
       "saleType": "Fresh capital cum OFS",
       "about": "Incorporated in 2008, Integris Medtech Ltd is a diversified India-based global medical products and laboratory solutions company. The company develops, manufactures, commercialises, and sells a broad portfolio of medical devices and solutions spanning cardiovascular devices, clinical diagnostics, and scientific laboratory solutions.\n\nIntegris Medtech operates manufacturing facilities in India, Germany, and the Netherlands, supplying products to more than 65 international markets across India, Eu",
       "registrar": "Kfin Technologies Ltd."
+    },
+    {
+      "slug": "encube-ethicals-ipo",
+      "ipoId": 3211,
+      "name": "Encube Ethicals",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 625.0,
+        "max": 657.0,
+        "display": "₹625–657"
+      },
+      "lotSize": 22,
+      "issueSize": "₹2830.79 Cr",
+      "issueSizeCr": 2830.79,
+      "freshIssueCr": null,
+      "ofsCr": 2830.79,
+      "dates": {
+        "open": "2026-12-03",
+        "close": "2026-12-07",
+        "allotment": "2026-12-08",
+        "listing": "2026-12-10"
+      },
+      "gmp": {
+        "value": 153.0,
+        "percent": 23.29,
+        "xLot": 3366.0,
+        "updatedOn": "30-Nov 12:02"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "JM Financial",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/encube-ethicals-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/encube-ethicals-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=encube-ethicals-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
+        "gmp": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/"
+      },
+      "gmpId": 2365,
+      "faceValue": "₹1 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "OFS only",
+      "about": "Incorporated on September 7, 1995 as Encube Ethicals Private Limited, Encube Ethicals Limited is a global pharmaceutical formulations company specialising in technically complex topical and transdermal dosage forms. Global Generics, Global Contract Development and Manufacturing Organisation (“Global CDMO”) and India Branded Formulations. The Company’s product portfolio includes a wide range of non-sterile topical formulations such as creams, lotions, gels, pastes, solutions, non-aerosol sprays, ",
+      "registrar": "MUFG Intime India Pvt.Ltd."
     },
     {
       "slug": "vishwas-refoils-consumer-ipo",
@@ -105,7 +160,7 @@
         "value": 3.0,
         "percent": 3.33,
         "xLot": 4800.0,
-        "updatedOn": "29-Nov 23:37"
+        "updatedOn": "30-Nov 12:02"
       },
       "subscription": {
         "total": null,
@@ -157,10 +212,10 @@
         "listing": "2026-12-09"
       },
       "gmp": {
-        "value": 19.0,
-        "percent": 29.23,
-        "xLot": 4275.0,
-        "updatedOn": "29-Nov 23:37"
+        "value": 17.0,
+        "percent": 26.15,
+        "xLot": 3825.0,
+        "updatedOn": "30-Nov 12:02"
       },
       "subscription": {
         "total": null,
@@ -215,7 +270,7 @@
         "value": 1.5,
         "percent": 1.35,
         "xLot": 202.5,
-        "updatedOn": "29-Nov 23:37"
+        "updatedOn": "30-Nov 12:02"
       },
       "subscription": {
         "total": null,
@@ -267,10 +322,10 @@
         "listing": "2026-12-08"
       },
       "gmp": {
-        "value": 24.0,
-        "percent": 13.33,
-        "xLot": 19200.0,
-        "updatedOn": "29-Nov 23:37"
+        "value": 20.0,
+        "percent": 11.11,
+        "xLot": 16000.0,
+        "updatedOn": "30-Nov 12:02"
       },
       "subscription": {
         "total": null,
@@ -322,10 +377,10 @@
         "listing": "2026-12-08"
       },
       "gmp": {
-        "value": 30.0,
-        "percent": 17.44,
-        "xLot": 2610.0,
-        "updatedOn": "29-Nov 23:37"
+        "value": 26.0,
+        "percent": 15.12,
+        "xLot": 2262.0,
+        "updatedOn": "30-Nov 12:02"
       },
       "subscription": {
         "total": null,

@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-29T20:09:28+00:00",
+  "scrapedAt": "2026-11-30T07:09:06+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/11/2026/2026-27/0/all/0?search=&v=14-08",
@@ -50,10 +50,10 @@
         "value": 1.0,
         "percent": 1.01,
         "xLot": 1200.0,
-        "updatedOn": "29-Nov 23:37"
+        "updatedOn": "30-Nov 12:02"
       },
       "subscription": {
-        "total": 0.8,
+        "total": 0.89,
         "byCategory": [
           {
             "Category": "Market Maker",
@@ -64,24 +64,24 @@
           },
           {
             "Category": "NII***",
-            "Subscription (x)": "0.59",
+            "Subscription (x)": "0.56",
             "Shares Offered*": "17,11,200",
-            "Shares bid for": "10,15,200",
-            "Total Amt* (₹ Cr.)": "10.05"
+            "Shares bid for": "9,56,400",
+            "Total Amt* (₹ Cr.)": "9.47"
           },
           {
             "Category": "Individual Investors",
-            "Subscription (x)": "1.00",
+            "Subscription (x)": "1.23",
             "Shares Offered*": "17,08,800",
-            "Shares bid for": "17,06,400",
-            "Total Amt* (₹ Cr.)": "16.89"
+            "Shares bid for": "20,97,600",
+            "Total Amt* (₹ Cr.)": "20.77"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.80",
+            "Subscription (x)": "0.89",
             "Shares Offered*": "34,20,000",
-            "Shares bid for": "27,21,600",
-            "Total Amt* (₹ Cr.)": "26.94"
+            "Shares bid for": "30,54,000",
+            "Total Amt* (₹ Cr.)": "30.23"
           }
         ],
         "applications": null
@@ -132,13 +132,13 @@
         "listing": "2026-12-03"
       },
       "gmp": {
-        "value": 3.5,
-        "percent": 1.83,
-        "xLot": 273.0,
-        "updatedOn": "29-Nov 23:37"
+        "value": 2.5,
+        "percent": 1.31,
+        "xLot": 195.0,
+        "updatedOn": "30-Nov 12:02"
       },
       "subscription": {
-        "total": 1.49,
+        "total": 1.92,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -156,38 +156,38 @@
           },
           {
             "Category": "NII",
-            "Subscription (x)": "0.74",
+            "Subscription (x)": "1.35",
             "Shares Offered*": "28,33,161",
-            "Shares bid for": "20,97,342",
-            "Total Amt* (₹ Cr.)": "40.059"
+            "Shares bid for": "38,12,016",
+            "Total Amt* (₹ Cr.)": "72.810"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "0.61",
+            "Subscription (x)": "1.25",
             "Shares Offered*": "18,88,774",
-            "Shares bid for": "11,51,358",
-            "Total Amt* (₹ Cr.)": "21.991"
+            "Shares bid for": "23,56,458",
+            "Total Amt* (₹ Cr.)": "45.008"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "1.00",
+            "Subscription (x)": "1.54",
             "Shares Offered*": "9,44,387",
-            "Shares bid for": "9,45,984",
-            "Total Amt* (₹ Cr.)": "18.068"
+            "Shares bid for": "14,55,558",
+            "Total Amt* (₹ Cr.)": "27.801"
           },
           {
             "Category": "Retail",
-            "Subscription (x)": "4.09",
+            "Subscription (x)": "5.56",
             "Shares Offered*": "18,88,774",
-            "Shares bid for": "77,27,070",
-            "Total Amt* (₹ Cr.)": "147.587"
+            "Shares bid for": "1,05,09,330",
+            "Total Amt* (₹ Cr.)": "200.728"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "1.49",
+            "Subscription (x)": "1.92",
             "Shares Offered*": "1,03,88,256",
-            "Shares bid for": "1,54,91,814",
-            "Total Amt* (₹ Cr.)": "295.894"
+            "Shares bid for": "1,99,88,748",
+            "Total Amt* (₹ Cr.)": "381.785"
           }
         ],
         "applications": null
