@@ -1,9 +1,9 @@
 {
-  "scrapedAt": "2026-11-30T07:09:06+00:00",
+  "scrapedAt": "2026-12-01T01:29:00+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
-    "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/11/2026/2026-27/0/all/0?search=&v=14-08",
-    "gmp": "https://webnodejs.investorgain.com/cloud/v2/report/data-read/331/1/11/2026/2026-27/0/all?search="
+    "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
+    "gmp": "https://webnodejs.investorgain.com/cloud/v2/report/data-read/331/1/12/2026/2026-27/0/all?search="
   },
   "filters": {
     "status": [
@@ -22,6 +22,61 @@
     "total": 7
   },
   "ipos": [
+    {
+      "slug": "shreyas-fabtech-ipo",
+      "ipoId": 2466,
+      "name": "Shreyas Fabtech",
+      "type": "sme",
+      "status": "upcoming",
+      "exchange": "NSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "-",
+      "issueSizeCr": 0.0,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-07",
+        "close": "2026-12-09",
+        "allotment": "2026-12-10",
+        "listing": "2026-12-14"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "1-Dec 5:55"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Gretex Corporate",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/shreyas-fabtech-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/shreyas-fabtech-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=shreyas-fabtech-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/",
+        "gmp": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/"
+      },
+      "gmpId": 1797,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated in 2022, Shreyas Fabtech is an engineering company that manufactures precision-engineered metal components across industrial and infrastructure applications. Its product offerings include Hot Dip Galvanized components, Sub-assemblies components, Aluminium Extrusion Parts, Structural Fabrication parts, Deep Draw Components for Pneumatic Actuators and Panel Mounting Bracket. It also supplies fabricated parts and press parts like Telecommunication parts, diesel engine parts, diesel eng",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
     {
       "slug": "integris-medtech-ipo",
       "ipoId": 2774,
@@ -47,10 +102,10 @@
         "listing": "2026-12-11"
       },
       "gmp": {
-        "value": 90.0,
-        "percent": 19.03,
-        "xLot": 2790.0,
-        "updatedOn": "30-Nov 12:02"
+        "value": 45.0,
+        "percent": 9.51,
+        "xLot": 1395.0,
+        "updatedOn": "1-Dec 6:37"
       },
       "subscription": {
         "total": null,
@@ -78,6 +133,61 @@
       "registrar": "Kfin Technologies Ltd."
     },
     {
+      "slug": "tmc-transformers-india-ipo",
+      "ipoId": 3177,
+      "name": "Tmc Transformers (India)",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 0.0,
+        "max": 0.0,
+        "display": "₹0"
+      },
+      "lotSize": null,
+      "issueSize": "₹550.00 Cr",
+      "issueSizeCr": 550.0,
+      "freshIssueCr": 550.0,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-04",
+        "close": "2026-12-08",
+        "allotment": "2026-12-09",
+        "listing": "2026-12-11"
+      },
+      "gmp": {
+        "value": 80.0,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "1-Dec 6:37"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Anand Rathi Advisors",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/tmc-transformers-india-ltd-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/tmc-transformers-india-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=tmc-transformers-india-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
+        "gmp": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/"
+      },
+      "gmpId": 2332,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated in February 2009, TMC Transformers (India) Limited is an established transformer manufacturer in India, engaged in designing, manufacturing, and supplying a wide range of power and distribution transformers across multiple voltage classes. The company manufactures oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV, catering to industries such as railways, renewable energy, metro, power utilities, in",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
       "slug": "encube-ethicals-ipo",
       "ipoId": 3211,
       "name": "Encube Ethicals",
@@ -102,10 +212,10 @@
         "listing": "2026-12-10"
       },
       "gmp": {
-        "value": 153.0,
-        "percent": 23.29,
-        "xLot": 3366.0,
-        "updatedOn": "30-Nov 12:02"
+        "value": 166.0,
+        "percent": 25.27,
+        "xLot": 3652.0,
+        "updatedOn": "1-Dec 6:37"
       },
       "subscription": {
         "total": null,
@@ -160,7 +270,7 @@
         "value": 3.0,
         "percent": 3.33,
         "xLot": 4800.0,
-        "updatedOn": "30-Nov 12:02"
+        "updatedOn": "1-Dec 6:37"
       },
       "subscription": {
         "total": null,
@@ -212,10 +322,10 @@
         "listing": "2026-12-09"
       },
       "gmp": {
-        "value": 17.0,
-        "percent": 26.15,
-        "xLot": 3825.0,
-        "updatedOn": "30-Nov 12:02"
+        "value": 17.5,
+        "percent": 26.92,
+        "xLot": 3937.5,
+        "updatedOn": "1-Dec 6:37"
       },
       "subscription": {
         "total": null,
@@ -267,10 +377,10 @@
         "listing": "2026-12-09"
       },
       "gmp": {
-        "value": 1.5,
-        "percent": 1.35,
-        "xLot": 202.5,
-        "updatedOn": "30-Nov 12:02"
+        "value": 2.0,
+        "percent": 1.8,
+        "xLot": 270.0,
+        "updatedOn": "1-Dec 6:37"
       },
       "subscription": {
         "total": null,
@@ -296,116 +406,6 @@
       "saleType": "Fresh capital cum OFS",
       "about": "Incorporated in November 2016, Swara Baby Products Limited is a specialized contract manufacturer of disposable consumer hygiene products, offering a diversified portfolio across baby care, adult incontinence, and feminine hygiene categories. The company manufactures baby pant and tape-style diapers, adult diapers, sanitary napkins, panty liners, and related hygiene products for leading brands, while also marketing its own consumer brands, \"Cuddles\" (baby diapers) and \"Shields\" (adult diapers) t",
       "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "a-j-packaging-ipo",
-      "ipoId": 2978,
-      "name": "A J Packaging",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "NSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 175.0,
-        "max": 180.0,
-        "display": "₹175–180"
-      },
-      "lotSize": 800,
-      "issueSize": "₹54.00 Cr",
-      "issueSizeCr": 54.0,
-      "freshIssueCr": 46.79,
-      "ofsCr": 4.5,
-      "dates": {
-        "open": "2026-12-01",
-        "close": "2026-12-03",
-        "allotment": "2026-12-04",
-        "listing": "2026-12-08"
-      },
-      "gmp": {
-        "value": 20.0,
-        "percent": 11.11,
-        "xLot": 16000.0,
-        "updatedOn": "30-Nov 12:02"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "D&A Financial",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/aj-packaging-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/a-j-packaging-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=a-j-packaging-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/",
-        "gmp": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/"
-      },
-      "gmpId": 2247,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in 1995, A J packaging specializes in manufacturing a diverse range of metal tin cans in multiple shapes such as oval, rectangular, and round, with capacities ranging from 50 grams to 500 grams and 50 ml to 5000 ml. The company offers an extensive product portfolio that includes printed, lacquered, embossed, uniquely shaped, and fully customizable metal cans. These products are designed to meet the packaging requirements of various solid, powdered, and liquid goods. The company oper",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "matangi-rubber-ipo",
-      "ipoId": 3136,
-      "name": "Matangi Rubber",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 163.0,
-        "max": 172.0,
-        "display": "₹163–172"
-      },
-      "lotSize": 87,
-      "issueSize": "₹125.16 Cr",
-      "issueSizeCr": 125.16,
-      "freshIssueCr": 99.1,
-      "ofsCr": 26.06,
-      "dates": {
-        "open": "2026-12-01",
-        "close": "2026-12-03",
-        "allotment": "2026-12-04",
-        "listing": "2026-12-08"
-      },
-      "gmp": {
-        "value": 26.0,
-        "percent": 15.12,
-        "xLot": 2262.0,
-        "updatedOn": "30-Nov 12:02"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Sarthi Capital Advisors",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/matangi-rubber-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/matangi-rubber-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=matangi-rubber-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/",
-        "gmp": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/"
-      },
-      "gmpId": 2290,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated on June 23, 2004 , Matangi Rubber Limited is engaged in the manufacturing of tyres, tyre flaps, tyre tubes and rubber compounds. It primarily caters to the two-wheeler and three-wheeler tyre segments, while its tyre flaps and tubes are used in commercial vehicles such as trucks, buses and heavy utility vehicles. The Company operates through three business models: manufacturing and selling, contract manufacturing and job work services. Under its manufacturing and selling model, it ma",
-      "registrar": "Bigshare Services Pvt.Ltd."
     }
   ]
 }

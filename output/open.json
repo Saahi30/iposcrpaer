@@ -1,9 +1,9 @@
 {
-  "scrapedAt": "2026-11-30T07:09:06+00:00",
+  "scrapedAt": "2026-12-01T01:29:00+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
-    "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/11/2026/2026-27/0/all/0?search=&v=14-08",
-    "gmp": "https://webnodejs.investorgain.com/cloud/v2/report/data-read/331/1/11/2026/2026-27/0/all?search="
+    "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
+    "gmp": "https://webnodejs.investorgain.com/cloud/v2/report/data-read/331/1/12/2026/2026-27/0/all?search="
   },
   "filters": {
     "status": [
@@ -14,14 +14,124 @@
     "limit": null
   },
   "summary": {
-    "open": 2,
+    "open": 3,
     "upcoming": 0,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 2
+    "total": 3
   },
   "ipos": [
+    {
+      "slug": "a-j-packaging-ipo",
+      "ipoId": 2978,
+      "name": "A J Packaging",
+      "type": "sme",
+      "status": "open",
+      "exchange": "NSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 175.0,
+        "max": 180.0,
+        "display": "₹175–180"
+      },
+      "lotSize": 800,
+      "issueSize": "₹54.00 Cr",
+      "issueSizeCr": 54.0,
+      "freshIssueCr": 46.79,
+      "ofsCr": 4.5,
+      "dates": {
+        "open": "2026-12-01",
+        "close": "2026-12-03",
+        "allotment": "2026-12-04",
+        "listing": "2026-12-08"
+      },
+      "gmp": {
+        "value": 26.0,
+        "percent": 14.44,
+        "xLot": 20800.0,
+        "updatedOn": "1-Dec 6:37"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "D&A Financial",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/aj-packaging-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/a-j-packaging-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=a-j-packaging-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/",
+        "gmp": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/"
+      },
+      "gmpId": 2247,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in 1995, A J packaging specializes in manufacturing a diverse range of metal tin cans in multiple shapes such as oval, rectangular, and round, with capacities ranging from 50 grams to 500 grams and 50 ml to 5000 ml. The company offers an extensive product portfolio that includes printed, lacquered, embossed, uniquely shaped, and fully customizable metal cans. These products are designed to meet the packaging requirements of various solid, powdered, and liquid goods. The company oper",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "matangi-rubber-ipo",
+      "ipoId": 3136,
+      "name": "Matangi Rubber",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 163.0,
+        "max": 172.0,
+        "display": "₹163–172"
+      },
+      "lotSize": 87,
+      "issueSize": "₹125.16 Cr",
+      "issueSizeCr": 125.16,
+      "freshIssueCr": 99.1,
+      "ofsCr": 26.06,
+      "dates": {
+        "open": "2026-12-01",
+        "close": "2026-12-03",
+        "allotment": "2026-12-04",
+        "listing": "2026-12-08"
+      },
+      "gmp": {
+        "value": 34.0,
+        "percent": 19.77,
+        "xLot": 2958.0,
+        "updatedOn": "1-Dec 6:37"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Sarthi Capital Advisors",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/matangi-rubber-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/matangi-rubber-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=matangi-rubber-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/",
+        "gmp": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/"
+      },
+      "gmpId": 2290,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated on June 23, 2004 , Matangi Rubber Limited is engaged in the manufacturing of tyres, tyre flaps, tyre tubes and rubber compounds. It primarily caters to the two-wheeler and three-wheeler tyre segments, while its tyre flaps and tubes are used in commercial vehicles such as trucks, buses and heavy utility vehicles. The Company operates through three business models: manufacturing and selling, contract manufacturing and job work services. Under its manufacturing and selling model, it ma",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
     {
       "slug": "airpro-technology-ipo",
       "ipoId": 3161,
@@ -47,13 +157,13 @@
         "listing": "2026-12-04"
       },
       "gmp": {
-        "value": 1.0,
-        "percent": 1.01,
-        "xLot": 1200.0,
-        "updatedOn": "30-Nov 12:02"
+        "value": 3.0,
+        "percent": 3.03,
+        "xLot": 3600.0,
+        "updatedOn": "1-Dec 6:37"
       },
       "subscription": {
-        "total": 0.89,
+        "total": 1.04,
         "byCategory": [
           {
             "Category": "Market Maker",
@@ -64,24 +174,24 @@
           },
           {
             "Category": "NII***",
-            "Subscription (x)": "0.56",
+            "Subscription (x)": "0.60",
             "Shares Offered*": "17,11,200",
-            "Shares bid for": "9,56,400",
-            "Total Amt* (₹ Cr.)": "9.47"
+            "Shares bid for": "10,33,200",
+            "Total Amt* (₹ Cr.)": "10.23"
           },
           {
             "Category": "Individual Investors",
-            "Subscription (x)": "1.23",
+            "Subscription (x)": "1.47",
             "Shares Offered*": "17,08,800",
-            "Shares bid for": "20,97,600",
-            "Total Amt* (₹ Cr.)": "20.77"
+            "Shares bid for": "25,10,400",
+            "Total Amt* (₹ Cr.)": "24.85"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.89",
+            "Subscription (x)": "1.04",
             "Shares Offered*": "34,20,000",
-            "Shares bid for": "30,54,000",
-            "Total Amt* (₹ Cr.)": "30.23"
+            "Shares bid for": "35,43,600",
+            "Total Amt* (₹ Cr.)": "35.08"
           }
         ],
         "applications": null
@@ -105,112 +215,6 @@
       "issueType": "Fixed Price IPO",
       "saleType": "Fresh capital cum OFS",
       "about": "Incorporated on February 17, 2014, Airpro Technology India Limited is a technology-driven company engaged in the design, assembly, distribution and servicing of wired and wireless networking products and solutions. The Company operates as a brand owner, providing networking solutions for enterprises and institutions to establish and manage reliable, scalable and cost-effective connectivity infrastructure. The Company offers a range of networking products, including wireless access points, WLAN c",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "foodlink-fb-ipo",
-      "ipoId": 2493,
-      "name": "Foodlink F&B Holdings",
-      "type": "mainboard",
-      "status": "open",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 181.0,
-        "max": 191.0,
-        "display": "₹181–191"
-      },
-      "lotSize": 78,
-      "issueSize": "₹360.76 Cr",
-      "issueSizeCr": 360.76,
-      "freshIssueCr": 192.0,
-      "ofsCr": 168.76,
-      "dates": {
-        "open": "2026-11-26",
-        "close": "2026-11-30",
-        "allotment": "2026-12-01",
-        "listing": "2026-12-03"
-      },
-      "gmp": {
-        "value": 2.5,
-        "percent": 1.31,
-        "xLot": 195.0,
-        "updatedOn": "30-Nov 12:02"
-      },
-      "subscription": {
-        "total": 1.92,
-        "byCategory": [
-          {
-            "Category": "Anchor",
-            "Subscription (x)": "1",
-            "Shares Offered*": "84,99,483",
-            "Shares bid for": "84,99,483",
-            "Total Amt* (₹ Cr.)": "162.340"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "1.00",
-            "Shares Offered*": "56,66,321",
-            "Shares bid for": "56,67,402",
-            "Total Amt* (₹ Cr.)": "108.247"
-          },
-          {
-            "Category": "NII",
-            "Subscription (x)": "1.35",
-            "Shares Offered*": "28,33,161",
-            "Shares bid for": "38,12,016",
-            "Total Amt* (₹ Cr.)": "72.810"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "1.25",
-            "Shares Offered*": "18,88,774",
-            "Shares bid for": "23,56,458",
-            "Total Amt* (₹ Cr.)": "45.008"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "1.54",
-            "Shares Offered*": "9,44,387",
-            "Shares bid for": "14,55,558",
-            "Total Amt* (₹ Cr.)": "27.801"
-          },
-          {
-            "Category": "Retail",
-            "Subscription (x)": "5.56",
-            "Shares Offered*": "18,88,774",
-            "Shares bid for": "1,05,09,330",
-            "Total Amt* (₹ Cr.)": "200.728"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "1.92",
-            "Shares Offered*": "1,03,88,256",
-            "Shares bid for": "1,99,88,748",
-            "Total Amt* (₹ Cr.)": "381.785"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "Equirus Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/foodlink-fb-india-ltd-logo.jpeg",
-      "hasDetail": true,
-      "detailPath": "details/foodlink-fb-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=foodlink-fb-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/foodlink-fb-ipo/2493/",
-        "gmp": "https://www.investorgain.com/gmp/foodlink-fb-ipo/1810/"
-      },
-      "gmpId": 1810,
-      "faceValue": "₹2 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in 2003, Foodlink F&B Holdings (India) Ltd. is a food and beverage services company engaged in providing premium catering services and operating casual dining restaurants and cloud kitchens. Headquartered in Mumbai, Foodlink caters to weddings, social celebrations, corporate events and other large-scale gatherings. Its restaurant portfolio includes brands such as China Bistro, India Bistro, Glocal and Art of Dum. The company also operates through its international subsidiary in the ",
       "registrar": "MUFG Intime India Pvt.Ltd."
     }
   ]
