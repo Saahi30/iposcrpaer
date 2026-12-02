@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-01T01:29:00+00:00",
+  "scrapedAt": "2026-12-02T01:42:23+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,14 +15,124 @@
     "limit": null
   },
   "summary": {
-    "open": 3,
-    "upcoming": 7,
+    "open": 4,
+    "upcoming": 8,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 10
+    "total": 12
   },
   "ipos": [
+    {
+      "slug": "monomark-engineering-ipo",
+      "ipoId": 2972,
+      "name": "Monomark Engineering",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 60.0,
+        "max": 65.0,
+        "display": "₹60–65"
+      },
+      "lotSize": 225,
+      "issueSize": "₹175.50 Cr",
+      "issueSizeCr": 175.5,
+      "freshIssueCr": 175.5,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-02",
+        "close": "2026-12-04",
+        "allotment": "2026-12-07",
+        "listing": "2026-12-09"
+      },
+      "gmp": {
+        "value": 15.0,
+        "percent": 23.08,
+        "xLot": 3375.0,
+        "updatedOn": "2-Dec 6:37"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Holani Consultants",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/monomark-engineering-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/monomark-engineering-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=monomark-engineering-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
+        "gmp": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/"
+      },
+      "gmpId": 2232,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated on September 29, 2005, Monomark Engineering (India) Limited is engaged in providing Industrial Operations and Maintenance (“O&M”) services, Metal Fabrication solutions and Industrial Project Execution services to industrial clients across sectors such as metals, cement, ports and engineering/OEMs. The Company’s business is organised into three segments: Industrial O&M Services, Metal Fabrication Solutions and Industrial Project Execution Services. Its O&M services include production",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
+      "slug": "swara-baby-products-ipo",
+      "ipoId": 3186,
+      "name": "Swara Baby Products",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 105.0,
+        "max": 111.0,
+        "display": "₹105–111"
+      },
+      "lotSize": 135,
+      "issueSize": "₹799.88 Cr",
+      "issueSizeCr": 799.88,
+      "freshIssueCr": 499.88,
+      "ofsCr": 300.0,
+      "dates": {
+        "open": "2026-12-02",
+        "close": "2026-12-04",
+        "allotment": "2026-12-07",
+        "listing": "2026-12-09"
+      },
+      "gmp": {
+        "value": 1.0,
+        "percent": 0.9,
+        "xLot": 135.0,
+        "updatedOn": "2-Dec 6:37"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "JM Financial",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/main-swara-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/swara-baby-products-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=swara-baby-products-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
+        "gmp": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/"
+      },
+      "gmpId": 2340,
+      "faceValue": "₹2 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in November 2016, Swara Baby Products Limited is a specialized contract manufacturer of disposable consumer hygiene products, offering a diversified portfolio across baby care, adult incontinence, and feminine hygiene categories. The company manufactures baby pant and tape-style diapers, adult diapers, sanitary napkins, panty liners, and related hygiene products for leading brands, while also marketing its own consumer brands, \"Cuddles\" (baby diapers) and \"Shields\" (adult diapers) t",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
     {
       "slug": "a-j-packaging-ipo",
       "ipoId": 2978,
@@ -51,11 +161,69 @@
         "value": 26.0,
         "percent": 14.44,
         "xLot": 20800.0,
-        "updatedOn": "1-Dec 6:37"
+        "updatedOn": "2-Dec 6:37"
       },
       "subscription": {
-        "total": null,
-        "byCategory": []
+        "total": 5.02,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "8,40,000",
+            "Shares bid for": "8,40,000",
+            "Total Amt* (₹ Cr.)": "15.120"
+          },
+          {
+            "Category": "Market Maker",
+            "Subscription (x)": "1",
+            "Shares Offered*": "1,50,400",
+            "Shares bid for": "1,50,400",
+            "Total Amt* (₹ Cr.)": "2.707"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "11.65",
+            "Shares Offered*": "5,66,400",
+            "Shares bid for": "65,98,400",
+            "Total Amt* (₹ Cr.)": "118.771"
+          },
+          {
+            "Category": "NII***",
+            "Subscription (x)": "2.01",
+            "Shares Offered*": "4,32,000",
+            "Shares bid for": "8,69,600",
+            "Total Amt* (₹ Cr.)": "15.653"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "2.28",
+            "Shares Offered*": "2,88,000",
+            "Shares bid for": "6,55,200",
+            "Total Amt* (₹ Cr.)": "11.794"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "1.49",
+            "Shares Offered*": "1,44,000",
+            "Shares bid for": "2,14,400",
+            "Total Amt* (₹ Cr.)": "3.859"
+          },
+          {
+            "Category": "Individual Investors",
+            "Subscription (x)": "2.59",
+            "Shares Offered*": "10,11,200",
+            "Shares bid for": "26,14,400",
+            "Total Amt* (₹ Cr.)": "47.059"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "5.02",
+            "Shares Offered*": "20,09,600",
+            "Shares bid for": "1,00,82,400",
+            "Total Amt* (₹ Cr.)": "181.483"
+          }
+        ],
+        "applications": null
       },
       "leadManager": "D&A Financial",
       "symbols": {
@@ -106,11 +274,62 @@
         "value": 34.0,
         "percent": 19.77,
         "xLot": 2958.0,
-        "updatedOn": "1-Dec 6:37"
+        "updatedOn": "2-Dec 6:37"
       },
       "subscription": {
-        "total": null,
-        "byCategory": []
+        "total": 9.68,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "21,83,090",
+            "Shares bid for": "21,83,090",
+            "Total Amt* (₹ Cr.)": "37.549"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "10.52",
+            "Shares Offered*": "14,55,401",
+            "Shares bid for": "1,53,06,345",
+            "Total Amt* (₹ Cr.)": "263.269"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "11.42",
+            "Shares Offered*": "10,91,547",
+            "Shares bid for": "1,24,61,619",
+            "Total Amt* (₹ Cr.)": "214.340"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "10.07",
+            "Shares Offered*": "7,27,698",
+            "Shares bid for": "73,26,705",
+            "Total Amt* (₹ Cr.)": "126.019"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "14.11",
+            "Shares Offered*": "3,63,849",
+            "Shares bid for": "51,34,914",
+            "Total Amt* (₹ Cr.)": "88.321"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "8.47",
+            "Shares Offered*": "25,46,943",
+            "Shares bid for": "2,15,60,601",
+            "Total Amt* (₹ Cr.)": "370.842"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "9.68",
+            "Shares Offered*": "50,93,891",
+            "Shares bid for": "4,93,28,565",
+            "Total Amt* (₹ Cr.)": "848.451"
+          }
+        ],
+        "applications": null
       },
       "leadManager": "Sarthi Capital Advisors",
       "symbols": {
@@ -134,91 +353,6 @@
       "registrar": "Bigshare Services Pvt.Ltd."
     },
     {
-      "slug": "airpro-technology-ipo",
-      "ipoId": 3161,
-      "name": "Airpro Technology",
-      "type": "sme",
-      "status": "open",
-      "exchange": "NSE SME",
-      "pricingMethod": "Fixed Price",
-      "priceBand": {
-        "min": 99.0,
-        "max": 99.0,
-        "display": "₹99"
-      },
-      "lotSize": 1200,
-      "issueSize": "₹35.64 Cr",
-      "issueSizeCr": 35.64,
-      "freshIssueCr": 27.13,
-      "ofsCr": 6.73,
-      "dates": {
-        "open": "2026-11-27",
-        "close": "2026-12-01",
-        "allotment": "2026-12-02",
-        "listing": "2026-12-04"
-      },
-      "gmp": {
-        "value": 3.0,
-        "percent": 3.03,
-        "xLot": 3600.0,
-        "updatedOn": "1-Dec 6:37"
-      },
-      "subscription": {
-        "total": 1.04,
-        "byCategory": [
-          {
-            "Category": "Market Maker",
-            "Subscription (x)": "1",
-            "Shares Offered*": "1,80,000",
-            "Shares bid for": "1,80,000",
-            "Total Amt* (₹ Cr.)": "1.78"
-          },
-          {
-            "Category": "NII***",
-            "Subscription (x)": "0.60",
-            "Shares Offered*": "17,11,200",
-            "Shares bid for": "10,33,200",
-            "Total Amt* (₹ Cr.)": "10.23"
-          },
-          {
-            "Category": "Individual Investors",
-            "Subscription (x)": "1.47",
-            "Shares Offered*": "17,08,800",
-            "Shares bid for": "25,10,400",
-            "Total Amt* (₹ Cr.)": "24.85"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "1.04",
-            "Shares Offered*": "34,20,000",
-            "Shares bid for": "35,43,600",
-            "Total Amt* (₹ Cr.)": "35.08"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "Horizon Management",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/airpro-ipo-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/airpro-technology-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=airpro-technology-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/airpro-technology-ipo/3161/",
-        "gmp": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/"
-      },
-      "gmpId": 2316,
-      "faceValue": "₹10 per share",
-      "issueType": "Fixed Price IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated on February 17, 2014, Airpro Technology India Limited is a technology-driven company engaged in the design, assembly, distribution and servicing of wired and wireless networking products and solutions. The Company operates as a brand owner, providing networking solutions for enterprises and institutions to establish and manage reliable, scalable and cost-effective connectivity infrastructure. The Company offers a range of networking products, including wireless access points, WLAN c",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
       "slug": "shreyas-fabtech-ipo",
       "ipoId": 2466,
       "name": "Shreyas Fabtech",
@@ -227,14 +361,14 @@
       "exchange": "NSE SME",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": null,
-        "max": null,
-        "display": null
+        "min": 66.0,
+        "max": 70.0,
+        "display": "₹66–70"
       },
-      "lotSize": null,
-      "issueSize": "-",
-      "issueSizeCr": 0.0,
-      "freshIssueCr": null,
+      "lotSize": 2000,
+      "issueSize": "₹40.40 Cr",
+      "issueSizeCr": 40.4,
+      "freshIssueCr": 38.37,
       "ofsCr": null,
       "dates": {
         "open": "2026-12-07",
@@ -245,8 +379,8 @@
       "gmp": {
         "value": 0.0,
         "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "1-Dec 5:55"
+        "xLot": 0.0,
+        "updatedOn": "2-Dec 6:34"
       },
       "subscription": {
         "total": null,
@@ -274,6 +408,61 @@
       "registrar": "MUFG Intime India Pvt.Ltd."
     },
     {
+      "slug": "gujarat-victory-forging-ipo",
+      "ipoId": 2975,
+      "name": "Gujarat Victory Forging",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "-",
+      "issueSizeCr": 0.0,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-07",
+        "close": "2026-12-09",
+        "allotment": "2026-12-10",
+        "listing": "2026-12-14"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "2-Dec 5:55"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Monarch Networth Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/gvfl-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/gujarat-victory-forging-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=gujarat-victory-forging-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
+        "gmp": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/"
+      },
+      "gmpId": 2237,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in September 1990, Gujarat Victory Forgings Limited manufactures non-ferrous metal products through the processing and recycling of metal scrap.\n\nThe company's product portfolio includes high-purity copper cathodes (99.96%- 99.99% copper) and copper-related products, such as tubes, pipes, ingots, busbars, rods, and master alloys (copper arsenic, phosphorus, nickel, chromium zirconium, and silicon alloys). These products are used in various industries, including power infrastructure,",
+      "registrar": "Kfin Technologies Ltd."
+    },
+    {
       "slug": "integris-medtech-ipo",
       "ipoId": 2774,
       "name": "Integris Medtech",
@@ -298,10 +487,10 @@
         "listing": "2026-12-11"
       },
       "gmp": {
-        "value": 45.0,
-        "percent": 9.51,
-        "xLot": 1395.0,
-        "updatedOn": "1-Dec 6:37"
+        "value": 22.0,
+        "percent": 4.65,
+        "xLot": 682.0,
+        "updatedOn": "2-Dec 6:37"
       },
       "subscription": {
         "total": null,
@@ -329,6 +518,61 @@
       "registrar": "Kfin Technologies Ltd."
     },
     {
+      "slug": "travelstack-tech-ipo",
+      "ipoId": 2811,
+      "name": "Travelstack Tech",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 166.0,
+        "max": 175.0,
+        "display": "₹166–175"
+      },
+      "lotSize": 85,
+      "issueSize": "₹662.65 Cr",
+      "issueSizeCr": 662.65,
+      "freshIssueCr": 200.0,
+      "ofsCr": 462.65,
+      "dates": {
+        "open": "2026-12-04",
+        "close": "2026-12-08",
+        "allotment": "2026-12-09",
+        "listing": "2026-12-11"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "2-Dec 6:34"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Motilal Oswal Investment",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/travelplus-ipo-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/travelstack-tech-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=travelstack-tech-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
+        "gmp": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/"
+      },
+      "gmpId": 2065,
+      "faceValue": "₹1 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Travelstack Tech Ltd is a technology-driven company focused on developing digital solutions for the travel and tourism industry. The company aims to streamline and modernize travel management operations through innovative, scalable, user-friendly technology platforms that help travel businesses operate more efficiently.\n\nThe company offers software products and technology-enabled services that facilitate booking management, travel inventory distribution, and customer engagement. Its solutions he",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
       "slug": "tmc-transformers-india-ipo",
       "ipoId": 3177,
       "name": "Tmc Transformers (India)",
@@ -337,11 +581,11 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": 0.0,
-        "max": 0.0,
-        "display": "₹0"
+        "min": 611.0,
+        "max": 642.0,
+        "display": "₹611–642"
       },
-      "lotSize": null,
+      "lotSize": 23,
       "issueSize": "₹550.00 Cr",
       "issueSizeCr": 550.0,
       "freshIssueCr": 550.0,
@@ -353,10 +597,10 @@
         "listing": "2026-12-11"
       },
       "gmp": {
-        "value": 80.0,
-        "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "1-Dec 6:37"
+        "value": 25.0,
+        "percent": 3.89,
+        "xLot": 575.0,
+        "updatedOn": "2-Dec 6:37"
       },
       "subscription": {
         "total": null,
@@ -380,8 +624,63 @@
       "faceValue": "₹10 per share",
       "issueType": "Bookbuilding IPO",
       "saleType": "Fresh capital only",
-      "about": "Incorporated in February 2009, TMC Transformers (India) Limited is an established transformer manufacturer in India, engaged in designing, manufacturing, and supplying a wide range of power and distribution transformers across multiple voltage classes. The company manufactures oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV, catering to industries such as railways, renewable energy, metro, power utilities, in",
+      "about": "Tmc Transformers (India) IPO is a book-built issue of ₹550.00 crores. The issue is entirely a fresh issue of 85.67 lakh shares of ₹550.00 crore.\n\nTmc Transformers (India) IPO opens for subscription on Dec 4, 2026 and closes on Dec 8, 2026. The allotment for the Tmc Transformers (India) IPO is expected to be finalized on Dec 9, 2026. Tmc Transformers (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026.\n\nTmc Transformers (India) IPO is set issue price band at ₹",
       "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "shree-balajee-tapes-packaging-ipo",
+      "ipoId": 3232,
+      "name": "Shree Balajee Tapes & Packaging",
+      "type": "sme",
+      "status": "upcoming",
+      "exchange": "NSE SME",
+      "pricingMethod": "Fixed Price",
+      "priceBand": {
+        "min": 114.0,
+        "max": 114.0,
+        "display": "₹114"
+      },
+      "lotSize": 1200,
+      "issueSize": "₹16.54 Cr",
+      "issueSizeCr": 16.54,
+      "freshIssueCr": 15.7,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-04",
+        "close": "2026-12-08",
+        "allotment": "2026-12-09",
+        "listing": "2026-12-11"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "2-Dec 6:33"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Credora Partners",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/shree-balajee-tapes-packaging-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/shree-balajee-tapes-packaging-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=shree-balajee-tapes-packaging-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/shree-balajee-tapes-packaging-ipo/3232/",
+        "gmp": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/"
+      },
+      "gmpId": 2386,
+      "faceValue": "₹10 per share",
+      "issueType": "Fixed Price IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated in March 2025, Shree Balajee Tapes and Packaging Limited is engaged in the manufacturing and supply of BOPP tapes, paper tubes, paper cores, paper cones, HM-HDPE bags and sleeves, box strapping products and other allied packaging products. The Company was originally established as a partnership firm under the name “Shree Balajee Enterprises” in 2005 and was subsequently converted into a public limited company.\n\nThe Company's products are primarily used for packaging, sealing, bundli",
+      "registrar": "MAS Services Ltd."
     },
     {
       "slug": "encube-ethicals-ipo",
@@ -408,10 +707,10 @@
         "listing": "2026-12-10"
       },
       "gmp": {
-        "value": 166.0,
-        "percent": 25.27,
-        "xLot": 3652.0,
-        "updatedOn": "1-Dec 6:37"
+        "value": 181.0,
+        "percent": 27.55,
+        "xLot": 3982.0,
+        "updatedOn": "2-Dec 6:37"
       },
       "subscription": {
         "total": null,
@@ -466,7 +765,7 @@
         "value": 3.0,
         "percent": 3.33,
         "xLot": 4800.0,
-        "updatedOn": "1-Dec 6:37"
+        "updatedOn": "2-Dec 6:37"
       },
       "subscription": {
         "total": null,
@@ -491,116 +790,6 @@
       "issueType": "Bookbuilding IPO",
       "saleType": "Fresh capital only",
       "about": "Incorporated on March 18, 2023, Vishwas Refoils & Consumer Limited, is engaged in the processing, manufacturing, and packaging of edible oils. Its product range includes refined palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean, and rice bran oils, along with filtered mustard oil and mild mustard oil. The company sells these products under its own brand, “ Vishwas ”, in various packaging formats, including pouches, bottles, jars, and tins. It also supplies edible oils in bulk to",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "monomark-engineering-ipo",
-      "ipoId": 2972,
-      "name": "Monomark Engineering",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 60.0,
-        "max": 65.0,
-        "display": "₹60–65"
-      },
-      "lotSize": 225,
-      "issueSize": "₹175.50 Cr",
-      "issueSizeCr": 175.5,
-      "freshIssueCr": 175.5,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-02",
-        "close": "2026-12-04",
-        "allotment": "2026-12-07",
-        "listing": "2026-12-09"
-      },
-      "gmp": {
-        "value": 17.5,
-        "percent": 26.92,
-        "xLot": 3937.5,
-        "updatedOn": "1-Dec 6:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Holani Consultants",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/monomark-engineering-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/monomark-engineering-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=monomark-engineering-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
-        "gmp": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/"
-      },
-      "gmpId": 2232,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated on September 29, 2005, Monomark Engineering (India) Limited is engaged in providing Industrial Operations and Maintenance (“O&M”) services, Metal Fabrication solutions and Industrial Project Execution services to industrial clients across sectors such as metals, cement, ports and engineering/OEMs. The Company’s business is organised into three segments: Industrial O&M Services, Metal Fabrication Solutions and Industrial Project Execution Services. Its O&M services include production",
-      "registrar": "Bigshare Services Pvt.Ltd."
-    },
-    {
-      "slug": "swara-baby-products-ipo",
-      "ipoId": 3186,
-      "name": "Swara Baby Products",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 105.0,
-        "max": 111.0,
-        "display": "₹105–111"
-      },
-      "lotSize": 135,
-      "issueSize": "₹799.88 Cr",
-      "issueSizeCr": 799.88,
-      "freshIssueCr": 499.88,
-      "ofsCr": 300.0,
-      "dates": {
-        "open": "2026-12-02",
-        "close": "2026-12-04",
-        "allotment": "2026-12-07",
-        "listing": "2026-12-09"
-      },
-      "gmp": {
-        "value": 2.0,
-        "percent": 1.8,
-        "xLot": 270.0,
-        "updatedOn": "1-Dec 6:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "JM Financial",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/main-swara-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/swara-baby-products-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=swara-baby-products-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
-        "gmp": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/"
-      },
-      "gmpId": 2340,
-      "faceValue": "₹2 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in November 2016, Swara Baby Products Limited is a specialized contract manufacturer of disposable consumer hygiene products, offering a diversified portfolio across baby care, adult incontinence, and feminine hygiene categories. The company manufactures baby pant and tape-style diapers, adult diapers, sanitary napkins, panty liners, and related hygiene products for leading brands, while also marketing its own consumer brands, \"Cuddles\" (baby diapers) and \"Shields\" (adult diapers) t",
       "registrar": "MUFG Intime India Pvt.Ltd."
     }
   ]

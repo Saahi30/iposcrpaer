@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-01T01:29:07+00:00",
+  "scrapedAt": "2026-12-02T01:42:29+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,9 +9,9 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 319,
-    "mainboard": 118,
-    "sme": 201
+    "total": 322,
+    "mainboard": 120,
+    "sme": 202
   },
   "ipos": [
     {
@@ -7392,13 +7392,13 @@
         "close": "2026-11-27",
         "allotment": "2026-11-30",
         "refunds": "2026-12-01",
-        "listing": null
+        "listing": "2026-12-02"
       },
       "displayDates": {
         "open": "25-Nov-2026",
         "close": "27-Nov-2026",
         "allotment": "30-Nov-2026",
-        "listing": null
+        "listing": "02-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/shree-siddhivinayak-greentech-industries-ltdlogo.png",
       "urls": {
@@ -7623,6 +7623,30 @@
       }
     },
     {
+      "ipoId": 3232,
+      "name": "Shree Balajee Tapes & Packaging Ltd.",
+      "slug": "shree-balajee-tapes-packaging-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-04",
+        "close": "2026-12-08",
+        "allotment": "2026-12-09",
+        "refunds": "2026-12-10",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "04-Dec-2026",
+        "close": "08-Dec-2026",
+        "allotment": "09-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/shree-balajee-tapes-packaging-logo.jpg",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/shree-balajee-tapes-packaging-ipo/3232/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
+      }
+    },
+    {
       "ipoId": 3177,
       "name": "Tmc Transformers (India) Ltd.",
       "slug": "tmc-transformers-india-ipo",
@@ -7643,6 +7667,54 @@
       "logo": "https://www.chittorgarh.net/images/ipo/tmc-transformers-india-ltd-logo.png",
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2811,
+      "name": "Travelstack Tech Ltd.",
+      "slug": "travelstack-tech-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-04",
+        "close": "2026-12-08",
+        "allotment": "2026-12-09",
+        "refunds": "2026-12-10",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "04-Dec-2026",
+        "close": "08-Dec-2026",
+        "allotment": "09-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/travelplus-ipo-logo.jpg",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2975,
+      "name": "Gujarat Victory Forging Ltd.",
+      "slug": "gujarat-victory-forging-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-07",
+        "close": "2026-12-09",
+        "allotment": "2026-12-10",
+        "refunds": "2026-12-11",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "07-Dec-2026",
+        "close": "09-Dec-2026",
+        "allotment": "10-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/gvfl-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
       }
     },
