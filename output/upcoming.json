@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-02T01:42:23+00:00",
+  "scrapedAt": "2026-12-03T06:38:56+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,13 +15,123 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 8,
+    "upcoming": 10,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 8
+    "total": 10
   },
   "ipos": [
+    {
+      "slug": "incred-holdings-ipo",
+      "ipoId": 2797,
+      "name": "InCred Holdings",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "₹0.0 Cr",
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 1250.0,
+      "ofsCr": null,
+      "dates": {
+        "open": "2027-03-13",
+        "close": null,
+        "allotment": null,
+        "listing": null
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "3-Dec 5:55"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "IIFL Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/incred-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/incred-holdings-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=incred-holdings-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
+        "gmp": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/"
+      },
+      "gmpId": 2051,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in January 2011, InCred Holdings Limited is a diversified financial services company engaged in merchant banking, debt syndication, debt advisory, corporate consultancy, fund-raising, and investment management services. The company is registered as a Merchant Banker with SEBI and also acts as an investment manager to a SEBI-registered Alternative Investment Fund.\n\nThe company derives a significant portion of its business through its material subsidiary, InCred Financial Services Lim",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "mehta-hitech-ipo",
+      "ipoId": 2833,
+      "name": "Mehta Hitech",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 225.0,
+        "max": 240.0,
+        "display": "₹225–240"
+      },
+      "lotSize": 60,
+      "issueSize": "-",
+      "issueSizeCr": 153.5,
+      "freshIssueCr": 153.5,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-08",
+        "close": "2026-12-10",
+        "allotment": "2026-12-11",
+        "listing": "2026-12-15"
+      },
+      "gmp": {
+        "value": 24.0,
+        "percent": 0.0,
+        "xLot": 1440.0,
+        "updatedOn": "3-Dec 7:37"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Beeline Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/mehta-hitech-ipo-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/mehta-hitech-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=mehta-hitech-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
+        "gmp": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/"
+      },
+      "gmpId": 2086,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated on June 6, 2000, Mehta Hitech Industries Limited is engaged in the manufacturing of computer numerical control (“CNC”) and laser-based machinery and digital printing equipment. The Company offers machinery and equipment for applications across industries such as leather, textiles, pharmaceuticals, rubber, glass, ceramics, stone, marble, woodworking, metalworking, aerospace and automotive. The Company operates through four principal product segments: CO2 laser equipment, fibre laser ",
+      "registrar": "Kfin Technologies Ltd."
+    },
     {
       "slug": "shreyas-fabtech-ipo",
       "ipoId": 2466,
@@ -47,10 +157,10 @@
         "listing": "2026-12-14"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "2-Dec 6:34"
+        "value": 3.0,
+        "percent": 4.29,
+        "xLot": 6000.0,
+        "updatedOn": "3-Dec 7:37"
       },
       "subscription": {
         "total": null,
@@ -86,15 +196,15 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": null,
-        "max": null,
-        "display": null
+        "min": 142.0,
+        "max": 152.0,
+        "display": "₹142–152"
       },
-      "lotSize": null,
-      "issueSize": "-",
-      "issueSizeCr": 0.0,
-      "freshIssueCr": null,
-      "ofsCr": null,
+      "lotSize": 98,
+      "issueSize": "₹281.20 Cr",
+      "issueSizeCr": 281.2,
+      "freshIssueCr": 98.8,
+      "ofsCr": 182.4,
       "dates": {
         "open": "2026-12-07",
         "close": "2026-12-09",
@@ -102,10 +212,10 @@
         "listing": "2026-12-14"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "2-Dec 5:55"
+        "value": 10.0,
+        "percent": 6.58,
+        "xLot": 980.0,
+        "updatedOn": "3-Dec 7:37"
       },
       "subscription": {
         "total": null,
@@ -133,6 +243,116 @@
       "registrar": "Kfin Technologies Ltd."
     },
     {
+      "slug": "yogiraj-powertech-ipo",
+      "ipoId": 2996,
+      "name": "Yogiraj Powertech",
+      "type": "sme",
+      "status": "upcoming",
+      "exchange": "NSE SME",
+      "pricingMethod": "Fixed Price",
+      "priceBand": {
+        "min": 81.0,
+        "max": 81.0,
+        "display": "₹81"
+      },
+      "lotSize": 1600,
+      "issueSize": "₹52.73 Cr",
+      "issueSizeCr": 52.73,
+      "freshIssueCr": 50.03,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-07",
+        "close": "2026-12-09",
+        "allotment": "2026-12-10",
+        "listing": "2026-12-14"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "3-Dec 7:37"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Finshore Management",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/yogiraj-ipo-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/yogiraj-powertech-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=yogiraj-powertech-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/yogiraj-powertech-ipo/2996/",
+        "gmp": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/"
+      },
+      "gmpId": 2258,
+      "faceValue": "₹10 per share",
+      "issueType": "Fixed Price IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated on March 29, 2010, Yogiraj Powertech Limited is engaged in the execution of turnkey Engineering, Procurement and Commissioning (“EPC”) projects across electrical, mechanical and automation domains, with a focus on public sector infrastructure. The Company undertakes EPC projects involving the design, supply, installation, testing and commissioning of electrical power distribution systems, substations, pumping stations, water supply networks and Supervisory Control and Data Acquisiti",
+      "registrar": "Integrated Registry Management Services Pvt.Ltd."
+    },
+    {
+      "slug": "cloud-interiors-ipo",
+      "ipoId": 3146,
+      "name": "Cloud Interiors",
+      "type": "sme",
+      "status": "upcoming",
+      "exchange": "BSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 64.0,
+        "max": 66.0,
+        "display": "₹64–66"
+      },
+      "lotSize": 2000,
+      "issueSize": "₹43.03 Cr",
+      "issueSizeCr": 43.03,
+      "freshIssueCr": 34.28,
+      "ofsCr": 6.6,
+      "dates": {
+        "open": "2026-12-07",
+        "close": "2026-12-09",
+        "allotment": "2026-12-10",
+        "listing": "2026-12-14"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "3-Dec 7:30"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Axial Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/cloud-interiors-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/cloud-interiors-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=cloud-interiors-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/",
+        "gmp": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/"
+      },
+      "gmpId": 2300,
+      "faceValue": "₹5 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated on September 16, 2014, Cloud Interiors Limited is engaged in providing comprehensive interior fit-out and contracting solutions for corporate and commercial spaces across India. Its services cater to a range of environments, including corporate offices, research and development facilities, laboratories, lounges, flexible workspaces, hospitals and commercial retail outlets. The Company primarily undertakes end-to-end interior contracting projects, covering interior, mechanical, elect",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
       "slug": "integris-medtech-ipo",
       "ipoId": 2774,
       "name": "Integris Medtech",
@@ -157,10 +377,10 @@
         "listing": "2026-12-11"
       },
       "gmp": {
-        "value": 22.0,
-        "percent": 4.65,
-        "xLot": 682.0,
-        "updatedOn": "2-Dec 6:37"
+        "value": 20.0,
+        "percent": 4.23,
+        "xLot": 620.0,
+        "updatedOn": "3-Dec 7:37"
       },
       "subscription": {
         "total": null,
@@ -212,10 +432,10 @@
         "listing": "2026-12-11"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "2-Dec 6:34"
+        "value": 2.0,
+        "percent": 1.14,
+        "xLot": 170.0,
+        "updatedOn": "3-Dec 7:37"
       },
       "subscription": {
         "total": null,
@@ -267,10 +487,10 @@
         "listing": "2026-12-11"
       },
       "gmp": {
-        "value": 25.0,
-        "percent": 3.89,
-        "xLot": 575.0,
-        "updatedOn": "2-Dec 6:37"
+        "value": 40.0,
+        "percent": 6.23,
+        "xLot": 920.0,
+        "updatedOn": "3-Dec 7:37"
       },
       "subscription": {
         "total": null,
@@ -325,7 +545,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "2-Dec 6:33"
+        "updatedOn": "3-Dec 7:31"
       },
       "subscription": {
         "total": null,
@@ -351,116 +571,6 @@
       "saleType": "Fresh capital only",
       "about": "Incorporated in March 2025, Shree Balajee Tapes and Packaging Limited is engaged in the manufacturing and supply of BOPP tapes, paper tubes, paper cores, paper cones, HM-HDPE bags and sleeves, box strapping products and other allied packaging products. The Company was originally established as a partnership firm under the name “Shree Balajee Enterprises” in 2005 and was subsequently converted into a public limited company.\n\nThe Company's products are primarily used for packaging, sealing, bundli",
       "registrar": "MAS Services Ltd."
-    },
-    {
-      "slug": "encube-ethicals-ipo",
-      "ipoId": 3211,
-      "name": "Encube Ethicals",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 625.0,
-        "max": 657.0,
-        "display": "₹625–657"
-      },
-      "lotSize": 22,
-      "issueSize": "₹2830.79 Cr",
-      "issueSizeCr": 2830.79,
-      "freshIssueCr": null,
-      "ofsCr": 2830.79,
-      "dates": {
-        "open": "2026-12-03",
-        "close": "2026-12-07",
-        "allotment": "2026-12-08",
-        "listing": "2026-12-10"
-      },
-      "gmp": {
-        "value": 181.0,
-        "percent": 27.55,
-        "xLot": 3982.0,
-        "updatedOn": "2-Dec 6:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "JM Financial",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/encube-ethicals-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/encube-ethicals-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=encube-ethicals-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
-        "gmp": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/"
-      },
-      "gmpId": 2365,
-      "faceValue": "₹1 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "OFS only",
-      "about": "Incorporated on September 7, 1995 as Encube Ethicals Private Limited, Encube Ethicals Limited is a global pharmaceutical formulations company specialising in technically complex topical and transdermal dosage forms. Global Generics, Global Contract Development and Manufacturing Organisation (“Global CDMO”) and India Branded Formulations. The Company’s product portfolio includes a wide range of non-sterile topical formulations such as creams, lotions, gels, pastes, solutions, non-aerosol sprays, ",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "vishwas-refoils-consumer-ipo",
-      "ipoId": 3230,
-      "name": "Vishwas Refoils & Consumer",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "BSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 85.0,
-        "max": 90.0,
-        "display": "₹85–90"
-      },
-      "lotSize": 1600,
-      "issueSize": "₹25.78 Cr",
-      "issueSizeCr": 25.78,
-      "freshIssueCr": 24.48,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-03",
-        "close": "2026-12-07",
-        "allotment": "2026-12-08",
-        "listing": "2026-12-10"
-      },
-      "gmp": {
-        "value": 3.0,
-        "percent": 3.33,
-        "xLot": 4800.0,
-        "updatedOn": "2-Dec 6:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Cumulative Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/vishwasrefoils_logo.png",
-      "hasDetail": true,
-      "detailPath": "details/vishwas-refoils-consumer-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=vishwas-refoils-consumer-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/vishwas-refoils-consumer-ipo/3230/",
-        "gmp": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/"
-      },
-      "gmpId": 2384,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated on March 18, 2023, Vishwas Refoils & Consumer Limited, is engaged in the processing, manufacturing, and packaging of edible oils. Its product range includes refined palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean, and rice bran oils, along with filtered mustard oil and mild mustard oil. The company sells these products under its own brand, “ Vishwas ”, in various packaging formats, including pouches, bottles, jars, and tins. It also supplies edible oils in bulk to",
-      "registrar": "MUFG Intime India Pvt.Ltd."
     }
   ]
 }

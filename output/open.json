@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-02T01:42:23+00:00",
+  "scrapedAt": "2026-12-03T06:38:56+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -14,14 +14,240 @@
     "limit": null
   },
   "summary": {
-    "open": 4,
+    "open": 6,
     "upcoming": 0,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 4
+    "total": 6
   },
   "ipos": [
+    {
+      "slug": "encube-ethicals-ipo",
+      "ipoId": 3211,
+      "name": "Encube Ethicals",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 625.0,
+        "max": 657.0,
+        "display": "₹625–657"
+      },
+      "lotSize": 22,
+      "issueSize": "₹2830.79 Cr",
+      "issueSizeCr": 2830.79,
+      "freshIssueCr": null,
+      "ofsCr": 2830.79,
+      "dates": {
+        "open": "2026-12-03",
+        "close": "2026-12-07",
+        "allotment": "2026-12-08",
+        "listing": "2026-12-10"
+      },
+      "gmp": {
+        "value": 186.0,
+        "percent": 28.31,
+        "xLot": 4092.0,
+        "updatedOn": "3-Dec 7:37"
+      },
+      "subscription": {
+        "total": 0.24,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "1,28,85,843",
+            "Shares bid for": "1,28,85,843",
+            "Total Amt* (₹ Cr.)": "846.600"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.00",
+            "Shares Offered*": "85,90,565",
+            "Shares bid for": "3,872",
+            "Total Amt* (₹ Cr.)": "0.254"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "0.54",
+            "Shares Offered*": "64,42,922",
+            "Shares bid for": "34,99,936",
+            "Total Amt* (₹ Cr.)": "229.946"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "0.49",
+            "Shares Offered*": "42,95,281",
+            "Shares bid for": "21,04,146",
+            "Total Amt* (₹ Cr.)": "138.242"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "0.65",
+            "Shares Offered*": "21,47,641",
+            "Shares bid for": "13,95,790",
+            "Total Amt* (₹ Cr.)": "91.703"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "0.24",
+            "Shares Offered*": "1,50,33,485",
+            "Shares bid for": "36,63,374",
+            "Total Amt* (₹ Cr.)": "240.684"
+          },
+          {
+            "Category": "Employees",
+            "Subscription (x)": "0.32",
+            "Shares Offered*": "1,33,779",
+            "Shares bid for": "42,834",
+            "Total Amt* (₹ Cr.)": "2.814"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "0.24",
+            "Shares Offered*": "3,02,00,751",
+            "Shares bid for": "72,10,016",
+            "Total Amt* (₹ Cr.)": "473.698"
+          }
+        ],
+        "applications": null
+      },
+      "leadManager": "JM Financial",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/encube-ethicals-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/encube-ethicals-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=encube-ethicals-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
+        "gmp": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/"
+      },
+      "gmpId": 2365,
+      "faceValue": "₹1 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "OFS only",
+      "about": "Incorporated on September 7, 1995 as Encube Ethicals Private Limited, Encube Ethicals Limited is a global pharmaceutical formulations company specialising in technically complex topical and transdermal dosage forms. Global Generics, Global Contract Development and Manufacturing Organisation (“Global CDMO”) and India Branded Formulations. The Company’s product portfolio includes a wide range of non-sterile topical formulations such as creams, lotions, gels, pastes, solutions, non-aerosol sprays, ",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "vishwas-refoils-consumer-ipo",
+      "ipoId": 3230,
+      "name": "Vishwas Refoils & Consumer",
+      "type": "sme",
+      "status": "open",
+      "exchange": "BSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 85.0,
+        "max": 90.0,
+        "display": "₹85–90"
+      },
+      "lotSize": 1600,
+      "issueSize": "₹25.78 Cr",
+      "issueSizeCr": 25.78,
+      "freshIssueCr": 24.48,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-03",
+        "close": "2026-12-07",
+        "allotment": "2026-12-08",
+        "listing": "2026-12-10"
+      },
+      "gmp": {
+        "value": 3.0,
+        "percent": 3.33,
+        "xLot": 4800.0,
+        "updatedOn": "3-Dec 7:37"
+      },
+      "subscription": {
+        "total": 1.31,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "7,98,400",
+            "Shares bid for": "7,98,400",
+            "Total Amt* (₹ Cr.)": "7.186"
+          },
+          {
+            "Category": "Market Maker",
+            "Subscription (x)": "1",
+            "Shares Offered*": "1,44,000",
+            "Shares bid for": "1,44,000",
+            "Total Amt* (₹ Cr.)": "1.296"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "1.05",
+            "Shares Offered*": "5,32,800",
+            "Shares bid for": "5,56,800",
+            "Total Amt* (₹ Cr.)": "5.011"
+          },
+          {
+            "Category": "NII***",
+            "Subscription (x)": "3.63",
+            "Shares Offered*": "4,32,000",
+            "Shares bid for": "15,69,600",
+            "Total Amt* (₹ Cr.)": "14.126"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "4.95",
+            "Shares Offered*": "2,88,000",
+            "Shares bid for": "14,25,600",
+            "Total Amt* (₹ Cr.)": "12.830"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "1.00",
+            "Shares Offered*": "1,44,000",
+            "Shares bid for": "1,44,000",
+            "Total Amt* (₹ Cr.)": "1.296"
+          },
+          {
+            "Category": "Individual Investors",
+            "Subscription (x)": "0.41",
+            "Shares Offered*": "9,56,800",
+            "Shares bid for": "3,93,600",
+            "Total Amt* (₹ Cr.)": "3.542"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "1.31",
+            "Shares Offered*": "19,21,600",
+            "Shares bid for": "25,20,000",
+            "Total Amt* (₹ Cr.)": "22.680"
+          }
+        ],
+        "applications": null
+      },
+      "leadManager": "Cumulative Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/vishwasrefoils_logo.png",
+      "hasDetail": true,
+      "detailPath": "details/vishwas-refoils-consumer-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=vishwas-refoils-consumer-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/vishwas-refoils-consumer-ipo/3230/",
+        "gmp": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/"
+      },
+      "gmpId": 2384,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated on March 18, 2023, Vishwas Refoils & Consumer Limited, is engaged in the processing, manufacturing, and packaging of edible oils. Its product range includes refined palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean, and rice bran oils, along with filtered mustard oil and mild mustard oil. The company sells these products under its own brand, “ Vishwas ”, in various packaging formats, including pouches, bottles, jars, and tins. It also supplies edible oils in bulk to",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
     {
       "slug": "monomark-engineering-ipo",
       "ipoId": 2972,
@@ -47,14 +273,65 @@
         "listing": "2026-12-09"
       },
       "gmp": {
-        "value": 15.0,
-        "percent": 23.08,
-        "xLot": 3375.0,
-        "updatedOn": "2-Dec 6:37"
+        "value": 18.0,
+        "percent": 27.69,
+        "xLot": 4050.0,
+        "updatedOn": "3-Dec 7:37"
       },
       "subscription": {
-        "total": null,
-        "byCategory": []
+        "total": 17.7,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "80,90,100",
+            "Shares bid for": "80,90,100",
+            "Total Amt* (₹ Cr.)": "52.586"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.84",
+            "Shares Offered*": "53,94,600",
+            "Shares bid for": "45,16,650",
+            "Total Amt* (₹ Cr.)": "29.358"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "36.08",
+            "Shares Offered*": "40,60,800",
+            "Shares bid for": "14,65,26,975",
+            "Total Amt* (₹ Cr.)": "952.425"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "32.96",
+            "Shares Offered*": "27,07,200",
+            "Shares bid for": "8,92,24,650",
+            "Total Amt* (₹ Cr.)": "579.960"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "42.33",
+            "Shares Offered*": "13,53,600",
+            "Shares bid for": "5,73,02,325",
+            "Total Amt* (₹ Cr.)": "372.465"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "19.42",
+            "Shares Offered*": "94,54,500",
+            "Shares bid for": "18,36,18,225",
+            "Total Amt* (₹ Cr.)": "1,193.518"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "17.70",
+            "Shares Offered*": "1,89,09,900",
+            "Shares bid for": "33,46,61,850",
+            "Total Amt* (₹ Cr.)": "2,175.302"
+          }
+        ],
+        "applications": null
       },
       "leadManager": "Holani Consultants",
       "symbols": {
@@ -102,14 +379,72 @@
         "listing": "2026-12-09"
       },
       "gmp": {
-        "value": 1.0,
-        "percent": 0.9,
-        "xLot": 135.0,
-        "updatedOn": "2-Dec 6:37"
+        "value": 0.65,
+        "percent": 0.59,
+        "xLot": 87.75,
+        "updatedOn": "3-Dec 7:37"
       },
       "subscription": {
-        "total": null,
-        "byCategory": []
+        "total": 0.2,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "2,15,87,837",
+            "Shares bid for": "2,15,87,837",
+            "Total Amt* (₹ Cr.)": "239.625"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.44",
+            "Shares Offered*": "1,43,91,892",
+            "Shares bid for": "63,51,615",
+            "Total Amt* (₹ Cr.)": "70.503"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "0.04",
+            "Shares Offered*": "1,07,93,919",
+            "Shares bid for": "4,45,095",
+            "Total Amt* (₹ Cr.)": "4.941"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "0.03",
+            "Shares Offered*": "71,95,946",
+            "Shares bid for": "1,86,030",
+            "Total Amt* (₹ Cr.)": "2.065"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "0.07",
+            "Shares Offered*": "35,97,973",
+            "Shares bid for": "2,59,065",
+            "Total Amt* (₹ Cr.)": "2.876"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "0.14",
+            "Shares Offered*": "2,51,85,811",
+            "Shares bid for": "34,57,620",
+            "Total Amt* (₹ Cr.)": "38.380"
+          },
+          {
+            "Category": "Employees",
+            "Subscription (x)": "0.70",
+            "Shares Offered*": "1,23,762",
+            "Shares bid for": "87,075",
+            "Total Amt* (₹ Cr.)": "0.967"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "0.20",
+            "Shares Offered*": "5,04,95,384",
+            "Shares bid for": "1,03,41,405",
+            "Total Amt* (₹ Cr.)": "114.790"
+          }
+        ],
+        "applications": null
       },
       "leadManager": "JM Financial",
       "symbols": {
@@ -157,13 +492,13 @@
         "listing": "2026-12-08"
       },
       "gmp": {
-        "value": 26.0,
-        "percent": 14.44,
-        "xLot": 20800.0,
-        "updatedOn": "2-Dec 6:37"
+        "value": 21.0,
+        "percent": 11.67,
+        "xLot": 16800.0,
+        "updatedOn": "3-Dec 7:37"
       },
       "subscription": {
-        "total": 5.02,
+        "total": 12.9,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -181,45 +516,45 @@
           },
           {
             "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "11.65",
+            "Subscription (x)": "11.84",
             "Shares Offered*": "5,66,400",
-            "Shares bid for": "65,98,400",
-            "Total Amt* (₹ Cr.)": "118.771"
+            "Shares bid for": "67,08,800",
+            "Total Amt* (₹ Cr.)": "120.758"
           },
           {
             "Category": "NII***",
-            "Subscription (x)": "2.01",
+            "Subscription (x)": "13.29",
             "Shares Offered*": "4,32,000",
-            "Shares bid for": "8,69,600",
-            "Total Amt* (₹ Cr.)": "15.653"
+            "Shares bid for": "57,39,200",
+            "Total Amt* (₹ Cr.)": "103.306"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "2.28",
+            "Subscription (x)": "15.11",
             "Shares Offered*": "2,88,000",
-            "Shares bid for": "6,55,200",
-            "Total Amt* (₹ Cr.)": "11.794"
+            "Shares bid for": "43,52,800",
+            "Total Amt* (₹ Cr.)": "78.350"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "1.49",
+            "Subscription (x)": "9.63",
             "Shares Offered*": "1,44,000",
-            "Shares bid for": "2,14,400",
-            "Total Amt* (₹ Cr.)": "3.859"
+            "Shares bid for": "13,86,400",
+            "Total Amt* (₹ Cr.)": "24.955"
           },
           {
             "Category": "Individual Investors",
-            "Subscription (x)": "2.59",
+            "Subscription (x)": "13.32",
             "Shares Offered*": "10,11,200",
-            "Shares bid for": "26,14,400",
-            "Total Amt* (₹ Cr.)": "47.059"
+            "Shares bid for": "1,34,67,200",
+            "Total Amt* (₹ Cr.)": "242.410"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "5.02",
+            "Subscription (x)": "12.90",
             "Shares Offered*": "20,09,600",
-            "Shares bid for": "1,00,82,400",
-            "Total Amt* (₹ Cr.)": "181.483"
+            "Shares bid for": "2,59,15,200",
+            "Total Amt* (₹ Cr.)": "466.474"
           }
         ],
         "applications": null
@@ -270,13 +605,13 @@
         "listing": "2026-12-08"
       },
       "gmp": {
-        "value": 34.0,
-        "percent": 19.77,
-        "xLot": 2958.0,
-        "updatedOn": "2-Dec 6:37"
+        "value": 38.0,
+        "percent": 22.09,
+        "xLot": 3306.0,
+        "updatedOn": "3-Dec 7:37"
       },
       "subscription": {
-        "total": 9.68,
+        "total": 75.89,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -287,45 +622,45 @@
           },
           {
             "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "10.52",
+            "Subscription (x)": "12.47",
             "Shares Offered*": "14,55,401",
-            "Shares bid for": "1,53,06,345",
-            "Total Amt* (₹ Cr.)": "263.269"
+            "Shares bid for": "1,81,46,808",
+            "Total Amt* (₹ Cr.)": "312.125"
           },
           {
             "Category": "NII",
-            "Subscription (x)": "11.42",
+            "Subscription (x)": "201.10",
             "Shares Offered*": "10,91,547",
-            "Shares bid for": "1,24,61,619",
-            "Total Amt* (₹ Cr.)": "214.340"
+            "Shares bid for": "21,95,10,222",
+            "Total Amt* (₹ Cr.)": "3,775.576"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "10.07",
+            "Subscription (x)": "217.17",
             "Shares Offered*": "7,27,698",
-            "Shares bid for": "73,26,705",
-            "Total Amt* (₹ Cr.)": "126.019"
+            "Shares bid for": "15,80,32,194",
+            "Total Amt* (₹ Cr.)": "2,718.154"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "14.11",
+            "Subscription (x)": "168.97",
             "Shares Offered*": "3,63,849",
-            "Shares bid for": "51,34,914",
-            "Total Amt* (₹ Cr.)": "88.321"
+            "Shares bid for": "6,14,78,028",
+            "Total Amt* (₹ Cr.)": "1,057.422"
           },
           {
             "Category": "Retail",
-            "Subscription (x)": "8.47",
+            "Subscription (x)": "58.46",
             "Shares Offered*": "25,46,943",
-            "Shares bid for": "2,15,60,601",
-            "Total Amt* (₹ Cr.)": "370.842"
+            "Shares bid for": "14,89,05,285",
+            "Total Amt* (₹ Cr.)": "2,561.171"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "9.68",
+            "Subscription (x)": "75.89",
             "Shares Offered*": "50,93,891",
-            "Shares bid for": "4,93,28,565",
-            "Total Amt* (₹ Cr.)": "848.451"
+            "Shares bid for": "38,65,62,315",
+            "Total Amt* (₹ Cr.)": "6,648.872"
           }
         ],
         "applications": null
