@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-03T06:39:04+00:00",
+  "scrapedAt": "2026-12-04T07:38:20+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,9 +9,9 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 329,
-    "mainboard": 123,
-    "sme": 206
+    "total": 331,
+    "mainboard": 124,
+    "sme": 207
   },
   "ipos": [
     {
@@ -7440,13 +7440,13 @@
         "close": "2026-12-01",
         "allotment": "2026-12-02",
         "refunds": "2026-12-03",
-        "listing": null
+        "listing": "2026-12-04"
       },
       "displayDates": {
         "open": "27-Nov-2026",
         "close": "01-Dec-2026",
         "allotment": "02-Dec-2026",
-        "listing": null
+        "listing": "04-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/airpro-ipo-logo.png",
       "urls": {
@@ -7648,7 +7648,7 @@
     },
     {
       "ipoId": 3177,
-      "name": "Tmc Transformers (India) Ltd.",
+      "name": "TMC Transformers (India) Ltd.",
       "slug": "tmc-transformers-india-ipo",
       "type": "mainboard",
       "dates": {
@@ -7907,6 +7907,54 @@
       "logo": "https://www.chittorgarh.net/images/ipo/incred-logo.png",
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2717,
+      "name": "Sobo Films Holdings Ltd.",
+      "slug": "sobo-films-holdings-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-09",
+        "close": "2026-12-11",
+        "allotment": "2026-12-14",
+        "refunds": "2026-12-15",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "09-Dec-2026",
+        "close": "11-Dec-2026",
+        "allotment": "14-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/sobo-films-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
+      }
+    },
+    {
+      "ipoId": 2006,
+      "name": "Veritas Finance Ltd.",
+      "slug": "veritas-finance-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-09",
+        "close": "2026-12-11",
+        "allotment": "2026-12-14",
+        "refunds": "2026-12-15",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "09-Dec-2026",
+        "close": "11-Dec-2026",
+        "allotment": "14-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/veritas-finance-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
       }
     }
