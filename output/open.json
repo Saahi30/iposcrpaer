@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T20:31:15+00:00",
+  "scrapedAt": "2026-12-05T06:50:31+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -14,12 +14,12 @@
     "limit": null
   },
   "summary": {
-    "open": 8,
+    "open": 6,
     "upcoming": 0,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 8
+    "total": 6
   },
   "ipos": [
     {
@@ -50,7 +50,7 @@
         "value": 15.0,
         "percent": 3.17,
         "xLot": 465.0,
-        "updatedOn": "4-Dec 23:37"
+        "updatedOn": "5-Dec 12:02"
       },
       "subscription": {
         "total": 0.08,
@@ -156,7 +156,7 @@
         "value": 2.5,
         "percent": 1.43,
         "xLot": 212.5,
-        "updatedOn": "4-Dec 23:37"
+        "updatedOn": "5-Dec 12:02"
       },
       "subscription": {
         "total": 0.15,
@@ -259,10 +259,10 @@
         "listing": "2026-12-11"
       },
       "gmp": {
-        "value": 28.0,
-        "percent": 4.36,
-        "xLot": 644.0,
-        "updatedOn": "4-Dec 23:37"
+        "value": 33.0,
+        "percent": 5.14,
+        "xLot": 759.0,
+        "updatedOn": "5-Dec 12:02"
       },
       "subscription": {
         "total": 0.15,
@@ -375,7 +375,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "4-Dec 23:37"
+        "updatedOn": "5-Dec 12:02"
       },
       "subscription": {
         "total": 0.25,
@@ -460,7 +460,7 @@
         "value": 225.0,
         "percent": 34.25,
         "xLot": 4950.0,
-        "updatedOn": "4-Dec 23:37"
+        "updatedOn": "5-Dec 12:02"
       },
       "subscription": {
         "total": 2.35,
@@ -573,7 +573,7 @@
         "value": 3.0,
         "percent": 3.33,
         "xLot": 4800.0,
-        "updatedOn": "4-Dec 23:37"
+        "updatedOn": "5-Dec 12:02"
       },
       "subscription": {
         "total": 3.6,
@@ -656,225 +656,6 @@
       "issueType": "Bookbuilding IPO",
       "saleType": "Fresh capital only",
       "about": "Incorporated on March 18, 2023, Vishwas Refoils & Consumer Limited, is engaged in the processing, manufacturing, and packaging of edible oils. Its product range includes refined palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean, and rice bran oils, along with filtered mustard oil and mild mustard oil. The company sells these products under its own brand, “ Vishwas ”, in various packaging formats, including pouches, bottles, jars, and tins. It also supplies edible oils in bulk to",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "monomark-engineering-ipo",
-      "ipoId": 2972,
-      "name": "Monomark Engineering",
-      "type": "mainboard",
-      "status": "open",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 60.0,
-        "max": 65.0,
-        "display": "₹60–65"
-      },
-      "lotSize": 225,
-      "issueSize": "₹175.50 Cr",
-      "issueSizeCr": 175.5,
-      "freshIssueCr": 175.5,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-02",
-        "close": "2026-12-04",
-        "allotment": "2026-12-07",
-        "listing": "2026-12-09"
-      },
-      "gmp": {
-        "value": 20.0,
-        "percent": 30.77,
-        "xLot": 4500.0,
-        "updatedOn": "4-Dec 23:37"
-      },
-      "subscription": {
-        "total": 139.82,
-        "byCategory": [
-          {
-            "Category": "Anchor",
-            "Subscription (x)": "1",
-            "Shares Offered*": "80,90,100",
-            "Shares bid for": "80,90,100",
-            "Total Amt* (₹ Cr.)": "52.586"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "133.27",
-            "Shares Offered*": "53,94,600",
-            "Shares bid for": "71,89,61,175",
-            "Total Amt* (₹ Cr.)": "4,673.248"
-          },
-          {
-            "Category": "NII",
-            "Subscription (x)": "270.71",
-            "Shares Offered*": "40,60,800",
-            "Shares bid for": "1,09,92,86,325",
-            "Total Amt* (₹ Cr.)": "7,145.361"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "274.43",
-            "Shares Offered*": "27,07,200",
-            "Shares bid for": "74,29,32,225",
-            "Total Amt* (₹ Cr.)": "4,829.059"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "263.26",
-            "Shares Offered*": "13,53,600",
-            "Shares bid for": "35,63,54,100",
-            "Total Amt* (₹ Cr.)": "2,316.302"
-          },
-          {
-            "Category": "Retail",
-            "Subscription (x)": "87.35",
-            "Shares Offered*": "94,54,500",
-            "Shares bid for": "82,58,10,525",
-            "Total Amt* (₹ Cr.)": "5,367.768"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "139.82",
-            "Shares Offered*": "1,89,09,900",
-            "Shares bid for": "2,64,40,58,025",
-            "Total Amt* (₹ Cr.)": "17,186.377"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "Holani Consultants",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/monomark-engineering-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/monomark-engineering-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=monomark-engineering-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
-        "gmp": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/"
-      },
-      "gmpId": 2232,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated on September 29, 2005, Monomark Engineering (India) Limited is engaged in providing Industrial Operations and Maintenance (“O&M”) services, Metal Fabrication solutions and Industrial Project Execution services to industrial clients across sectors such as metals, cement, ports and engineering/OEMs. The Company’s business is organised into three segments: Industrial O&M Services, Metal Fabrication Solutions and Industrial Project Execution Services. Its O&M services include production",
-      "registrar": "Bigshare Services Pvt.Ltd."
-    },
-    {
-      "slug": "swara-baby-products-ipo",
-      "ipoId": 3186,
-      "name": "Swara Baby Products",
-      "type": "mainboard",
-      "status": "open",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 105.0,
-        "max": 111.0,
-        "display": "₹105–111"
-      },
-      "lotSize": 135,
-      "issueSize": "₹799.88 Cr",
-      "issueSizeCr": 799.88,
-      "freshIssueCr": 499.88,
-      "ofsCr": 300.0,
-      "dates": {
-        "open": "2026-12-02",
-        "close": "2026-12-04",
-        "allotment": "2026-12-07",
-        "listing": "2026-12-09"
-      },
-      "gmp": {
-        "value": 0.2,
-        "percent": 0.18,
-        "xLot": 27.0,
-        "updatedOn": "4-Dec 23:37"
-      },
-      "subscription": {
-        "total": 0.7,
-        "byCategory": [
-          {
-            "Category": "Anchor",
-            "Subscription (x)": "1",
-            "Shares Offered*": "2,15,87,837",
-            "Shares bid for": "2,15,87,837",
-            "Total Amt* (₹ Cr.)": "239.625"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "1.69",
-            "Shares Offered*": "1,43,91,892",
-            "Shares bid for": "2,43,43,335",
-            "Total Amt* (₹ Cr.)": "270.211"
-          },
-          {
-            "Category": "NII",
-            "Subscription (x)": "0.33",
-            "Shares Offered*": "1,07,93,919",
-            "Shares bid for": "35,33,760",
-            "Total Amt* (₹ Cr.)": "39.225"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "0.34",
-            "Shares Offered*": "71,95,946",
-            "Shares bid for": "24,27,435",
-            "Total Amt* (₹ Cr.)": "26.945"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.31",
-            "Shares Offered*": "35,97,973",
-            "Shares bid for": "11,06,325",
-            "Total Amt* (₹ Cr.)": "12.280"
-          },
-          {
-            "Category": "Retail",
-            "Subscription (x)": "0.30",
-            "Shares Offered*": "2,51,85,811",
-            "Shares bid for": "74,50,785",
-            "Total Amt* (₹ Cr.)": "82.704"
-          },
-          {
-            "Category": "Employees",
-            "Subscription (x)": "1.88",
-            "Shares Offered*": "1,23,762",
-            "Shares bid for": "2,32,335",
-            "Total Amt* (₹ Cr.)": "2.579"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "0.70",
-            "Shares Offered*": "5,04,95,384",
-            "Shares bid for": "3,55,60,215",
-            "Total Amt* (₹ Cr.)": "394.718"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "JM Financial",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/main-swara-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/swara-baby-products-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=swara-baby-products-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
-        "gmp": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/"
-      },
-      "gmpId": 2340,
-      "faceValue": "₹2 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in November 2016, Swara Baby Products Limited is a specialized contract manufacturer of disposable consumer hygiene products, offering a diversified portfolio across baby care, adult incontinence, and feminine hygiene categories. The company manufactures baby pant and tape-style diapers, adult diapers, sanitary napkins, panty liners, and related hygiene products for leading brands, while also marketing its own consumer brands, \"Cuddles\" (baby diapers) and \"Shields\" (adult diapers) t",
       "registrar": "MUFG Intime India Pvt.Ltd."
     }
   ]
