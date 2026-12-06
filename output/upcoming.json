@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-05T20:05:45+00:00",
+  "scrapedAt": "2026-12-06T06:38:22+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,13 +15,68 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 12,
+    "upcoming": 13,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 12
+    "total": 13
   },
   "ipos": [
+    {
+      "slug": "lalbaba-engineering-ipo",
+      "ipoId": 2660,
+      "name": "Lalbaba Engineering",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "₹967.00 Cr",
+      "issueSizeCr": 967.0,
+      "freshIssueCr": 680.0,
+      "ofsCr": 287.0,
+      "dates": {
+        "open": "2026-12-10",
+        "close": "2026-12-14",
+        "allotment": "2026-12-15",
+        "listing": "2026-12-17"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": "6-Dec 9:30"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "IIFL Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/lalbaba-engineering-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/lalbaba-engineering-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=lalbaba-engineering-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
+        "gmp": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/"
+      },
+      "gmpId": 1929,
+      "faceValue": "₹5 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in 2006, Lalbaba engineering is an engineering solutions company, specializing in high-performance seamless tubes, precision forgings, and integrated rail systems . Its strength lies in combining advanced metallurgy, precision manufacturing, and end-to-end solutions to serve critical industries like railways, automotive, energy, and industrial infrastructure.\n\nAs of June 30, 2026, it is India’s largest manufacturer of cold-finished seamless tubes and Second-largest overall for cold-",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
     {
       "slug": "social-worth-technologies-ipo",
       "ipoId": 3164,
@@ -48,9 +103,9 @@
       },
       "gmp": {
         "value": 0.0,
-        "percent": null,
+        "percent": 0.0,
         "xLot": null,
-        "updatedOn": "5-Dec 20:40"
+        "updatedOn": "6-Dec 5:55"
       },
       "subscription": {
         "total": null,
@@ -102,10 +157,10 @@
         "listing": "2026-12-16"
       },
       "gmp": {
-        "value": 7.0,
-        "percent": 1.99,
-        "xLot": 294.0,
-        "updatedOn": "5-Dec 23:37"
+        "value": 5.0,
+        "percent": 1.42,
+        "xLot": 210.0,
+        "updatedOn": "6-Dec 12:02"
       },
       "subscription": {
         "total": null,
@@ -160,7 +215,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "5-Dec 23:33"
+        "updatedOn": "6-Dec 11:57"
       },
       "subscription": {
         "total": null,
@@ -212,10 +267,10 @@
         "listing": "2026-12-16"
       },
       "gmp": {
-        "value": 3.0,
-        "percent": 2.31,
-        "xLot": 345.0,
-        "updatedOn": "5-Dec 23:37"
+        "value": 2.5,
+        "percent": 1.92,
+        "xLot": 287.5,
+        "updatedOn": "6-Dec 12:02"
       },
       "subscription": {
         "total": null,
@@ -270,7 +325,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "5-Dec 23:33"
+        "updatedOn": "6-Dec 12:02"
       },
       "subscription": {
         "total": null,
@@ -325,7 +380,7 @@
         "value": 4.0,
         "percent": 1.8,
         "xLot": 268.0,
-        "updatedOn": "5-Dec 23:37"
+        "updatedOn": "6-Dec 12:02"
       },
       "subscription": {
         "total": null,
@@ -380,7 +435,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "5-Dec 23:31"
+        "updatedOn": "6-Dec 12:01"
       },
       "subscription": {
         "total": null,
@@ -435,7 +490,7 @@
         "value": 29.0,
         "percent": 12.08,
         "xLot": 1740.0,
-        "updatedOn": "5-Dec 23:37"
+        "updatedOn": "6-Dec 12:02"
       },
       "subscription": {
         "total": null,
@@ -490,7 +545,7 @@
         "value": 2.0,
         "percent": 2.86,
         "xLot": 4000.0,
-        "updatedOn": "5-Dec 23:37"
+        "updatedOn": "6-Dec 12:02"
       },
       "subscription": {
         "total": null,
@@ -545,7 +600,7 @@
         "value": 17.0,
         "percent": 11.18,
         "xLot": 1666.0,
-        "updatedOn": "5-Dec 23:37"
+        "updatedOn": "6-Dec 12:02"
       },
       "subscription": {
         "total": null,
@@ -597,10 +652,10 @@
         "listing": "2026-12-14"
       },
       "gmp": {
-        "value": 4.0,
-        "percent": 4.94,
-        "xLot": 6400.0,
-        "updatedOn": "5-Dec 23:37"
+        "value": 8.0,
+        "percent": 9.88,
+        "xLot": 12800.0,
+        "updatedOn": "6-Dec 12:02"
       },
       "subscription": {
         "total": null,
@@ -655,7 +710,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "5-Dec 23:37"
+        "updatedOn": "6-Dec 12:02"
       },
       "subscription": {
         "total": null,

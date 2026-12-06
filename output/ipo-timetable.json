@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-05T20:05:52+00:00",
+  "scrapedAt": "2026-12-06T06:38:28+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,8 +9,8 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 332,
-    "mainboard": 125,
+    "total": 333,
+    "mainboard": 126,
     "sme": 207
   },
   "ipos": [
@@ -7955,6 +7955,30 @@
       "logo": "https://www.chittorgarh.net/images/ipo/veritas-finance-logo.png",
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2660,
+      "name": "Lalbaba Engineering Ltd.",
+      "slug": "lalbaba-engineering-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-10",
+        "close": "2026-12-14",
+        "allotment": "2026-12-15",
+        "refunds": "2026-12-16",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "10-Dec-2026",
+        "close": "14-Dec-2026",
+        "allotment": "15-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/lalbaba-engineering-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
       }
     },
