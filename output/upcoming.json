@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-06T20:05:40+00:00",
+  "scrapedAt": "2026-12-07T07:08:13+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,17 +15,72 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 13,
+    "upcoming": 11,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 13
+    "total": 11
   },
   "ipos": [
     {
-      "slug": "lalbaba-engineering-ipo",
-      "ipoId": 2660,
-      "name": "Lalbaba Engineering",
+      "slug": "oyo-ipo",
+      "ipoId": 2843,
+      "name": "OYO",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 12.0,
+        "max": 13.0,
+        "display": "₹12–13"
+      },
+      "lotSize": 1153,
+      "issueSize": "₹3350.00 Cr",
+      "issueSizeCr": 3350.0,
+      "freshIssueCr": 3350.0,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-11",
+        "close": "2026-12-15",
+        "allotment": "2026-12-16",
+        "listing": "2026-12-18"
+      },
+      "gmp": {
+        "value": 0.95,
+        "percent": 7.31,
+        "xLot": 1095.35,
+        "updatedOn": "7-Dec 12:34"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Axis Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/oravel-ipo-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/oyo-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=oyo-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
+        "gmp": "https://www.investorgain.com/gmp/oyo-ipo/2095/"
+      },
+      "gmpId": 2095,
+      "faceValue": "₹1 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated in 2012, Oravel Stays Limited , popularly known as OYO , is a multinational hospitality company that operates a technology-driven platform connecting property owners with travelers seeking affordable and quality accommodation.\n\nThe company partners with hotels, homes, resorts, and other hospitality establishments, enabling them to leverage OYO's technology, brand recognition, and operational expertise to improve occupancy, revenue, and customer experience.\n\nOYO provides a comprehens",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "atomberg-technologies-ipo",
+      "ipoId": 3227,
+      "name": "Atomberg Technologies",
       "type": "mainboard",
       "status": "upcoming",
       "exchange": "BSE, NSE",
@@ -36,6 +91,61 @@
         "display": null
       },
       "lotSize": null,
+      "issueSize": "₹0.0 Cr",
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 425.0,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-11",
+        "close": "2026-12-15",
+        "allotment": "2026-12-16",
+        "listing": "2026-12-18"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": "7-Dec 10:10"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "ICICI Securities",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/atomberg-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/atomberg-technologies-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=atomberg-technologies-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
+        "gmp": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/"
+      },
+      "gmpId": 2381,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in April 2012, Atomberg Technologies Limited develops and manufactures consumer appliances for Indian households under its Atomberg brand. The company also designs, manufactures and supplies proprietary components, including motors and electronic controllers, to business customers across various industries through its subsidiary, Atomberg Innovation Private Limited.\n\nThe company has developed an in-house technology platform covering motor design, power electronics, control systems, ",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "lalbaba-engineering-ipo",
+      "ipoId": 2660,
+      "name": "Lalbaba Engineering",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 400.0,
+        "max": 422.0,
+        "display": "₹400–422"
+      },
+      "lotSize": 35,
       "issueSize": "₹967.00 Cr",
       "issueSizeCr": 967.0,
       "freshIssueCr": 680.0,
@@ -47,10 +157,10 @@
         "listing": "2026-12-17"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": null,
-        "xLot": null,
-        "updatedOn": "6-Dec 9:30"
+        "value": 24.0,
+        "percent": 5.69,
+        "xLot": 840.0,
+        "updatedOn": "7-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -86,15 +196,15 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": null,
-        "max": null,
-        "display": null
+        "min": 170.0,
+        "max": 179.0,
+        "display": "₹170–179"
       },
-      "lotSize": null,
-      "issueSize": "₹0.0 Cr",
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 750.0,
-      "ofsCr": null,
+      "lotSize": 83,
+      "issueSize": "₹1418.81 Cr",
+      "issueSizeCr": 1418.81,
+      "freshIssueCr": 750.42,
+      "ofsCr": 668.39,
       "dates": {
         "open": "2026-12-10",
         "close": "2026-12-14",
@@ -104,8 +214,8 @@
       "gmp": {
         "value": 0.0,
         "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "6-Dec 5:55"
+        "xLot": 0.0,
+        "updatedOn": "7-Dec 12:32"
       },
       "subscription": {
         "total": null,
@@ -160,7 +270,7 @@
         "value": 5.0,
         "percent": 1.42,
         "xLot": 210.0,
-        "updatedOn": "6-Dec 23:37"
+        "updatedOn": "7-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -215,7 +325,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "6-Dec 23:35"
+        "updatedOn": "7-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -270,7 +380,7 @@
         "value": 2.5,
         "percent": 1.92,
         "xLot": 287.5,
-        "updatedOn": "6-Dec 23:37"
+        "updatedOn": "7-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -325,7 +435,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "6-Dec 23:33"
+        "updatedOn": "7-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -380,7 +490,7 @@
         "value": 4.0,
         "percent": 1.8,
         "xLot": 268.0,
-        "updatedOn": "6-Dec 23:37"
+        "updatedOn": "7-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -435,7 +545,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "6-Dec 23:28"
+        "updatedOn": "7-Dec 12:28"
       },
       "subscription": {
         "total": null,
@@ -487,10 +597,10 @@
         "listing": "2026-12-15"
       },
       "gmp": {
-        "value": 29.0,
-        "percent": 12.08,
-        "xLot": 1740.0,
-        "updatedOn": "6-Dec 23:37"
+        "value": 28.5,
+        "percent": 11.88,
+        "xLot": 1710.0,
+        "updatedOn": "7-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -516,226 +626,6 @@
       "saleType": "Fresh capital only",
       "about": "Incorporated on June 6, 2000, Mehta Hitech Industries Limited is engaged in the manufacturing of computer numerical control (“CNC”) and laser-based machinery and digital printing equipment. The Company offers machinery and equipment for applications across industries such as leather, textiles, pharmaceuticals, rubber, glass, ceramics, stone, marble, woodworking, metalworking, aerospace and automotive. The Company operates through four principal product segments: CO2 laser equipment, fibre laser ",
       "registrar": "Kfin Technologies Ltd."
-    },
-    {
-      "slug": "shreyas-fabtech-ipo",
-      "ipoId": 2466,
-      "name": "Shreyas Fabtech",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "NSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 66.0,
-        "max": 70.0,
-        "display": "₹66–70"
-      },
-      "lotSize": 2000,
-      "issueSize": "₹40.40 Cr",
-      "issueSizeCr": 40.4,
-      "freshIssueCr": 38.37,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-07",
-        "close": "2026-12-09",
-        "allotment": "2026-12-10",
-        "listing": "2026-12-14"
-      },
-      "gmp": {
-        "value": 2.0,
-        "percent": 2.86,
-        "xLot": 4000.0,
-        "updatedOn": "6-Dec 23:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Gretex Corporate",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/shreyas-fabtech-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/shreyas-fabtech-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=shreyas-fabtech-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/",
-        "gmp": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/"
-      },
-      "gmpId": 1797,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated in 2022, Shreyas Fabtech is an engineering company that manufactures precision-engineered metal components across industrial and infrastructure applications. Its product offerings include Hot Dip Galvanized components, Sub-assemblies components, Aluminium Extrusion Parts, Structural Fabrication parts, Deep Draw Components for Pneumatic Actuators and Panel Mounting Bracket. It also supplies fabricated parts and press parts like Telecommunication parts, diesel engine parts, diesel eng",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "gujarat-victory-forging-ipo",
-      "ipoId": 2975,
-      "name": "Gujarat Victory Forging",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 142.0,
-        "max": 152.0,
-        "display": "₹142–152"
-      },
-      "lotSize": 98,
-      "issueSize": "₹281.20 Cr",
-      "issueSizeCr": 281.2,
-      "freshIssueCr": 98.8,
-      "ofsCr": 182.4,
-      "dates": {
-        "open": "2026-12-07",
-        "close": "2026-12-09",
-        "allotment": "2026-12-10",
-        "listing": "2026-12-14"
-      },
-      "gmp": {
-        "value": 17.0,
-        "percent": 11.18,
-        "xLot": 1666.0,
-        "updatedOn": "6-Dec 23:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Monarch Networth Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/gvfl-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/gujarat-victory-forging-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=gujarat-victory-forging-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
-        "gmp": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/"
-      },
-      "gmpId": 2237,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in September 1990, Gujarat Victory Forgings Limited manufactures non-ferrous metal products through the processing and recycling of metal scrap.\n\nThe company's product portfolio includes high-purity copper cathodes (99.96%- 99.99% copper) and copper-related products, such as tubes, pipes, ingots, busbars, rods, and master alloys (copper arsenic, phosphorus, nickel, chromium zirconium, and silicon alloys). These products are used in various industries, including power infrastructure,",
-      "registrar": "Kfin Technologies Ltd."
-    },
-    {
-      "slug": "yogiraj-powertech-ipo",
-      "ipoId": 2996,
-      "name": "Yogiraj Powertech",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "NSE SME",
-      "pricingMethod": "Fixed Price",
-      "priceBand": {
-        "min": 81.0,
-        "max": 81.0,
-        "display": "₹81"
-      },
-      "lotSize": 1600,
-      "issueSize": "₹52.73 Cr",
-      "issueSizeCr": 52.73,
-      "freshIssueCr": 50.03,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-07",
-        "close": "2026-12-09",
-        "allotment": "2026-12-10",
-        "listing": "2026-12-14"
-      },
-      "gmp": {
-        "value": 8.0,
-        "percent": 9.88,
-        "xLot": 12800.0,
-        "updatedOn": "6-Dec 23:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Finshore Management",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/yogiraj-ipo-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/yogiraj-powertech-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=yogiraj-powertech-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/yogiraj-powertech-ipo/2996/",
-        "gmp": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/"
-      },
-      "gmpId": 2258,
-      "faceValue": "₹10 per share",
-      "issueType": "Fixed Price IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated on March 29, 2010, Yogiraj Powertech Limited is engaged in the execution of turnkey Engineering, Procurement and Commissioning (“EPC”) projects across electrical, mechanical and automation domains, with a focus on public sector infrastructure. The Company undertakes EPC projects involving the design, supply, installation, testing and commissioning of electrical power distribution systems, substations, pumping stations, water supply networks and Supervisory Control and Data Acquisiti",
-      "registrar": "Integrated Registry Management Services Pvt.Ltd."
-    },
-    {
-      "slug": "cloud-interiors-ipo",
-      "ipoId": 3146,
-      "name": "Cloud Interiors",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "BSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 64.0,
-        "max": 66.0,
-        "display": "₹64–66"
-      },
-      "lotSize": 2000,
-      "issueSize": "₹43.03 Cr",
-      "issueSizeCr": 43.03,
-      "freshIssueCr": 34.28,
-      "ofsCr": 6.6,
-      "dates": {
-        "open": "2026-12-07",
-        "close": "2026-12-09",
-        "allotment": "2026-12-10",
-        "listing": "2026-12-14"
-      },
-      "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "6-Dec 23:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Axial Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/cloud-interiors-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/cloud-interiors-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=cloud-interiors-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/",
-        "gmp": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/"
-      },
-      "gmpId": 2300,
-      "faceValue": "₹5 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated on September 16, 2014, Cloud Interiors Limited is engaged in providing comprehensive interior fit-out and contracting solutions for corporate and commercial spaces across India. Its services cater to a range of environments, including corporate offices, research and development facilities, laboratories, lounges, flexible workspaces, hospitals and commercial retail outlets. The Company primarily undertakes end-to-end interior contracting projects, covering interior, mechanical, elect",
-      "registrar": "Bigshare Services Pvt.Ltd."
     }
   ]
 }

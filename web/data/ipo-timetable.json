@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-06T20:05:46+00:00",
+  "scrapedAt": "2026-12-07T07:08:22+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,8 +9,8 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 333,
-    "mainboard": 126,
+    "total": 335,
+    "mainboard": 128,
     "sme": 207
   },
   "ipos": [
@@ -7736,7 +7736,7 @@
         "allotment": "10-Dec-2026",
         "listing": null
       },
-      "logo": "https://www.chittorgarh.net/images/ipo/gvfl-logo.png",
+      "logo": "https://www.chittorgarh.net/images/ipo/gujarat-victory-forgings.png",
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
@@ -8003,6 +8003,54 @@
       "logo": "https://www.chittorgarh.net/images/ipo/fibe.png",
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 3227,
+      "name": "Atomberg Technologies Ltd.",
+      "slug": "atomberg-technologies-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-11",
+        "close": "2026-12-15",
+        "allotment": "2026-12-16",
+        "refunds": "2026-12-17",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "11-Dec-2026",
+        "close": "15-Dec-2026",
+        "allotment": "16-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/atomberg-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2843,
+      "name": "Oravel Stays Ltd.",
+      "slug": "oyo-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-11",
+        "close": "2026-12-15",
+        "allotment": "2026-12-16",
+        "refunds": "2026-12-17",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "11-Dec-2026",
+        "close": "15-Dec-2026",
+        "allotment": "16-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/oravel-ipo-logo.jpg",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
       }
     }
