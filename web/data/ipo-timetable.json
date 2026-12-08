@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-08T01:36:05+00:00",
+  "scrapedAt": "2026-12-08T17:54:24+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,9 +9,9 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 335,
+    "total": 336,
     "mainboard": 128,
-    "sme": 207
+    "sme": 208
   },
   "ipos": [
     {
@@ -7464,13 +7464,13 @@
         "close": "2026-12-03",
         "allotment": "2026-12-04",
         "refunds": "2026-12-07",
-        "listing": null
+        "listing": "2026-12-08"
       },
       "displayDates": {
         "open": "01-Dec-2026",
         "close": "03-Dec-2026",
         "allotment": "04-Dec-2026",
-        "listing": null
+        "listing": "08-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/aj-packaging-logo.jpg",
       "urls": {
@@ -7512,13 +7512,13 @@
         "close": "2026-12-04",
         "allotment": "2026-12-07",
         "refunds": "2026-12-08",
-        "listing": null
+        "listing": "2026-12-09"
       },
       "displayDates": {
         "open": "02-Dec-2026",
         "close": "04-Dec-2026",
         "allotment": "07-Dec-2026",
-        "listing": null
+        "listing": "09-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/monomark-engineering-logo.png",
       "urls": {
@@ -7536,13 +7536,13 @@
         "close": "2026-12-04",
         "allotment": "2026-12-07",
         "refunds": "2026-12-08",
-        "listing": null
+        "listing": "2026-12-09"
       },
       "displayDates": {
         "open": "02-Dec-2026",
         "close": "04-Dec-2026",
         "allotment": "07-Dec-2026",
-        "listing": null
+        "listing": "09-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/main-swara-logo.png",
       "urls": {
@@ -8028,6 +8028,30 @@
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2744,
+      "name": "Govindah Nutrition Ltd.",
+      "slug": "govindah-nutrition-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-11",
+        "close": "2026-12-15",
+        "allotment": "2026-12-16",
+        "refunds": "2026-12-17",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "11-Dec-2026",
+        "close": "15-Dec-2026",
+        "allotment": "16-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/govindah-ipo-logo.jpg",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
       }
     },
     {

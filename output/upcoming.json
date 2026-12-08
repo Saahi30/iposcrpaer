@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-08T01:35:58+00:00",
+  "scrapedAt": "2026-12-08T17:54:17+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,13 +15,123 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 8,
+    "upcoming": 10,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 8
+    "total": 10
   },
   "ipos": [
+    {
+      "slug": "svatantra-microfin-ipo",
+      "ipoId": 3220,
+      "name": "Svatantra Microfin",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "₹3000.00 Cr",
+      "issueSizeCr": 3000.0,
+      "freshIssueCr": 1500.0,
+      "ofsCr": 1500.0,
+      "dates": {
+        "open": "2027-03-18",
+        "close": null,
+        "allotment": null,
+        "listing": null
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": "8-Dec 16:10"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Axis Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/svatantra-microfin-limited-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/svatantra-microfin-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=svatantra-microfin-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
+        "gmp": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/"
+      },
+      "gmpId": 2374,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in February 2012, Svatantra Microfin Limited is a non-banking financial company–microfinance institution (NBFC-MFI) focused on providing financial services to economically weaker and financially underserved borrowers across India. The Company primarily offers microfinance loans through the Joint Liability Group (JLG) lending model, with a strong focus on women borrowers in rural and semi-urban areas. It also provides individual loans to select non-JLG borrowers through a dedicated l",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "govindah-nutrition-ipo",
+      "ipoId": 2744,
+      "name": "Govindah Nutrition",
+      "type": "sme",
+      "status": "upcoming",
+      "exchange": "BSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 169.0,
+        "max": 178.0,
+        "display": "₹169–178"
+      },
+      "lotSize": 800,
+      "issueSize": "₹72.08 Cr",
+      "issueSizeCr": 72.08,
+      "freshIssueCr": 68.45,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-11",
+        "close": "2026-12-15",
+        "allotment": "2026-12-16",
+        "listing": "2026-12-18"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "8-Dec 22:59"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Corpwis Advisors",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/govindah-ipo-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/govindah-nutrition-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=govindah-nutrition-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
+        "gmp": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/"
+      },
+      "gmpId": 2002,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated on November 7, 2017, Govindah Nutrition Limited is engaged in the collection, processing and distribution of packaged milk and milk-based products under the brand name “Govin”. The Company offers a portfolio of packaged dairy products comprising six variants of milk and value-added dairy products, including curd (dahi), chaach, paneer and ghee. Its milk portfolio includes full cream milk, cow milk, enriched standard milk, daily fresh toned milk and double-toned milk. The Company cat",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
     {
       "slug": "oyo-ipo",
       "ipoId": 2843,
@@ -47,10 +157,10 @@
         "listing": "2026-12-18"
       },
       "gmp": {
-        "value": 0.65,
-        "percent": 5.0,
-        "xLot": 749.45,
-        "updatedOn": "8-Dec 6:55"
+        "value": 0.3,
+        "percent": 2.31,
+        "xLot": 345.9,
+        "updatedOn": "8-Dec 22:55"
       },
       "subscription": {
         "total": null,
@@ -86,15 +196,15 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": null,
-        "max": null,
-        "display": null
+        "min": 120.0,
+        "max": 127.0,
+        "display": "₹120–127"
       },
-      "lotSize": null,
-      "issueSize": "₹0.0 Cr",
-      "issueSizeCr": 0.0,
+      "lotSize": 118,
+      "issueSize": "₹1329.57 Cr",
+      "issueSizeCr": 1329.57,
       "freshIssueCr": 425.0,
-      "ofsCr": null,
+      "ofsCr": 904.57,
       "dates": {
         "open": "2026-12-11",
         "close": "2026-12-15",
@@ -102,10 +212,10 @@
         "listing": "2026-12-18"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "8-Dec 5:55"
+        "value": 25.5,
+        "percent": 20.08,
+        "xLot": 3009.0,
+        "updatedOn": "8-Dec 23:02"
       },
       "subscription": {
         "total": null,
@@ -157,10 +267,10 @@
         "listing": "2026-12-17"
       },
       "gmp": {
-        "value": 29.0,
-        "percent": 6.87,
-        "xLot": 1015.0,
-        "updatedOn": "8-Dec 7:02"
+        "value": 50.5,
+        "percent": 11.97,
+        "xLot": 1767.5,
+        "updatedOn": "8-Dec 23:02"
       },
       "subscription": {
         "total": null,
@@ -212,10 +322,10 @@
         "listing": "2026-12-17"
       },
       "gmp": {
-        "value": 8.0,
-        "percent": 4.47,
-        "xLot": 664.0,
-        "updatedOn": "8-Dec 7:02"
+        "value": 7.0,
+        "percent": 3.91,
+        "xLot": 581.0,
+        "updatedOn": "8-Dec 23:02"
       },
       "subscription": {
         "total": null,
@@ -270,7 +380,7 @@
         "value": 5.0,
         "percent": 1.42,
         "xLot": 210.0,
-        "updatedOn": "8-Dec 7:02"
+        "updatedOn": "8-Dec 23:02"
       },
       "subscription": {
         "total": null,
@@ -325,7 +435,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "8-Dec 6:56"
+        "updatedOn": "8-Dec 22:57"
       },
       "subscription": {
         "total": null,
@@ -377,10 +487,10 @@
         "listing": "2026-12-16"
       },
       "gmp": {
-        "value": 2.5,
-        "percent": 1.92,
-        "xLot": 287.5,
-        "updatedOn": "8-Dec 7:02"
+        "value": 2.0,
+        "percent": 1.54,
+        "xLot": 230.0,
+        "updatedOn": "8-Dec 23:02"
       },
       "subscription": {
         "total": null,
@@ -435,7 +545,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "8-Dec 6:59"
+        "updatedOn": "8-Dec 22:59"
       },
       "subscription": {
         "total": null,
