@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-07T07:08:13+00:00",
+  "scrapedAt": "2026-12-08T01:35:58+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,11 +15,11 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 11,
+    "upcoming": 8,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 11
+    "total": 8
   },
   "ipos": [
     {
@@ -47,10 +47,10 @@
         "listing": "2026-12-18"
       },
       "gmp": {
-        "value": 0.95,
-        "percent": 7.31,
-        "xLot": 1095.35,
-        "updatedOn": "7-Dec 12:34"
+        "value": 0.65,
+        "percent": 5.0,
+        "xLot": 749.45,
+        "updatedOn": "8-Dec 6:55"
       },
       "subscription": {
         "total": null,
@@ -103,9 +103,9 @@
       },
       "gmp": {
         "value": 0.0,
-        "percent": null,
+        "percent": 0.0,
         "xLot": null,
-        "updatedOn": "7-Dec 10:10"
+        "updatedOn": "8-Dec 5:55"
       },
       "subscription": {
         "total": null,
@@ -157,10 +157,10 @@
         "listing": "2026-12-17"
       },
       "gmp": {
-        "value": 24.0,
-        "percent": 5.69,
-        "xLot": 840.0,
-        "updatedOn": "7-Dec 12:37"
+        "value": 29.0,
+        "percent": 6.87,
+        "xLot": 1015.0,
+        "updatedOn": "8-Dec 7:02"
       },
       "subscription": {
         "total": null,
@@ -212,10 +212,10 @@
         "listing": "2026-12-17"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "7-Dec 12:32"
+        "value": 8.0,
+        "percent": 4.47,
+        "xLot": 664.0,
+        "updatedOn": "8-Dec 7:02"
       },
       "subscription": {
         "total": null,
@@ -270,7 +270,7 @@
         "value": 5.0,
         "percent": 1.42,
         "xLot": 210.0,
-        "updatedOn": "7-Dec 12:37"
+        "updatedOn": "8-Dec 7:02"
       },
       "subscription": {
         "total": null,
@@ -325,7 +325,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "7-Dec 12:37"
+        "updatedOn": "8-Dec 6:56"
       },
       "subscription": {
         "total": null,
@@ -380,7 +380,7 @@
         "value": 2.5,
         "percent": 1.92,
         "xLot": 287.5,
-        "updatedOn": "7-Dec 12:37"
+        "updatedOn": "8-Dec 7:02"
       },
       "subscription": {
         "total": null,
@@ -435,7 +435,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "7-Dec 12:37"
+        "updatedOn": "8-Dec 6:59"
       },
       "subscription": {
         "total": null,
@@ -461,171 +461,6 @@
       "saleType": "Fresh capital only",
       "about": "Incorporated on October 11, 2024, Aditya Creative Ornaments Limited is engaged in the designing, development and manufacturing of contemporary and lightweight gold jewellery, primarily under a Business-to-Business (“B2B”) model. The Company offers a diversified portfolio of gold jewellery in 14, 18, 20 and 22 carat purity variants, including rings, earrings, pendants, necklaces and bracelets. Its products cater to daily wear, festive and bridal segments and include jewellery studded with cubic z",
       "registrar": "Integrated Registry Management Services Pvt.Ltd."
-    },
-    {
-      "slug": "milestone-gears-ipo",
-      "ipoId": 2799,
-      "name": "Milestone Gears",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 211.0,
-        "max": 222.0,
-        "display": "₹211–222"
-      },
-      "lotSize": 67,
-      "issueSize": "₹975.00 Cr",
-      "issueSizeCr": 975.0,
-      "freshIssueCr": 800.0,
-      "ofsCr": 175.0,
-      "dates": {
-        "open": "2026-12-08",
-        "close": "2026-12-10",
-        "allotment": "2026-12-11",
-        "listing": "2026-12-15"
-      },
-      "gmp": {
-        "value": 4.0,
-        "percent": 1.8,
-        "xLot": 268.0,
-        "updatedOn": "7-Dec 12:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "JM Financial",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/milestone-gears-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/milestone-gears-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=milestone-gears-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
-        "gmp": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/"
-      },
-      "gmpId": 2053,
-      "faceValue": "₹2 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in April 1984, Milestone Gears Limited is an Indian manufacturer of high-precision transmission components used in tractors, construction equipment, electric vehicles (EVs), locomotives, windmills and other heavy industries. With over 40 years of experience, the company has established itself as a recognised supplier of complex engineered components to leading domestic and international original equipment manufacturers (OEMs).\n\nThe company's product portfolio includes bull gears, tr",
-      "registrar": "Kfin Technologies Ltd."
-    },
-    {
-      "slug": "mother-agri-food-ipo",
-      "ipoId": 2814,
-      "name": "Mother Agri Food",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "BSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 40.0,
-        "max": 42.0,
-        "display": "₹40–42"
-      },
-      "lotSize": 3000,
-      "issueSize": "₹26.57 Cr",
-      "issueSizeCr": 26.57,
-      "freshIssueCr": 25.24,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-08",
-        "close": "2026-12-10",
-        "allotment": "2026-12-11",
-        "listing": "2026-12-15"
-      },
-      "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "7-Dec 12:28"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Finshore Management",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/mother-agri-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/mother-agri-food-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=mother-agri-food-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/",
-        "gmp": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/"
-      },
-      "gmpId": 2068,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated on September 22, 2023, as Mother Agri Food Limited, the Company is engaged in the procurement, processing and supply of agricultural commodities, primarily under a business-to-business (“B2B”) model. The Company deals in a diversified range of agricultural commodities, including wheat, groundnut, groundnut seeds, groundnut husk, cumin seeds, sesame seeds, soyabean, castor seeds, kalonji, chickpeas and coriander seeds. Its product portfolio covers cereals, oilseeds, spices, pulses an",
-      "registrar": "Purva Sharegistry (India) Pvt.Ltd."
-    },
-    {
-      "slug": "mehta-hitech-ipo",
-      "ipoId": 2833,
-      "name": "Mehta Hitech",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 225.0,
-        "max": 240.0,
-        "display": "₹225–240"
-      },
-      "lotSize": 60,
-      "issueSize": "₹153.50 Cr",
-      "issueSizeCr": 153.5,
-      "freshIssueCr": 153.5,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-08",
-        "close": "2026-12-10",
-        "allotment": "2026-12-11",
-        "listing": "2026-12-15"
-      },
-      "gmp": {
-        "value": 28.5,
-        "percent": 11.88,
-        "xLot": 1710.0,
-        "updatedOn": "7-Dec 12:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Beeline Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/mehta-hitech-ipo-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/mehta-hitech-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=mehta-hitech-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
-        "gmp": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/"
-      },
-      "gmpId": 2086,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated on June 6, 2000, Mehta Hitech Industries Limited is engaged in the manufacturing of computer numerical control (“CNC”) and laser-based machinery and digital printing equipment. The Company offers machinery and equipment for applications across industries such as leather, textiles, pharmaceuticals, rubber, glass, ceramics, stone, marble, woodworking, metalworking, aerospace and automotive. The Company operates through four principal product segments: CO2 laser equipment, fibre laser ",
-      "registrar": "Kfin Technologies Ltd."
     }
   ]
 }
