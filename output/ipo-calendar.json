@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-08T17:54:22+00:00",
+  "scrapedAt": "2026-12-09T03:28:48+00:00",
   "source": {
     "mainboard": "https://www.chittorgarh.com/calendar/ipo-calendar/1/",
     "sme": "https://www.chittorgarh.com/calendar/sme-ipo-calendar/2/"
@@ -17,11 +17,11 @@
     }
   ],
   "summary": {
-    "totalEvents": 63,
-    "mainboard": 38,
+    "totalEvents": 64,
+    "mainboard": 39,
     "sme": 25,
     "byEventType": {
-      "allotment": 5,
+      "allotment": 6,
       "close": 27,
       "listing": 3,
       "open": 26,
@@ -38,8 +38,8 @@
         "sme": "https://www.chittorgarh.com/calendar/sme-ipo-calendar/2/?month=12&year=2026"
       },
       "summary": {
-        "total": 63,
-        "mainboard": 38,
+        "total": 64,
+        "mainboard": 39,
         "sme": 25
       },
       "byDate": {
@@ -550,6 +550,25 @@
           }
         ],
         "2026-12-08": [
+          {
+            "title": "Encube Ethicals IPO Allotment Status",
+            "company": "Encube Ethicals",
+            "eventType": "allotment",
+            "date": "2026-12-08",
+            "dateEnd": "2026-12-08",
+            "details": "The allotment status of Encube Ethicals Ltd. IPO is now available online. The public issue of Encube Ethicals IPO was open on Dec 3, 2026 and closed for subscription on Dec 7, 2026. The equity shares",
+            "type": "mainboard",
+            "slug": "encube-ethicals-ipo",
+            "ipoId": 3211,
+            "eventId": 15977,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/encube-ethicals-ipo/3211/#15977",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Encube%20Ethicals%20IPO%20Allotment%20Status&location=&dates=20261208/20261209&details=The%20allotment%20status%20of%20Encube%20Ethicals%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Encube%20Ethicals%20IPO%20was%20open%20on%20Dec%203%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%207%2C%202026.%20The%20equity%20shares%20"
+            }
+          },
           {
             "title": "Integris Medtech IPO Closes on Dec 8, 2026",
             "company": "Integris Medtech",
@@ -1551,6 +1570,25 @@
             "news": "https://www.chittorgarh.com/ipo_news/monomark-engineering-ipo/2972/#15968",
             "chittorgarh": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
             "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Monomark%20Engineering%20(India)%20IPO%20Allotment%20Status&location=&dates=20261207/20261208&details=The%20allotment%20status%20of%20Monomark%20Engineering%20(India)%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Monomark%20Engineering%20(India)%20IPO%20was%20open%20on%20Dec%202%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%204"
+          }
+        },
+        {
+          "title": "Encube Ethicals IPO Allotment Status",
+          "company": "Encube Ethicals",
+          "eventType": "allotment",
+          "date": "2026-12-08",
+          "dateEnd": "2026-12-08",
+          "details": "The allotment status of Encube Ethicals Ltd. IPO is now available online. The public issue of Encube Ethicals IPO was open on Dec 3, 2026 and closed for subscription on Dec 7, 2026. The equity shares",
+          "type": "mainboard",
+          "slug": "encube-ethicals-ipo",
+          "ipoId": 3211,
+          "eventId": 15977,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/encube-ethicals-ipo/3211/#15977",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Encube%20Ethicals%20IPO%20Allotment%20Status&location=&dates=20261208/20261209&details=The%20allotment%20status%20of%20Encube%20Ethicals%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Encube%20Ethicals%20IPO%20was%20open%20on%20Dec%203%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%207%2C%202026.%20The%20equity%20shares%20"
           }
         },
         {
@@ -2768,6 +2806,25 @@
         "news": "https://www.chittorgarh.com/ipo_news/monomark-engineering-ipo/2972/#15968",
         "chittorgarh": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
         "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Monomark%20Engineering%20(India)%20IPO%20Allotment%20Status&location=&dates=20261207/20261208&details=The%20allotment%20status%20of%20Monomark%20Engineering%20(India)%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Monomark%20Engineering%20(India)%20IPO%20was%20open%20on%20Dec%202%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%204"
+      }
+    },
+    {
+      "title": "Encube Ethicals IPO Allotment Status",
+      "company": "Encube Ethicals",
+      "eventType": "allotment",
+      "date": "2026-12-08",
+      "dateEnd": "2026-12-08",
+      "details": "The allotment status of Encube Ethicals Ltd. IPO is now available online. The public issue of Encube Ethicals IPO was open on Dec 3, 2026 and closed for subscription on Dec 7, 2026. The equity shares",
+      "type": "mainboard",
+      "slug": "encube-ethicals-ipo",
+      "ipoId": 3211,
+      "eventId": 15977,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/encube-ethicals-ipo/3211/#15977",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Encube%20Ethicals%20IPO%20Allotment%20Status&location=&dates=20261208/20261209&details=The%20allotment%20status%20of%20Encube%20Ethicals%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Encube%20Ethicals%20IPO%20was%20open%20on%20Dec%203%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%207%2C%202026.%20The%20equity%20shares%20"
       }
     },
     {

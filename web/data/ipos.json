@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-08T17:54:17+00:00",
+  "scrapedAt": "2026-12-09T03:28:43+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -16,13 +16,233 @@
   },
   "summary": {
     "open": 11,
-    "upcoming": 10,
+    "upcoming": 6,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 21
+    "total": 17
   },
   "ipos": [
+    {
+      "slug": "veritas-finance-ipo",
+      "ipoId": 2006,
+      "name": "Veritas Finance",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 333.0,
+        "max": 351.0,
+        "display": "₹333–351"
+      },
+      "lotSize": 42,
+      "issueSize": "₹1183.57 Cr",
+      "issueSizeCr": 1183.57,
+      "freshIssueCr": 900.0,
+      "ofsCr": 283.57,
+      "dates": {
+        "open": "2026-12-09",
+        "close": "2026-12-11",
+        "allotment": "2026-12-14",
+        "listing": "2026-12-16"
+      },
+      "gmp": {
+        "value": 5.0,
+        "percent": 1.42,
+        "xLot": 210.0,
+        "updatedOn": "9-Dec 8:37"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "ICICI Securities",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/veritas-finance-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/veritas-finance-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=veritas-finance-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
+        "gmp": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/"
+      },
+      "gmpId": 1614,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Its loan portfolio includes small business loans, home loans, used commercial vehicle loans and working capital loans. The company mainly serves borrowers with limited access to formal financing. It also offers affordable housing loans to low-income borrowers, secured vehicle loans to small transport operators and unsecured working capital loans to small business owners. It has also introduced loan products for women entrepreneurs.\n\nAs of September 30, 2026, the company had relationships with 33",
+      "registrar": "Kfin Technologies Ltd."
+    },
+    {
+      "slug": "sobo-films-holdings-ipo",
+      "ipoId": 2717,
+      "name": "Sobo Films Holdings",
+      "type": "sme",
+      "status": "open",
+      "exchange": "BSE SME",
+      "pricingMethod": "Fixed Price",
+      "priceBand": {
+        "min": 81.0,
+        "max": 81.0,
+        "display": "₹81"
+      },
+      "lotSize": 1600,
+      "issueSize": "₹27.80 Cr",
+      "issueSizeCr": 27.8,
+      "freshIssueCr": 26.39,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-09",
+        "close": "2026-12-11",
+        "allotment": "2026-12-14",
+        "listing": "2026-12-16"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "9-Dec 8:36"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Comfort Securities",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/sobo-films-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/sobo-films-holdings-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=sobo-films-holdings-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/",
+        "gmp": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/"
+      },
+      "gmpId": 1976,
+      "faceValue": "₹10 per share",
+      "issueType": "Fixed Price IPO",
+      "saleType": "Fresh capital only",
+      "about": "Sobo Films Holding is a multimedia content production company offering end-to-end services — from concept development to final delivery — for broadcasters, TV channels, OTT, and digital media platforms. It offers comprehensive services, including creative ideation, casting, production management, shooting, post-production, and client coordination.\n\nIts integrated production setup also handles campaign creation, promotional content, and cross-platform coordination.",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
+      "slug": "incred-holdings-ipo",
+      "ipoId": 2797,
+      "name": "InCred Holdings",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 123.0,
+        "max": 130.0,
+        "display": "₹123–130"
+      },
+      "lotSize": 115,
+      "issueSize": "₹1494.05 Cr",
+      "issueSizeCr": 1494.05,
+      "freshIssueCr": 750.0,
+      "ofsCr": 744.05,
+      "dates": {
+        "open": "2026-12-09",
+        "close": "2026-12-11",
+        "allotment": "2026-12-14",
+        "listing": "2026-12-16"
+      },
+      "gmp": {
+        "value": 2.0,
+        "percent": 1.54,
+        "xLot": 230.0,
+        "updatedOn": "9-Dec 8:37"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "IIFL Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/incred-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/incred-holdings-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=incred-holdings-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
+        "gmp": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/"
+      },
+      "gmpId": 2051,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "The company carries out most of its business through its material subsidiary, InCred Financial Services Limited (IFSL), a retail-focused Non-Banking Financial Company (NBFC) registered with the Reserve Bank of India (RBI). Through IFSL, InCred provides a range of loan products to individuals, businesses and financial institutions. Its lending portfolio includes Personal Loans, Student Loans, Secured Business Loans, Specialized MSME Loans and Lending to Financial Institutions.\n\nInCred focuses on ",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "aditya-creative-ornaments-ipo",
+      "ipoId": 3237,
+      "name": "Aditya Creative Ornaments",
+      "type": "sme",
+      "status": "open",
+      "exchange": "NSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 101.0,
+        "max": 106.0,
+        "display": "₹101–106"
+      },
+      "lotSize": 1200,
+      "issueSize": "₹55.08 Cr",
+      "issueSizeCr": 55.08,
+      "freshIssueCr": 52.28,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-09",
+        "close": "2026-12-11",
+        "allotment": "2026-12-14",
+        "listing": "2026-12-16"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "9-Dec 8:35"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "SVK Finvalue Advisors",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/aco-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/aditya-creative-ornaments-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=aditya-creative-ornaments-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
+        "gmp": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/"
+      },
+      "gmpId": 2391,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated on October 11, 2024, Aditya Creative Ornaments Limited is engaged in the designing, development and manufacturing of contemporary and lightweight gold jewellery, primarily under a Business-to-Business (“B2B”) model. The Company offers a diversified portfolio of gold jewellery in 14, 18, 20 and 22 carat purity variants, including rings, earrings, pendants, necklaces and bracelets. Its products cater to daily wear, festive and bridal segments and include jewellery studded with cubic z",
+      "registrar": "Integrated Registry Management Services Pvt.Ltd."
+    },
     {
       "slug": "milestone-gears-ipo",
       "ipoId": 2799,
@@ -51,7 +271,7 @@
         "value": 5.0,
         "percent": 2.25,
         "xLot": 335.0,
-        "updatedOn": "8-Dec 23:02"
+        "updatedOn": "9-Dec 8:37"
       },
       "subscription": {
         "total": 0.17,
@@ -157,7 +377,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "8-Dec 23:02"
+        "updatedOn": "9-Dec 8:36"
       },
       "subscription": {
         "total": 0.09,
@@ -257,8 +477,8 @@
       },
       "lotSize": 60,
       "issueSize": "₹153.50 Cr",
-      "issueSizeCr": 153.5,
-      "freshIssueCr": 153.5,
+      "issueSizeCr": 153.24,
+      "freshIssueCr": 153.24,
       "ofsCr": null,
       "dates": {
         "open": "2026-12-08",
@@ -267,10 +487,10 @@
         "listing": "2026-12-15"
       },
       "gmp": {
-        "value": 23.0,
-        "percent": 9.58,
-        "xLot": 1380.0,
-        "updatedOn": "8-Dec 23:02"
+        "value": 24.5,
+        "percent": 10.21,
+        "xLot": 1470.0,
+        "updatedOn": "9-Dec 8:37"
       },
       "subscription": {
         "total": 1.31,
@@ -383,7 +603,7 @@
         "value": 3.0,
         "percent": 4.29,
         "xLot": 6000.0,
-        "updatedOn": "8-Dec 23:02"
+        "updatedOn": "9-Dec 8:37"
       },
       "subscription": {
         "total": 2.4,
@@ -496,7 +716,7 @@
         "value": 5.5,
         "percent": 3.62,
         "xLot": 539.0,
-        "updatedOn": "8-Dec 23:02"
+        "updatedOn": "9-Dec 8:37"
       },
       "subscription": {
         "total": 1.25,
@@ -602,7 +822,7 @@
         "value": 14.0,
         "percent": 17.28,
         "xLot": 22400.0,
-        "updatedOn": "8-Dec 23:02"
+        "updatedOn": "9-Dec 8:37"
       },
       "subscription": {
         "total": 0.41,
@@ -687,7 +907,7 @@
         "value": 5.0,
         "percent": 7.58,
         "xLot": 10000.0,
-        "updatedOn": "8-Dec 23:02"
+        "updatedOn": "9-Dec 8:37"
       },
       "subscription": {
         "total": 2.42,
@@ -766,416 +986,6 @@
       "registrar": "Bigshare Services Pvt.Ltd."
     },
     {
-      "slug": "integris-medtech-ipo",
-      "ipoId": 2774,
-      "name": "Integris Medtech",
-      "type": "mainboard",
-      "status": "open",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 450.0,
-        "max": 473.0,
-        "display": "₹450–473"
-      },
-      "lotSize": 31,
-      "issueSize": "₹1112.60 Cr",
-      "issueSizeCr": 1112.6,
-      "freshIssueCr": 600.0,
-      "ofsCr": 512.6,
-      "dates": {
-        "open": "2026-12-04",
-        "close": "2026-12-08",
-        "allotment": "2026-12-09",
-        "listing": "2026-12-11"
-      },
-      "gmp": {
-        "value": 4.0,
-        "percent": 0.85,
-        "xLot": 124.0,
-        "updatedOn": "8-Dec 23:02"
-      },
-      "subscription": {
-        "total": 1.97,
-        "byCategory": [
-          {
-            "Category": "Anchor",
-            "Subscription (x)": "1",
-            "Shares Offered*": "1,05,85,015",
-            "Shares bid for": "1,05,85,015",
-            "Total Amt* (₹ Cr.)": "500.671"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "1.52",
-            "Shares Offered*": "70,56,676",
-            "Shares bid for": "1,07,02,068",
-            "Total Amt* (₹ Cr.)": "506.208"
-          },
-          {
-            "Category": "NII",
-            "Subscription (x)": "2.85",
-            "Shares Offered*": "35,28,338",
-            "Shares bid for": "1,00,73,140",
-            "Total Amt* (₹ Cr.)": "476.460"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "2.72",
-            "Shares Offered*": "23,52,226",
-            "Shares bid for": "63,98,958",
-            "Total Amt* (₹ Cr.)": "302.671"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "3.12",
-            "Shares Offered*": "11,76,112",
-            "Shares bid for": "36,74,182",
-            "Total Amt* (₹ Cr.)": "173.789"
-          },
-          {
-            "Category": "Retail",
-            "Subscription (x)": "2.00",
-            "Shares Offered*": "23,52,225",
-            "Shares bid for": "47,15,162",
-            "Total Amt* (₹ Cr.)": "223.027"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "1.97",
-            "Shares Offered*": "1,29,37,239",
-            "Shares bid for": "2,54,90,370",
-            "Total Amt* (₹ Cr.)": "1,205.695"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "ICICI Securities",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/integris-medtech-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/integris-medtech-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=integris-medtech-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
-        "gmp": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/"
-      },
-      "gmpId": 2029,
-      "faceValue": "₹1 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in 2008, Integris Medtech Ltd is a diversified India-based global medical products and laboratory solutions company. The company develops, manufactures, commercialises, and sells a broad portfolio of medical devices and solutions spanning cardiovascular devices, clinical diagnostics, and scientific laboratory solutions.\n\nIntegris Medtech operates manufacturing facilities in India, Germany, and the Netherlands, supplying products to more than 65 international markets across India, Eu",
-      "registrar": "Kfin Technologies Ltd."
-    },
-    {
-      "slug": "travelstack-tech-ipo",
-      "ipoId": 2811,
-      "name": "Travelstack Tech",
-      "type": "mainboard",
-      "status": "open",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 166.0,
-        "max": 175.0,
-        "display": "₹166–175"
-      },
-      "lotSize": 85,
-      "issueSize": "₹662.65 Cr",
-      "issueSizeCr": 662.65,
-      "freshIssueCr": 200.0,
-      "ofsCr": 462.65,
-      "dates": {
-        "open": "2026-12-04",
-        "close": "2026-12-08",
-        "allotment": "2026-12-09",
-        "listing": "2026-12-11"
-      },
-      "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "8-Dec 23:02"
-      },
-      "subscription": {
-        "total": 0.96,
-        "byCategory": [
-          {
-            "Category": "Anchor",
-            "Subscription (x)": "1",
-            "Shares Offered*": "1,70,39,613",
-            "Shares bid for": "1,70,39,613",
-            "Total Amt* (₹ Cr.)": "298.193"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "1.42",
-            "Shares Offered*": "1,13,59,743",
-            "Shares bid for": "1,61,80,855",
-            "Total Amt* (₹ Cr.)": "283.165"
-          },
-          {
-            "Category": "NII",
-            "Subscription (x)": "0.12",
-            "Shares Offered*": "56,79,871",
-            "Shares bid for": "6,79,575",
-            "Total Amt* (₹ Cr.)": "11.893"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "0.09",
-            "Shares Offered*": "37,86,581",
-            "Shares bid for": "3,50,965",
-            "Total Amt* (₹ Cr.)": "6.142"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.17",
-            "Shares Offered*": "18,93,290",
-            "Shares bid for": "3,28,610",
-            "Total Amt* (₹ Cr.)": "5.751"
-          },
-          {
-            "Category": "Retail",
-            "Subscription (x)": "0.81",
-            "Shares Offered*": "37,86,581",
-            "Shares bid for": "30,72,325",
-            "Total Amt* (₹ Cr.)": "53.766"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "0.96",
-            "Shares Offered*": "2,08,26,195",
-            "Shares bid for": "1,99,32,755",
-            "Total Amt* (₹ Cr.)": "348.823"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "Motilal Oswal Investment",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/travelplus-ipo-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/travelstack-tech-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=travelstack-tech-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
-        "gmp": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/"
-      },
-      "gmpId": 2065,
-      "faceValue": "₹1 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Travelstack Tech Ltd is a technology-driven company focused on developing digital solutions for the travel and tourism industry. The company aims to streamline and modernize travel management operations through innovative, scalable, user-friendly technology platforms that help travel businesses operate more efficiently.\n\nThe company offers software products and technology-enabled services that facilitate booking management, travel inventory distribution, and customer engagement. Its solutions he",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "tmc-transformers-india-ipo",
-      "ipoId": 3177,
-      "name": "Tmc Transformers (India)",
-      "type": "mainboard",
-      "status": "open",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 611.0,
-        "max": 642.0,
-        "display": "₹611–642"
-      },
-      "lotSize": 23,
-      "issueSize": "₹549.79 Cr",
-      "issueSizeCr": 549.79,
-      "freshIssueCr": 549.79,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-04",
-        "close": "2026-12-08",
-        "allotment": "2026-12-09",
-        "listing": "2026-12-11"
-      },
-      "gmp": {
-        "value": 5.0,
-        "percent": 0.78,
-        "xLot": 115.0,
-        "updatedOn": "8-Dec 23:02"
-      },
-      "subscription": {
-        "total": 3.5,
-        "byCategory": [
-          {
-            "Category": "Anchor",
-            "Subscription (x)": "1",
-            "Shares Offered*": "38,41,122",
-            "Shares bid for": "38,41,122",
-            "Total Amt* (₹ Cr.)": "246.600"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "1.98",
-            "Shares Offered*": "25,60,746",
-            "Shares bid for": "50,61,587",
-            "Total Amt* (₹ Cr.)": "324.954"
-          },
-          {
-            "Category": "NII",
-            "Subscription (x)": "5.33",
-            "Shares Offered*": "12,80,373",
-            "Shares bid for": "68,25,434",
-            "Total Amt* (₹ Cr.)": "438.193"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "5.56",
-            "Shares Offered*": "8,53,582",
-            "Shares bid for": "47,48,534",
-            "Total Amt* (₹ Cr.)": "304.856"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "4.87",
-            "Shares Offered*": "4,26,791",
-            "Shares bid for": "20,76,900",
-            "Total Amt* (₹ Cr.)": "133.337"
-          },
-          {
-            "Category": "Retail",
-            "Subscription (x)": "5.35",
-            "Shares Offered*": "8,53,582",
-            "Shares bid for": "45,64,649",
-            "Total Amt* (₹ Cr.)": "293.050"
-          },
-          {
-            "Category": "Employees",
-            "Subscription (x)": "2.50",
-            "Shares Offered*": "34,423",
-            "Shares bid for": "86,158",
-            "Total Amt* (₹ Cr.)": "5.531"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "3.50",
-            "Shares Offered*": "47,29,124",
-            "Shares bid for": "1,65,37,828",
-            "Total Amt* (₹ Cr.)": "1,061.729"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "Anand Rathi Advisors",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/tmc-transformers-india-ltd-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/tmc-transformers-india-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=tmc-transformers-india-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
-        "gmp": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/"
-      },
-      "gmpId": 2332,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated in February 2009, TMC Transformers (India) Limited is an Indian manufacturer of power and distribution transformers. The company designs, manufactures, and supplies transformers across various voltage categories to industries such as railways, renewable energy, metro rail, power utilities, industrial sectors, and electricity distribution companies.\n\nIts product portfolio includes oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact ",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "shree-balajee-tapes-packaging-ipo",
-      "ipoId": 3232,
-      "name": "Shree Balajee Tapes & Packaging",
-      "type": "sme",
-      "status": "open",
-      "exchange": "NSE SME",
-      "pricingMethod": "Fixed Price",
-      "priceBand": {
-        "min": 114.0,
-        "max": 114.0,
-        "display": "₹114"
-      },
-      "lotSize": 1200,
-      "issueSize": "₹16.54 Cr",
-      "issueSizeCr": 16.54,
-      "freshIssueCr": 15.7,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-04",
-        "close": "2026-12-08",
-        "allotment": "2026-12-09",
-        "listing": "2026-12-11"
-      },
-      "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "8-Dec 22:58"
-      },
-      "subscription": {
-        "total": 2.61,
-        "byCategory": [
-          {
-            "Category": "Market Maker",
-            "Subscription (x)": "1",
-            "Shares Offered*": "73,200",
-            "Shares bid for": "73,200",
-            "Total Amt* (₹ Cr.)": "0.83"
-          },
-          {
-            "Category": "NII***",
-            "Subscription (x)": "0.60",
-            "Shares Offered*": "6,86,400",
-            "Shares bid for": "4,14,000",
-            "Total Amt* (₹ Cr.)": "4.72"
-          },
-          {
-            "Category": "Individual Investors",
-            "Subscription (x)": "4.59",
-            "Shares Offered*": "6,91,200",
-            "Shares bid for": "31,75,200",
-            "Total Amt* (₹ Cr.)": "36.20"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "2.61",
-            "Shares Offered*": "13,77,600",
-            "Shares bid for": "35,89,200",
-            "Total Amt* (₹ Cr.)": "40.92"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "Credora Partners",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/shree-balajee-tapes-packaging-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/shree-balajee-tapes-packaging-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=shree-balajee-tapes-packaging-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/shree-balajee-tapes-packaging-ipo/3232/",
-        "gmp": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/"
-      },
-      "gmpId": 2386,
-      "faceValue": "₹10 per share",
-      "issueType": "Fixed Price IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated on March 25, 2025, as Shree Balajee Tapes and Packaging Limited, the Company is engaged in the manufacturing and supply of packaging and allied products. The Company manufactures and supplies a diversified range of packaging products, including Biaxially Oriented Polypropylene (“BOPP”) tapes, paper tubes, paper cores, paper cones, High Molecular-High-Density Polyethylene (“HM-HDPE”) bags and sleeves, box strapping products and other allied products. These products are used for packa",
-      "registrar": "MAS Services Ltd."
-    },
-    {
       "slug": "svatantra-microfin-ipo",
       "ipoId": 3220,
       "name": "Svatantra Microfin",
@@ -1194,16 +1004,16 @@
       "freshIssueCr": 1500.0,
       "ofsCr": 1500.0,
       "dates": {
-        "open": "2027-03-18",
+        "open": "2027-03-19",
         "close": null,
         "allotment": null,
         "listing": null
       },
       "gmp": {
         "value": 0.0,
-        "percent": null,
+        "percent": 0.0,
         "xLot": null,
-        "updatedOn": "8-Dec 16:10"
+        "updatedOn": "9-Dec 5:55"
       },
       "subscription": {
         "total": null,
@@ -1258,7 +1068,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "8-Dec 22:59"
+        "updatedOn": "9-Dec 8:34"
       },
       "subscription": {
         "total": null,
@@ -1313,7 +1123,7 @@
         "value": 0.3,
         "percent": 2.31,
         "xLot": 345.9,
-        "updatedOn": "8-Dec 22:55"
+        "updatedOn": "9-Dec 8:36"
       },
       "subscription": {
         "total": null,
@@ -1365,10 +1175,10 @@
         "listing": "2026-12-18"
       },
       "gmp": {
-        "value": 25.5,
-        "percent": 20.08,
-        "xLot": 3009.0,
-        "updatedOn": "8-Dec 23:02"
+        "value": 26.5,
+        "percent": 20.87,
+        "xLot": 3127.0,
+        "updatedOn": "9-Dec 8:37"
       },
       "subscription": {
         "total": null,
@@ -1423,7 +1233,7 @@
         "value": 50.5,
         "percent": 11.97,
         "xLot": 1767.5,
-        "updatedOn": "8-Dec 23:02"
+        "updatedOn": "9-Dec 8:37"
       },
       "subscription": {
         "total": null,
@@ -1478,7 +1288,7 @@
         "value": 7.0,
         "percent": 3.91,
         "xLot": 581.0,
-        "updatedOn": "8-Dec 23:02"
+        "updatedOn": "9-Dec 8:37"
       },
       "subscription": {
         "total": null,
@@ -1504,226 +1314,6 @@
       "saleType": "Fresh capital cum OFS",
       "about": "Incorporated in October 2015, Social Worth Technologies Limited (operating under the Fibe brand) is a technology-driven digital lending platform focused on providing consumer financing solutions to India's aspirational middle-income population. The company offers a diversified portfolio of personal loans (PL) and purpose-driven financing (PDF) solutions across education, healthcare, insurance, travel, rooftop solar, e-commerce, and other consumption categories through a fully digital lending pla",
       "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "veritas-finance-ipo",
-      "ipoId": 2006,
-      "name": "Veritas Finance",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 333.0,
-        "max": 351.0,
-        "display": "₹333–351"
-      },
-      "lotSize": 42,
-      "issueSize": "₹1183.57 Cr",
-      "issueSizeCr": 1183.57,
-      "freshIssueCr": 900.0,
-      "ofsCr": 283.57,
-      "dates": {
-        "open": "2026-12-09",
-        "close": "2026-12-11",
-        "allotment": "2026-12-14",
-        "listing": "2026-12-16"
-      },
-      "gmp": {
-        "value": 5.0,
-        "percent": 1.42,
-        "xLot": 210.0,
-        "updatedOn": "8-Dec 23:02"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "ICICI Securities",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/veritas-finance-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/veritas-finance-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=veritas-finance-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
-        "gmp": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/"
-      },
-      "gmpId": 1614,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Its loan portfolio includes small business loans, home loans, used commercial vehicle loans and working capital loans. The company mainly serves borrowers with limited access to formal financing. It also offers affordable housing loans to low-income borrowers, secured vehicle loans to small transport operators and unsecured working capital loans to small business owners. It has also introduced loan products for women entrepreneurs.\n\nAs of September 30, 2026, the company had relationships with 33",
-      "registrar": "Kfin Technologies Ltd."
-    },
-    {
-      "slug": "sobo-films-holdings-ipo",
-      "ipoId": 2717,
-      "name": "Sobo Films Holdings",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "BSE SME",
-      "pricingMethod": "Fixed Price",
-      "priceBand": {
-        "min": 81.0,
-        "max": 81.0,
-        "display": "₹81"
-      },
-      "lotSize": 1600,
-      "issueSize": "₹27.80 Cr",
-      "issueSizeCr": 27.8,
-      "freshIssueCr": 26.39,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-09",
-        "close": "2026-12-11",
-        "allotment": "2026-12-14",
-        "listing": "2026-12-16"
-      },
-      "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "8-Dec 22:57"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Comfort Securities",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/sobo-films-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/sobo-films-holdings-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=sobo-films-holdings-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/",
-        "gmp": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/"
-      },
-      "gmpId": 1976,
-      "faceValue": "₹10 per share",
-      "issueType": "Fixed Price IPO",
-      "saleType": "Fresh capital only",
-      "about": "Sobo Films Holding is a multimedia content production company offering end-to-end services — from concept development to final delivery — for broadcasters, TV channels, OTT, and digital media platforms. It offers comprehensive services, including creative ideation, casting, production management, shooting, post-production, and client coordination.\n\nIts integrated production setup also handles campaign creation, promotional content, and cross-platform coordination.",
-      "registrar": "Bigshare Services Pvt.Ltd."
-    },
-    {
-      "slug": "incred-holdings-ipo",
-      "ipoId": 2797,
-      "name": "InCred Holdings",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 123.0,
-        "max": 130.0,
-        "display": "₹123–130"
-      },
-      "lotSize": 115,
-      "issueSize": "₹1494.05 Cr",
-      "issueSizeCr": 1494.05,
-      "freshIssueCr": 750.0,
-      "ofsCr": 744.05,
-      "dates": {
-        "open": "2026-12-09",
-        "close": "2026-12-11",
-        "allotment": "2026-12-14",
-        "listing": "2026-12-16"
-      },
-      "gmp": {
-        "value": 2.0,
-        "percent": 1.54,
-        "xLot": 230.0,
-        "updatedOn": "8-Dec 23:02"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "IIFL Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/incred-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/incred-holdings-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=incred-holdings-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
-        "gmp": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/"
-      },
-      "gmpId": 2051,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "The company carries out most of its business through its material subsidiary, InCred Financial Services Limited (IFSL), a retail-focused Non-Banking Financial Company (NBFC) registered with the Reserve Bank of India (RBI). Through IFSL, InCred provides a range of loan products to individuals, businesses and financial institutions. Its lending portfolio includes Personal Loans, Student Loans, Secured Business Loans, Specialized MSME Loans and Lending to Financial Institutions.\n\nInCred focuses on ",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "aditya-creative-ornaments-ipo",
-      "ipoId": 3237,
-      "name": "Aditya Creative Ornaments",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "NSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 101.0,
-        "max": 106.0,
-        "display": "₹101–106"
-      },
-      "lotSize": 1200,
-      "issueSize": "₹55.08 Cr",
-      "issueSizeCr": 55.08,
-      "freshIssueCr": 52.28,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-09",
-        "close": "2026-12-11",
-        "allotment": "2026-12-14",
-        "listing": "2026-12-16"
-      },
-      "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "8-Dec 22:59"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "SVK Finvalue Advisors",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/aco-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/aditya-creative-ornaments-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=aditya-creative-ornaments-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
-        "gmp": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/"
-      },
-      "gmpId": 2391,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated on October 11, 2024, Aditya Creative Ornaments Limited is engaged in the designing, development and manufacturing of contemporary and lightweight gold jewellery, primarily under a Business-to-Business (“B2B”) model. The Company offers a diversified portfolio of gold jewellery in 14, 18, 20 and 22 carat purity variants, including rings, earrings, pendants, necklaces and bracelets. Its products cater to daily wear, festive and bridal segments and include jewellery studded with cubic z",
-      "registrar": "Integrated Registry Management Services Pvt.Ltd."
     }
   ]
 }
