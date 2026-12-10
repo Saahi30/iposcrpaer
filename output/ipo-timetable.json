@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-09T20:16:30+00:00",
+  "scrapedAt": "2026-12-10T13:46:59+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,9 +9,9 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 336,
+    "total": 339,
     "mainboard": 128,
-    "sme": 208
+    "sme": 211
   },
   "ipos": [
     {
@@ -7560,13 +7560,13 @@
         "close": "2026-12-07",
         "allotment": "2026-12-08",
         "refunds": "2026-12-09",
-        "listing": null
+        "listing": "2026-12-10"
       },
       "displayDates": {
         "open": "03-Dec-2026",
         "close": "07-Dec-2026",
         "allotment": "08-Dec-2026",
-        "listing": null
+        "listing": "10-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/encube-ethicals-logo.png",
       "urls": {
@@ -8076,6 +8076,78 @@
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 3362,
+      "name": "Alps Digital Devices Ltd.",
+      "slug": "alps-digital-devices-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-15",
+        "close": "2026-12-17",
+        "allotment": "2026-12-18",
+        "refunds": "2026-12-21",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "15-Dec-2026",
+        "close": "17-Dec-2026",
+        "allotment": "18-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/alps-digital-devices-ltd-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
+      }
+    },
+    {
+      "ipoId": 2185,
+      "name": "Dasra Healthcare Ltd.",
+      "slug": "dasra-healthcare-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-15",
+        "close": "2026-12-17",
+        "allotment": "2026-12-18",
+        "refunds": "2026-12-21",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "15-Dec-2026",
+        "close": "17-Dec-2026",
+        "allotment": "18-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/dasra-healthcare-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
+      }
+    },
+    {
+      "ipoId": 3209,
+      "name": "Meta Tech Ventures Ltd.",
+      "slug": "meta-tech-ventures-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-15",
+        "close": "2026-12-17",
+        "allotment": "2026-12-18",
+        "refunds": "2026-12-21",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "15-Dec-2026",
+        "close": "17-Dec-2026",
+        "allotment": "18-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/meta-techventure-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/meta-tech-ventures-ipo/3209/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
       }
     }
   ]
