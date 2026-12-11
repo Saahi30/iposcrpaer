@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-10T13:46:52+00:00",
+  "scrapedAt": "2026-12-11T09:00:27+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,17 +15,17 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 7,
+    "upcoming": 10,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 7
+    "total": 10
   },
   "ipos": [
     {
-      "slug": "svatantra-microfin-ipo",
-      "ipoId": 3220,
-      "name": "Svatantra Microfin",
+      "slug": "hotel-polo-towers-ipo",
+      "ipoId": 2649,
+      "name": "Hotel Polo Towers Ltd.",
       "type": "mainboard",
       "status": "upcoming",
       "exchange": "BSE, NSE",
@@ -36,21 +36,294 @@
         "display": null
       },
       "lotSize": null,
-      "issueSize": "₹3000.00 Cr",
-      "issueSizeCr": 3000.0,
-      "freshIssueCr": 1500.0,
-      "ofsCr": 1500.0,
+      "issueSize": "₹0.0 Cr",
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 300.0,
+      "ofsCr": null,
       "dates": {
-        "open": "2027-03-20",
+        "open": "2027-03-21",
         "close": null,
         "allotment": null,
         "listing": null
       },
       "gmp": {
+        "value": null,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": null
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Equirus Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/hotel-polo-towers-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/hotel-polo-towers-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=hotel-polo-towers-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
+        "gmp": null
+      },
+      "faceValue": "₹2 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in 1986, Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands.\n\nAs of August 31, 2025, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 425 keys, 17 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhib",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "anjali-labtech-ipo",
+      "ipoId": 2786,
+      "name": "Anjali Labtech",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "₹1225.00 Cr",
+      "issueSizeCr": 1225.0,
+      "freshIssueCr": 925.0,
+      "ofsCr": 300.0,
+      "dates": {
+        "open": "2026-12-18",
+        "close": "2026-12-22",
+        "allotment": "2026-12-23",
+        "listing": "2026-12-28"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": "11-Dec 11:20"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "IIFL Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/anjali-labtech-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/anjali-labtech-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=anjali-labtech-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+        "gmp": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/"
+      },
+      "gmpId": 2040,
+      "faceValue": "₹[.] per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in May 2021, Anjali LabTech Limited is an Indian company engaged in the lab-grown diamond (LGD) industry, with an integrated presence across the value chain. Its operations cover the design and manufacturing of Microwave Plasma Chemical Vapor Deposition (MPCVD) machines, captive production of rough LGDs, processing of polished LGDs, and manufacturing and sale of LGD-studded jewelry.\n\nThe company is also engaged in manufacturing diamond wafers used in applications such as semiconduct",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "ndr-invit-trust-invit",
+      "ipoId": 3236,
+      "name": "NDR InvIT Trust InvIT",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "₹750.00 Cr",
+      "issueSizeCr": 750.0,
+      "freshIssueCr": 450.0,
+      "ofsCr": 300.0,
+      "dates": {
+        "open": "2026-12-18",
+        "close": "2026-12-22",
+        "allotment": "2026-12-23",
+        "listing": "2026-12-28"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": "11-Dec 11:30"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "ICICI Securities",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/ndr-invit-trust-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/ndr-invit-trust-invit.json",
+      "urls": {
+        "local": "./ipo.html?slug=ndr-invit-trust-invit",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/ndr-invit-trust-invit/3236/",
+        "gmp": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/"
+      },
+      "gmpId": 2390,
+      "issueType": "Bookbuilding InvIT",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Established as India’s first perpetual warehousing and industrial parks InvIT, NDR Warehousing and Industrial Parks InvIT is an infrastructure investment trust focused on owning, developing and operating warehouses and industrial parks across India. Backed by its Sponsor, NDR Warehousing Private Limited, the Trust manages a total leasable area of 22.97 million sq. ft., of which 21.58 million sq. ft. was developed as of June 30, 2026. Its diversified portfolio comprises 97 warehouses and 40 indus",
+      "registrar": "Visit Website"
+    },
+    {
+      "slug": "appl-containers-ipo",
+      "ipoId": 2643,
+      "name": "Appl Containers",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 774.0,
+        "max": 819.0,
+        "display": "₹774–819"
+      },
+      "lotSize": 18,
+      "issueSize": "₹306.72 Cr",
+      "issueSizeCr": 306.72,
+      "freshIssueCr": 100.74,
+      "ofsCr": 205.98,
+      "dates": {
+        "open": "2026-12-17",
+        "close": "2026-12-21",
+        "allotment": "2026-12-22",
+        "listing": "2026-12-24"
+      },
+      "gmp": {
         "value": 0.0,
         "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "10-Dec 5:55"
+        "xLot": 0.0,
+        "updatedOn": "11-Dec 13:53"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Cumulative Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/appl-containers-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/appl-containers-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=appl-containers-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+        "gmp": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/"
+      },
+      "gmpId": 1913,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Appl Containers IPO is a book-built issue of ₹306.72 crores. The issue is a combination of fresh issue of 12.30 lakh shares aggregating to ₹100.74 crores and offer for sale of 25.15 lakh shares aggregating to ₹205.98 crores.\n\nAppl Containers IPO opens for subscription on Dec 17, 2026 and closes on Dec 21, 2026. The allotment for the Appl Containers IPO is expected to be finalized on Dec 22, 2026. Appl Containers IPO will list on NSE and BSE with a tentative listing date fixed as Dec 24, 2026.\n\nA",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
+      "slug": "sillverton-industries-ipo",
+      "ipoId": 2499,
+      "name": "Sillverton Industries",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 68.0,
+        "max": 72.0,
+        "display": "₹68–72"
+      },
+      "lotSize": 208,
+      "issueSize": "₹425.00 Cr",
+      "issueSizeCr": 425.0,
+      "freshIssueCr": 255.8,
+      "ofsCr": 169.2,
+      "dates": {
+        "open": "2026-12-16",
+        "close": "2026-12-18",
+        "allotment": "2026-12-21",
+        "listing": "2026-12-23"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "11-Dec 13:57"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Pantomath Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/silverton-industries-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/sillverton-industries-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=sillverton-industries-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+        "gmp": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/"
+      },
+      "gmpId": 1814,
+      "faceValue": "₹5 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated on May 15, 1995, as Silverton Pulp & Papers Limited is engaged in the manufacturing and marketing of eco-friendly specialty paper and paper-based packaging solutions. The Company offers a diversified portfolio of paper-based products, including writing and printing paper, kraft paper, cupstock paper and other specialty-grade paper, including flexible packaging solutions. These products cater to various end-use industries such as retail, corporate, education, government, packaging, F",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
+      "slug": "svatantra-microfin-ipo",
+      "ipoId": 3220,
+      "name": "Svatantra Microfin",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 104.0,
+        "max": 110.0,
+        "display": "₹104–110"
+      },
+      "lotSize": 136,
+      "issueSize": "₹2116.21 Cr",
+      "issueSizeCr": 2116.21,
+      "freshIssueCr": 1366.21,
+      "ofsCr": 750.0,
+      "dates": {
+        "open": "2026-12-16",
+        "close": "2026-12-18",
+        "allotment": "2026-12-21",
+        "listing": "2026-12-23"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "11-Dec 14:02"
       },
       "subscription": {
         "total": null,
@@ -74,7 +347,7 @@
       "faceValue": "₹10 per share",
       "issueType": "Bookbuilding IPO",
       "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in February 2012, Svatantra Microfin Limited is a non-banking financial company–microfinance institution (NBFC-MFI) focused on providing financial services to economically weaker and financially underserved borrowers across India. The Company primarily offers microfinance loans through the Joint Liability Group (JLG) lending model, with a strong focus on women borrowers in rural and semi-urban areas. It also provides individual loans to select non-JLG borrowers through a dedicated l",
+      "about": "Incorporated in February 2012, Svatantra Microfin Limited is an NBFC-MFI that provides financial services to low-income and underserved communities across India. The Company primarily offers microfinance loans to women in rural and semi-urban areas through the Joint Liability Group (JLG) model. It also provides individual loans to select borrowers and, through its subsidiary, SMHFCL, offers secured housing finance.\n\nAs of September 30, 2026, the Company had consolidated assets under management (",
       "registrar": "MUFG Intime India Pvt.Ltd."
     },
     {
@@ -105,7 +378,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "10-Dec 18:53"
+        "updatedOn": "11-Dec 14:01"
       },
       "subscription": {
         "total": null,
@@ -129,7 +402,7 @@
       "faceValue": "₹10 per share",
       "issueType": "Bookbuilding IPO",
       "saleType": "Fresh capital only",
-      "about": "Incorporated in March 2024, Dasra Healthcare Limited is a healthcare services company operating Krishna Hospital, a 150-bed multispecialty hospital in Bhilwara, Rajasthan. The Company provides comprehensive medical, surgical, diagnostic and emergency healthcare services, catering to patients from Bhilwara, South-East Rajasthan and adjoining regions. The hospital offers treatment across various specialties including Cardiology, Urology, Nephrology, Neurology, Oncology, Orthopaedics, Gynaecology &",
+      "about": "Incorporated on March 27, 2024, as Dasra Healthcare Limited, the Company is engaged in providing multi-speciality healthcare services through its hospital units operating under the name “Krishna Hospital” in Bhilwara and Shahpura, Rajasthan. The Company operates a 150-bed multi-speciality hospital in Bhilwara, offering a range of inpatient, outpatient, diagnostic, surgical, imaging and emergency healthcare services. Its medical specialties include general medicine, emergency medicine, orthopaedi",
       "registrar": "Bigshare Services Pvt.Ltd."
     },
     {
@@ -160,7 +433,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "10-Dec 18:58"
+        "updatedOn": "11-Dec 14:02"
       },
       "subscription": {
         "total": null,
@@ -186,6 +459,61 @@
       "saleType": "Fresh capital cum OFS",
       "about": "Incorporated in December 2018, Meta Tech Ventures Limited is an Indian technology-driven company operating in the EdTech and Communication Technology (CommTech) sectors through its two core divisions—Study At Home and LeminAi. The company provides online education, digital learning solutions, SaaS-based customer communication platforms, AI-powered automation, and CPaaS services for students, businesses, and institutions.\n\nThe Study At Home division offers e-learning courses, e-books, digital stu",
       "registrar": "Kfin Technologies Ltd."
+    },
+    {
+      "slug": "paptech-corp-ipo",
+      "ipoId": 3250,
+      "name": "Paptech Corp",
+      "type": "sme",
+      "status": "upcoming",
+      "exchange": "BSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 95.0,
+        "max": 100.0,
+        "display": "₹95–100"
+      },
+      "lotSize": 1200,
+      "issueSize": "₹39.96 Cr",
+      "issueSizeCr": 39.96,
+      "freshIssueCr": 37.92,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-15",
+        "close": "2026-12-17",
+        "allotment": "2026-12-18",
+        "listing": "2026-12-22"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "11-Dec 13:53"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Aryaman Financial",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/paptech-corp-ltd-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/paptech-corp-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=paptech-corp-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/",
+        "gmp": "https://www.investorgain.com/gmp/paptech-corp-ipo/2404/"
+      },
+      "gmpId": 2404,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated on March 14, 2024, Paptech Corp Limited is engaged in the processing of paper reels into precision-cut sheets and the wholesale supply of paper reels and paper sheets. The Company provides customised paper and paperboard solutions based on customers’ specific requirements relating to size, grade and GSM. Its processing business involves converting paper reels into precision-cut sheets, including made-to-size products, while its wholesale trading business focuses on the supply of pap",
+      "registrar": "MUFG Intime India Pvt.Ltd."
     },
     {
       "slug": "alps-digital-devices-ipo",
@@ -215,7 +543,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "10-Dec 18:56"
+        "updatedOn": "11-Dec 13:56"
       },
       "subscription": {
         "total": null,
@@ -241,171 +569,6 @@
       "saleType": "Fresh capital only",
       "about": "Incorporated on January 31, 2014, Alps Digital Devices Limited is engaged in the distribution and stockist business of consumer electronics and digital devices in Kerala, Tamil Nadu and the Union Territory of Puducherry. It operates as a Regional Distributor and Stockist for a leading global digital device manufacturer, distributing its products through the general trade channel. The Company's product portfolio includes smartphones, laptops, desktop computers, tablets, smartwatches, earphones, h",
       "registrar": "Cameo Corporate Services Ltd."
-    },
-    {
-      "slug": "govindah-nutrition-ipo",
-      "ipoId": 2744,
-      "name": "Govindah Nutrition",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "BSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 169.0,
-        "max": 178.0,
-        "display": "₹169–178"
-      },
-      "lotSize": 800,
-      "issueSize": "₹72.08 Cr",
-      "issueSizeCr": 72.08,
-      "freshIssueCr": 68.45,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-11",
-        "close": "2026-12-15",
-        "allotment": "2026-12-16",
-        "listing": "2026-12-18"
-      },
-      "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "10-Dec 18:53"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Corpwis Advisors",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/govindah-ipo-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/govindah-nutrition-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=govindah-nutrition-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
-        "gmp": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/"
-      },
-      "gmpId": 2002,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated on November 7, 2017, Govindah Nutrition Limited is engaged in the collection, processing and distribution of packaged milk and milk-based products under the brand name “Govin”. The Company offers a portfolio of packaged dairy products comprising six variants of milk and value-added dairy products, including curd (dahi), chaach, paneer and ghee. Its milk portfolio includes full cream milk, cow milk, enriched standard milk, daily fresh toned milk and double-toned milk. The Company cat",
-      "registrar": "Bigshare Services Pvt.Ltd."
-    },
-    {
-      "slug": "oyo-ipo",
-      "ipoId": 2843,
-      "name": "OYO",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 12.0,
-        "max": 13.0,
-        "display": "₹12–13"
-      },
-      "lotSize": 1153,
-      "issueSize": "₹3350.00 Cr",
-      "issueSizeCr": 3350.0,
-      "freshIssueCr": 3350.0,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-11",
-        "close": "2026-12-15",
-        "allotment": "2026-12-16",
-        "listing": "2026-12-18"
-      },
-      "gmp": {
-        "value": 0.7,
-        "percent": 5.38,
-        "xLot": 807.1,
-        "updatedOn": "10-Dec 18:57"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Axis Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/oravel-ipo-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/oyo-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=oyo-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
-        "gmp": "https://www.investorgain.com/gmp/oyo-ipo/2095/"
-      },
-      "gmpId": 2095,
-      "faceValue": "₹1 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated in 2012, Oravel Stays Limited , popularly known as OYO , is a multinational hospitality company that operates a technology-driven platform connecting property owners with travelers seeking affordable and quality accommodation.\n\nThe company partners with hotels, homes, resorts, and other hospitality establishments, enabling them to leverage OYO's technology, brand recognition, and operational expertise to improve occupancy, revenue, and customer experience.\n\nOYO provides a comprehens",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "atomberg-technologies-ipo",
-      "ipoId": 3227,
-      "name": "Atomberg Technologies",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 120.0,
-        "max": 127.0,
-        "display": "₹120–127"
-      },
-      "lotSize": 118,
-      "issueSize": "₹1329.57 Cr",
-      "issueSizeCr": 1329.57,
-      "freshIssueCr": 425.0,
-      "ofsCr": 904.57,
-      "dates": {
-        "open": "2026-12-11",
-        "close": "2026-12-15",
-        "allotment": "2026-12-16",
-        "listing": "2026-12-18"
-      },
-      "gmp": {
-        "value": 36.0,
-        "percent": 28.35,
-        "xLot": 4248.0,
-        "updatedOn": "10-Dec 19:02"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "ICICI Securities",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/atomberg-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/atomberg-technologies-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=atomberg-technologies-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
-        "gmp": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/"
-      },
-      "gmpId": 2381,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in April 2012, Atomberg Technologies Limited develops and manufactures consumer appliances for Indian households under its Atomberg brand. The company also designs, manufactures and supplies proprietary components, including motors and electronic controllers, to business customers across various industries through its subsidiary, Atomberg Innovation Private Limited.\n\nThe company has developed an in-house technology platform covering motor design, power electronics, control systems, ",
-      "registrar": "MUFG Intime India Pvt.Ltd."
     }
   ]
 }

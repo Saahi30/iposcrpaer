@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-10T13:46:59+00:00",
+  "scrapedAt": "2026-12-11T09:00:32+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,9 +9,9 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 339,
-    "mainboard": 128,
-    "sme": 211
+    "total": 344,
+    "mainboard": 132,
+    "sme": 212
   },
   "ipos": [
     {
@@ -7608,13 +7608,13 @@
         "close": "2026-12-08",
         "allotment": "2026-12-09",
         "refunds": "2026-12-10",
-        "listing": null
+        "listing": "2026-12-11"
       },
       "displayDates": {
         "open": "04-Dec-2026",
         "close": "08-Dec-2026",
         "allotment": "09-Dec-2026",
-        "listing": null
+        "listing": "11-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/integris-medtech-logo.png",
       "urls": {
@@ -7632,13 +7632,13 @@
         "close": "2026-12-08",
         "allotment": "2026-12-09",
         "refunds": "2026-12-10",
-        "listing": null
+        "listing": "2026-12-11"
       },
       "displayDates": {
         "open": "04-Dec-2026",
         "close": "08-Dec-2026",
         "allotment": "09-Dec-2026",
-        "listing": null
+        "listing": "11-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/shree-balajee-tapes-packaging-logo.jpg",
       "urls": {
@@ -7656,13 +7656,13 @@
         "close": "2026-12-08",
         "allotment": "2026-12-09",
         "refunds": "2026-12-10",
-        "listing": null
+        "listing": "2026-12-11"
       },
       "displayDates": {
         "open": "04-Dec-2026",
         "close": "08-Dec-2026",
         "allotment": "09-Dec-2026",
-        "listing": null
+        "listing": "11-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/tmc-transformers-india-ltd-logo.png",
       "urls": {
@@ -7680,13 +7680,13 @@
         "close": "2026-12-08",
         "allotment": "2026-12-09",
         "refunds": "2026-12-10",
-        "listing": null
+        "listing": "2026-12-11"
       },
       "displayDates": {
         "open": "04-Dec-2026",
         "close": "08-Dec-2026",
         "allotment": "09-Dec-2026",
-        "listing": null
+        "listing": "11-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/travelplus-ipo-logo.jpg",
       "urls": {
@@ -8148,6 +8148,126 @@
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/meta-tech-ventures-ipo/3209/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
+      }
+    },
+    {
+      "ipoId": 3250,
+      "name": "Paptech Corp Ltd.",
+      "slug": "paptech-corp-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-15",
+        "close": "2026-12-17",
+        "allotment": "2026-12-18",
+        "refunds": "2026-12-21",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "15-Dec-2026",
+        "close": "17-Dec-2026",
+        "allotment": "18-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/paptech-corp-ltd-logo.jpg",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
+      }
+    },
+    {
+      "ipoId": 2499,
+      "name": "Sillverton Industries Ltd.",
+      "slug": "sillverton-industries-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-16",
+        "close": "2026-12-18",
+        "allotment": "2026-12-21",
+        "refunds": "2026-12-22",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "16-Dec-2026",
+        "close": "18-Dec-2026",
+        "allotment": "21-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/silverton-industries-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 3220,
+      "name": "Svatantra Microfin Ltd.",
+      "slug": "svatantra-microfin-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-16",
+        "close": "2026-12-18",
+        "allotment": "2026-12-21",
+        "refunds": "2026-12-22",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "16-Dec-2026",
+        "close": "18-Dec-2026",
+        "allotment": "21-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/svatantra-microfin-limited-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2643,
+      "name": "Appl Containers Ltd.",
+      "slug": "appl-containers-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-17",
+        "close": "2026-12-21",
+        "allotment": "2026-12-22",
+        "refunds": "2026-12-23",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "17-Dec-2026",
+        "close": "21-Dec-2026",
+        "allotment": "22-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/appl-containers-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2786,
+      "name": "Anjali Labtech Ltd.",
+      "slug": "anjali-labtech-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-18",
+        "close": "2026-12-22",
+        "allotment": "2026-12-23",
+        "refunds": "2026-12-24",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "18-Dec-2026",
+        "close": "22-Dec-2026",
+        "allotment": "23-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/anjali-labtech-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
       }
     }
   ]
