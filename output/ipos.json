@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-12T05:29:59+00:00",
+  "scrapedAt": "2026-12-12T21:49:18+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -16,11 +16,11 @@
   },
   "summary": {
     "open": 5,
-    "upcoming": 11,
+    "upcoming": 12,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 16
+    "total": 17
   },
   "ipos": [
     {
@@ -51,7 +51,7 @@
         "value": 20.0,
         "percent": 11.24,
         "xLot": 16000.0,
-        "updatedOn": "12-Dec 10:37"
+        "updatedOn": "12-Dec 23:02"
       },
       "subscription": {
         "total": 0.3,
@@ -154,10 +154,10 @@
         "listing": "2026-12-18"
       },
       "gmp": {
-        "value": 0.45,
-        "percent": 3.46,
-        "xLot": 518.85,
-        "updatedOn": "12-Dec 10:28"
+        "value": 0.55,
+        "percent": 4.23,
+        "xLot": 634.15,
+        "updatedOn": "12-Dec 23:01"
       },
       "subscription": {
         "total": 0.44,
@@ -267,10 +267,10 @@
         "listing": "2026-12-18"
       },
       "gmp": {
-        "value": 50.0,
-        "percent": 39.37,
-        "xLot": 5900.0,
-        "updatedOn": "12-Dec 10:37"
+        "value": 60.0,
+        "percent": 47.24,
+        "xLot": 7080.0,
+        "updatedOn": "12-Dec 23:02"
       },
       "subscription": {
         "total": 2.42,
@@ -380,10 +380,10 @@
         "listing": "2026-12-17"
       },
       "gmp": {
-        "value": 81.0,
-        "percent": 19.19,
-        "xLot": 2835.0,
-        "updatedOn": "12-Dec 10:37"
+        "value": 83.0,
+        "percent": 19.67,
+        "xLot": 2905.0,
+        "updatedOn": "12-Dec 23:02"
       },
       "subscription": {
         "total": 1.59,
@@ -489,7 +489,7 @@
         "value": 4.5,
         "percent": 2.51,
         "xLot": 373.5,
-        "updatedOn": "12-Dec 10:37"
+        "updatedOn": "12-Dec 23:02"
       },
       "subscription": {
         "total": 0.39,
@@ -708,10 +708,10 @@
         "listing": "2026-12-24"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "12-Dec 10:31"
+        "value": 18.0,
+        "percent": 2.2,
+        "xLot": 324.0,
+        "updatedOn": "12-Dec 23:02"
       },
       "subscription": {
         "total": null,
@@ -849,6 +849,61 @@
       "registrar": "Kfin Technologies Ltd."
     },
     {
+      "slug": "carlsberg-india-ipo",
+      "ipoId": 3190,
+      "name": "Carlsberg India",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 0.0,
+        "max": 0.0,
+        "display": "₹0"
+      },
+      "lotSize": null,
+      "issueSize": "-",
+      "issueSizeCr": 0.0,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-17",
+        "close": "2026-12-21",
+        "allotment": "2026-12-22",
+        "listing": "2026-12-24"
+      },
+      "gmp": {
+        "value": 111.0,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "12-Dec 23:02"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Kotak Mahindra Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/carlsberg-india_logo.png",
+      "hasDetail": true,
+      "detailPath": "details/carlsberg-india-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=carlsberg-india-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
+        "gmp": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/"
+      },
+      "gmpId": 2343,
+      "faceValue": "₹1 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "OFS only",
+      "about": "Incorporated on May 3, 2006, Carlsberg India Limited is engaged in the manufacturing, marketing and distribution of beer and other alcoholic beverages in India. It is part of the Carlsberg Group, an international brewing group with a long-standing presence in the global alcoholic beverages industry. The Company offers a portfolio of internationally recognised beer brands across super-premium, premium and mainstream price segments, including Carlsberg, Tuborg and 1664 Blanc. Its operations focus ",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
       "slug": "sillverton-industries-ipo",
       "ipoId": 2499,
       "name": "Sillverton Industries",
@@ -876,7 +931,7 @@
         "value": 7.0,
         "percent": 9.72,
         "xLot": 1456.0,
-        "updatedOn": "12-Dec 10:37"
+        "updatedOn": "12-Dec 23:02"
       },
       "subscription": {
         "total": null,
@@ -928,10 +983,10 @@
         "listing": "2026-12-23"
       },
       "gmp": {
-        "value": 6.0,
-        "percent": 5.45,
-        "xLot": 816.0,
-        "updatedOn": "12-Dec 10:37"
+        "value": 5.0,
+        "percent": 4.55,
+        "xLot": 680.0,
+        "updatedOn": "12-Dec 23:02"
       },
       "subscription": {
         "total": null,
@@ -986,7 +1041,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "12-Dec 10:31"
+        "updatedOn": "12-Dec 22:56"
       },
       "subscription": {
         "total": null,
@@ -1041,7 +1096,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "12-Dec 10:32"
+        "updatedOn": "12-Dec 22:55"
       },
       "subscription": {
         "total": null,
@@ -1096,7 +1151,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "12-Dec 10:35"
+        "updatedOn": "12-Dec 22:56"
       },
       "subscription": {
         "total": null,
@@ -1151,7 +1206,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "12-Dec 10:29"
+        "updatedOn": "12-Dec 22:55"
       },
       "subscription": {
         "total": null,

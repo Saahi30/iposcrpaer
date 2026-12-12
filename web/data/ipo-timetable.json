@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-12T05:30:07+00:00",
+  "scrapedAt": "2026-12-12T21:49:25+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,8 +9,8 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 346,
-    "mainboard": 134,
+    "total": 347,
+    "mainboard": 135,
     "sme": 212
   },
   "ipos": [
@@ -8243,6 +8243,30 @@
       "logo": "https://www.chittorgarh.net/images/ipo/appl-containers-logo.png",
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 3190,
+      "name": "Carlsberg India Ltd.",
+      "slug": "carlsberg-india-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-17",
+        "close": "2026-12-21",
+        "allotment": "2026-12-22",
+        "refunds": "2026-12-23",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "17-Dec-2026",
+        "close": "21-Dec-2026",
+        "allotment": "22-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/carlsberg-india_logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
       }
     },
