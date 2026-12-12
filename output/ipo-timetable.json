@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-11T09:00:32+00:00",
+  "scrapedAt": "2026-12-12T05:30:07+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,8 +9,8 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 344,
-    "mainboard": 132,
+    "total": 346,
+    "mainboard": 134,
     "sme": 212
   },
   "ipos": [
@@ -7704,13 +7704,13 @@
         "close": "2026-12-09",
         "allotment": "2026-12-10",
         "refunds": "2026-12-11",
-        "listing": null
+        "listing": "2026-12-14"
       },
       "displayDates": {
         "open": "07-Dec-2026",
         "close": "09-Dec-2026",
         "allotment": "10-Dec-2026",
-        "listing": null
+        "listing": "14-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/cloud-interiors-logo.jpg",
       "urls": {
@@ -7728,13 +7728,13 @@
         "close": "2026-12-09",
         "allotment": "2026-12-10",
         "refunds": "2026-12-11",
-        "listing": null
+        "listing": "2026-12-14"
       },
       "displayDates": {
         "open": "07-Dec-2026",
         "close": "09-Dec-2026",
         "allotment": "10-Dec-2026",
-        "listing": null
+        "listing": "14-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/gujarat-victory-forgings.png",
       "urls": {
@@ -7752,13 +7752,13 @@
         "close": "2026-12-09",
         "allotment": "2026-12-10",
         "refunds": "2026-12-11",
-        "listing": null
+        "listing": "2026-12-14"
       },
       "displayDates": {
         "open": "07-Dec-2026",
         "close": "09-Dec-2026",
         "allotment": "10-Dec-2026",
-        "listing": null
+        "listing": "14-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/shreyas-fabtech-logo.png",
       "urls": {
@@ -7776,13 +7776,13 @@
         "close": "2026-12-09",
         "allotment": "2026-12-10",
         "refunds": "2026-12-11",
-        "listing": null
+        "listing": "2026-12-14"
       },
       "displayDates": {
         "open": "07-Dec-2026",
         "close": "09-Dec-2026",
         "allotment": "10-Dec-2026",
-        "listing": null
+        "listing": "14-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/yogiraj-ipo-logo.jpg",
       "urls": {
@@ -8243,6 +8243,54 @@
       "logo": "https://www.chittorgarh.net/images/ipo/appl-containers-logo.png",
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2649,
+      "name": "Hotel Polo Towers Ltd.",
+      "slug": "hotel-polo-towers-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-17",
+        "close": "2026-12-21",
+        "allotment": "2026-12-22",
+        "refunds": "2026-12-23",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "17-Dec-2026",
+        "close": "21-Dec-2026",
+        "allotment": "22-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/hotel-polo-towers-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 3154,
+      "name": "Ujin Pharma Ltd.",
+      "slug": "ujin-pharma-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-17",
+        "close": "2026-12-21",
+        "allotment": "2026-12-22",
+        "refunds": "2026-12-23",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "17-Dec-2026",
+        "close": "21-Dec-2026",
+        "allotment": "22-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/ujin-pharma-ltd-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
       }
     },

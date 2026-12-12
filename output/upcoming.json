@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-11T09:00:27+00:00",
+  "scrapedAt": "2026-12-12T05:29:59+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,67 +15,13 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 10,
+    "upcoming": 11,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 10
+    "total": 11
   },
   "ipos": [
-    {
-      "slug": "hotel-polo-towers-ipo",
-      "ipoId": 2649,
-      "name": "Hotel Polo Towers Ltd.",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": null,
-        "max": null,
-        "display": null
-      },
-      "lotSize": null,
-      "issueSize": "₹0.0 Cr",
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 300.0,
-      "ofsCr": null,
-      "dates": {
-        "open": "2027-03-21",
-        "close": null,
-        "allotment": null,
-        "listing": null
-      },
-      "gmp": {
-        "value": null,
-        "percent": null,
-        "xLot": null,
-        "updatedOn": null
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Equirus Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/hotel-polo-towers-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/hotel-polo-towers-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=hotel-polo-towers-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
-        "gmp": null
-      },
-      "faceValue": "₹2 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in 1986, Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands.\n\nAs of August 31, 2025, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 425 keys, 17 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhib",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
     {
       "slug": "anjali-labtech-ipo",
       "ipoId": 2786,
@@ -102,9 +48,9 @@
       },
       "gmp": {
         "value": 0.0,
-        "percent": null,
+        "percent": 0.0,
         "xLot": null,
-        "updatedOn": "11-Dec 11:20"
+        "updatedOn": "12-Dec 5:55"
       },
       "subscription": {
         "total": null,
@@ -157,9 +103,9 @@
       },
       "gmp": {
         "value": 0.0,
-        "percent": null,
+        "percent": 0.0,
         "xLot": null,
-        "updatedOn": "11-Dec 11:30"
+        "updatedOn": "12-Dec 5:55"
       },
       "subscription": {
         "total": null,
@@ -213,7 +159,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "11-Dec 13:53"
+        "updatedOn": "12-Dec 10:31"
       },
       "subscription": {
         "total": null,
@@ -241,6 +187,116 @@
       "registrar": "Bigshare Services Pvt.Ltd."
     },
     {
+      "slug": "hotel-polo-towers-ipo",
+      "ipoId": 2649,
+      "name": "Hotel Polo Towers",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "₹0.0 Cr",
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 250.0,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-17",
+        "close": "2026-12-21",
+        "allotment": "2026-12-22",
+        "listing": "2026-12-24"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "12-Dec 5:55"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Equirus Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/hotel-polo-towers-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/hotel-polo-towers-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=hotel-polo-towers-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
+        "gmp": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/"
+      },
+      "gmpId": 1918,
+      "faceValue": "₹2 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in 1986, Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands.\n\nAs of March 31, 2026, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 411 keys, 16 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhibi",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "ujin-pharma-ipo",
+      "ipoId": 3154,
+      "name": "Ujin Pharma",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "-",
+      "issueSizeCr": 0.0,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-17",
+        "close": "2026-12-21",
+        "allotment": "2026-12-22",
+        "listing": "2026-12-24"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": "12-Dec 10:00"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "SMC Capitals",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/ujin-pharma-ltd-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/ujin-pharma-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=ujin-pharma-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
+        "gmp": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/"
+      },
+      "gmpId": 2308,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in May 2024, Ujin Pharma Limited is a chemical distribution and supply company engaged in the trading and distribution of solvents, specialty chemicals, acids, monomers, pharmaceutical raw materials, and nutraceuticals. The company serves a diverse customer base across pharmaceuticals, agrochemicals, specialty chemicals, petrochemicals, automotive, paints & coatings, printing inks, packaging, and industrial sectors.\n\nWith over two decades of industry experience through its predecess",
+      "registrar": "Kfin Technologies Ltd."
+    },
+    {
       "slug": "sillverton-industries-ipo",
       "ipoId": 2499,
       "name": "Sillverton Industries",
@@ -265,10 +321,10 @@
         "listing": "2026-12-23"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "11-Dec 13:57"
+        "value": 7.0,
+        "percent": 9.72,
+        "xLot": 1456.0,
+        "updatedOn": "12-Dec 10:37"
       },
       "subscription": {
         "total": null,
@@ -320,10 +376,10 @@
         "listing": "2026-12-23"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "11-Dec 14:02"
+        "value": 6.0,
+        "percent": 5.45,
+        "xLot": 816.0,
+        "updatedOn": "12-Dec 10:37"
       },
       "subscription": {
         "total": null,
@@ -378,7 +434,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "11-Dec 14:01"
+        "updatedOn": "12-Dec 10:31"
       },
       "subscription": {
         "total": null,
@@ -433,7 +489,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "11-Dec 14:02"
+        "updatedOn": "12-Dec 10:32"
       },
       "subscription": {
         "total": null,
@@ -488,7 +544,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "11-Dec 13:53"
+        "updatedOn": "12-Dec 10:35"
       },
       "subscription": {
         "total": null,
@@ -543,7 +599,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "11-Dec 13:56"
+        "updatedOn": "12-Dec 10:29"
       },
       "subscription": {
         "total": null,
