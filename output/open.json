@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-13T12:29:38+00:00",
+  "scrapedAt": "2026-12-14T07:30:52+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -47,13 +47,13 @@
         "listing": "2026-12-18"
       },
       "gmp": {
-        "value": 25.0,
-        "percent": 14.04,
-        "xLot": 20000.0,
-        "updatedOn": "13-Dec 17:37"
+        "value": 34.0,
+        "percent": 19.1,
+        "xLot": 27200.0,
+        "updatedOn": "14-Dec 12:37"
       },
       "subscription": {
-        "total": 0.3,
+        "total": 0.4,
         "byCategory": [
           {
             "Category": "Market Maker",
@@ -71,38 +71,38 @@
           },
           {
             "Category": "NII***",
-            "Subscription (x)": "1.02",
+            "Subscription (x)": "0.96",
             "Shares Offered*": "9,64,800",
-            "Shares bid for": "9,80,000",
-            "Total Amt* (₹ Cr.)": "17.444"
+            "Shares bid for": "9,28,800",
+            "Total Amt* (₹ Cr.)": "16.533"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "1.05",
+            "Subscription (x)": "0.87",
             "Shares Offered*": "6,43,200",
-            "Shares bid for": "6,78,400",
-            "Total Amt* (₹ Cr.)": "12.076"
+            "Shares bid for": "5,59,200",
+            "Total Amt* (₹ Cr.)": "9.954"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.94",
+            "Subscription (x)": "1.15",
             "Shares Offered*": "3,21,600",
-            "Shares bid for": "3,01,600",
-            "Total Amt* (₹ Cr.)": "5.368"
+            "Shares bid for": "3,69,600",
+            "Total Amt* (₹ Cr.)": "6.579"
           },
           {
             "Category": "Individual Investors",
-            "Subscription (x)": "0.02",
+            "Subscription (x)": "0.17",
             "Shares Offered*": "28,40,000",
-            "Shares bid for": "51,200",
-            "Total Amt* (₹ Cr.)": "0.911"
+            "Shares bid for": "4,76,800",
+            "Total Amt* (₹ Cr.)": "8.487"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.30",
+            "Subscription (x)": "0.40",
             "Shares Offered*": "38,45,600",
-            "Shares bid for": "11,48,800",
-            "Total Amt* (₹ Cr.)": "20.449"
+            "Shares bid for": "15,23,200",
+            "Total Amt* (₹ Cr.)": "27.113"
           }
         ],
         "applications": null
@@ -156,10 +156,10 @@
         "value": 0.5,
         "percent": 3.85,
         "xLot": 576.5,
-        "updatedOn": "13-Dec 17:37"
+        "updatedOn": "14-Dec 12:29"
       },
       "subscription": {
-        "total": 0.44,
+        "total": 0.63,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -170,52 +170,52 @@
           },
           {
             "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "0.55",
+            "Subscription (x)": "0.64",
             "Shares Offered*": "77,28,46,153",
-            "Shares bid for": "42,38,04,751",
-            "Total Amt* (₹ Cr.)": "550.946"
+            "Shares bid for": "49,30,68,920",
+            "Total Amt* (₹ Cr.)": "640.990"
           },
           {
             "Category": "NII",
-            "Subscription (x)": "0.15",
+            "Subscription (x)": "0.28",
             "Shares Offered*": "38,64,23,076",
-            "Shares bid for": "5,74,30,930",
-            "Total Amt* (₹ Cr.)": "74.660"
+            "Shares bid for": "10,86,18,365",
+            "Total Amt* (₹ Cr.)": "141.204"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "0.16",
+            "Subscription (x)": "0.24",
             "Shares Offered*": "25,76,15,384",
-            "Shares bid for": "4,24,50,001",
-            "Total Amt* (₹ Cr.)": "55.185"
+            "Shares bid for": "6,23,58,852",
+            "Total Amt* (₹ Cr.)": "81.067"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.12",
+            "Subscription (x)": "0.36",
             "Shares Offered*": "12,88,07,692",
-            "Shares bid for": "1,49,80,929",
-            "Total Amt* (₹ Cr.)": "19.475"
+            "Shares bid for": "4,62,59,513",
+            "Total Amt* (₹ Cr.)": "60.137"
           },
           {
             "Category": "Retail",
-            "Subscription (x)": "0.52",
+            "Subscription (x)": "1.11",
             "Shares Offered*": "25,76,15,384",
-            "Shares bid for": "13,30,55,047",
-            "Total Amt* (₹ Cr.)": "172.972"
+            "Shares bid for": "28,64,80,145",
+            "Total Amt* (₹ Cr.)": "372.424"
           },
           {
             "Category": "Employees",
-            "Subscription (x)": "3.34",
+            "Subscription (x)": "6.72",
             "Shares Offered*": "8,33,333",
-            "Shares bid for": "27,79,883",
-            "Total Amt* (₹ Cr.)": "3.614"
+            "Shares bid for": "55,97,815",
+            "Total Amt* (₹ Cr.)": "7.277"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.44",
+            "Subscription (x)": "0.63",
             "Shares Offered*": "1,41,77,17,946",
-            "Shares bid for": "61,70,70,611",
-            "Total Amt* (₹ Cr.)": "802.192"
+            "Shares bid for": "89,37,65,245",
+            "Total Amt* (₹ Cr.)": "1,161.895"
           }
         ],
         "applications": null
@@ -255,9 +255,9 @@
         "display": "₹120–127"
       },
       "lotSize": 118,
-      "issueSize": "₹1329.57 Cr",
-      "issueSizeCr": 1329.57,
-      "freshIssueCr": 425.0,
+      "issueSize": "₹1329.26 Cr",
+      "issueSizeCr": 1329.26,
+      "freshIssueCr": 424.69,
       "ofsCr": 904.57,
       "dates": {
         "open": "2026-12-11",
@@ -266,13 +266,13 @@
         "listing": "2026-12-18"
       },
       "gmp": {
-        "value": 65.0,
-        "percent": 51.18,
-        "xLot": 7670.0,
-        "updatedOn": "13-Dec 17:37"
+        "value": 60.0,
+        "percent": 47.24,
+        "xLot": 7080.0,
+        "updatedOn": "14-Dec 12:37"
       },
       "subscription": {
-        "total": 2.42,
+        "total": 11.6,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -283,52 +283,52 @@
           },
           {
             "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "0.97",
+            "Subscription (x)": "1.00",
             "Shares Offered*": "2,13,01,913",
-            "Shares bid for": "2,06,36,666",
-            "Total Amt* (₹ Cr.)": "262.086"
+            "Shares bid for": "2,12,26,076",
+            "Total Amt* (₹ Cr.)": "269.571"
           },
           {
             "Category": "NII",
-            "Subscription (x)": "2.74",
+            "Subscription (x)": "20.83",
             "Shares Offered*": "1,56,52,686",
-            "Shares bid for": "4,29,06,570",
-            "Total Amt* (₹ Cr.)": "544.913"
+            "Shares bid for": "32,60,24,560",
+            "Total Amt* (₹ Cr.)": "4,140.512"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "2.16",
+            "Subscription (x)": "20.14",
             "Shares Offered*": "1,04,35,124",
-            "Shares bid for": "2,25,88,150",
-            "Total Amt* (₹ Cr.)": "286.870"
+            "Shares bid for": "21,01,68,030",
+            "Total Amt* (₹ Cr.)": "2,669.134"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "3.89",
+            "Subscription (x)": "22.21",
             "Shares Offered*": "52,17,562",
-            "Shares bid for": "2,03,18,420",
-            "Total Amt* (₹ Cr.)": "258.044"
+            "Shares bid for": "11,58,56,530",
+            "Total Amt* (₹ Cr.)": "1,471.378"
           },
           {
             "Category": "Retail",
-            "Subscription (x)": "4.94",
+            "Subscription (x)": "19.63",
             "Shares Offered*": "1,04,35,124",
-            "Shares bid for": "5,15,59,274",
-            "Total Amt* (₹ Cr.)": "654.803"
+            "Shares bid for": "20,47,91,596",
+            "Total Amt* (₹ Cr.)": "2,600.853"
           },
           {
             "Category": "Employees",
-            "Subscription (x)": "1.05",
+            "Subscription (x)": "4.96",
             "Shares Offered*": "3,38,983",
-            "Shares bid for": "3,57,422",
-            "Total Amt* (₹ Cr.)": "4.539"
+            "Shares bid for": "16,81,972",
+            "Total Amt* (₹ Cr.)": "21.361"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "2.42",
+            "Subscription (x)": "11.60",
             "Shares Offered*": "4,77,28,706",
-            "Shares bid for": "11,54,59,932",
-            "Total Amt* (₹ Cr.)": "1,466.341"
+            "Shares bid for": "55,37,24,204",
+            "Total Amt* (₹ Cr.)": "7,032.297"
           }
         ],
         "applications": null
@@ -379,13 +379,13 @@
         "listing": "2026-12-17"
       },
       "gmp": {
-        "value": 82.0,
-        "percent": 19.43,
-        "xLot": 2870.0,
-        "updatedOn": "13-Dec 17:37"
+        "value": 83.0,
+        "percent": 19.67,
+        "xLot": 2905.0,
+        "updatedOn": "14-Dec 12:37"
       },
       "subscription": {
-        "total": 1.59,
+        "total": 10.72,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -396,45 +396,45 @@
           },
           {
             "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "0.07",
-            "Shares Offered*": "48,35,002",
-            "Shares bid for": "3,54,690",
-            "Total Amt* (₹ Cr.)": "14.968"
+            "Subscription (x)": "2.35",
+            "Shares Offered*": "45,82,939",
+            "Shares bid for": "1,07,63,375",
+            "Total Amt* (₹ Cr.)": "454.214"
           },
           {
             "Category": "NII",
-            "Subscription (x)": "2.83",
+            "Subscription (x)": "27.39",
             "Shares Offered*": "34,37,203",
-            "Shares bid for": "97,10,540",
-            "Total Amt* (₹ Cr.)": "409.785"
+            "Shares bid for": "9,41,30,435",
+            "Total Amt* (₹ Cr.)": "3,972.304"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "2.38",
+            "Subscription (x)": "28.45",
             "Shares Offered*": "22,91,469",
-            "Shares bid for": "54,54,785",
-            "Total Amt* (₹ Cr.)": "230.192"
+            "Shares bid for": "6,52,00,485",
+            "Total Amt* (₹ Cr.)": "2,751.460"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "3.71",
+            "Subscription (x)": "25.25",
             "Shares Offered*": "11,45,734",
-            "Shares bid for": "42,55,755",
-            "Total Amt* (₹ Cr.)": "179.593"
+            "Shares bid for": "2,89,29,950",
+            "Total Amt* (₹ Cr.)": "1,220.844"
           },
           {
             "Category": "Retail",
-            "Subscription (x)": "1.97",
+            "Subscription (x)": "8.36",
             "Shares Offered*": "80,20,140",
-            "Shares bid for": "1,57,91,440",
-            "Total Amt* (₹ Cr.)": "666.399"
+            "Shares bid for": "6,70,81,175",
+            "Total Amt* (₹ Cr.)": "2,830.826"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "1.59",
-            "Shares Offered*": "1,62,92,345",
-            "Shares bid for": "2,58,56,670",
-            "Total Amt* (₹ Cr.)": "1,091.151"
+            "Subscription (x)": "10.72",
+            "Shares Offered*": "1,60,40,282",
+            "Shares bid for": "17,19,74,985",
+            "Total Amt* (₹ Cr.)": "7,257.344"
           }
         ],
         "applications": null
@@ -485,13 +485,13 @@
         "listing": "2026-12-17"
       },
       "gmp": {
-        "value": 5.0,
-        "percent": 2.79,
-        "xLot": 415.0,
-        "updatedOn": "13-Dec 17:37"
+        "value": 3.25,
+        "percent": 1.82,
+        "xLot": 269.75,
+        "updatedOn": "14-Dec 12:37"
       },
       "subscription": {
-        "total": 0.39,
+        "total": 0.63,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -502,52 +502,52 @@
           },
           {
             "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "1.20",
-            "Shares Offered*": "1,56,51,497",
-            "Shares bid for": "1,87,15,587",
-            "Total Amt* (₹ Cr.)": "335.009"
+            "Subscription (x)": "1.42",
+            "Shares Offered*": "1,58,03,276",
+            "Shares bid for": "2,24,22,118",
+            "Total Amt* (₹ Cr.)": "401.356"
           },
           {
             "Category": "NII",
-            "Subscription (x)": "0.05",
+            "Subscription (x)": "0.59",
             "Shares Offered*": "1,18,52,457",
-            "Shares bid for": "6,43,167",
-            "Total Amt* (₹ Cr.)": "11.513"
+            "Shares bid for": "69,67,186",
+            "Total Amt* (₹ Cr.)": "124.713"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "0.06",
+            "Subscription (x)": "0.66",
             "Shares Offered*": "79,01,638",
-            "Shares bid for": "4,35,335",
-            "Total Amt* (₹ Cr.)": "7.792"
+            "Shares bid for": "52,03,104",
+            "Total Amt* (₹ Cr.)": "93.136"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.05",
+            "Subscription (x)": "0.45",
             "Shares Offered*": "39,50,819",
-            "Shares bid for": "2,07,832",
-            "Total Amt* (₹ Cr.)": "3.720"
+            "Shares bid for": "17,64,082",
+            "Total Amt* (₹ Cr.)": "31.577"
           },
           {
             "Category": "Retail",
-            "Subscription (x)": "0.07",
+            "Subscription (x)": "0.18",
             "Shares Offered*": "2,76,55,732",
-            "Shares bid for": "18,66,172",
-            "Total Amt* (₹ Cr.)": "33.404"
+            "Shares bid for": "49,64,977",
+            "Total Amt* (₹ Cr.)": "88.873"
           },
           {
             "Category": "Employees",
-            "Subscription (x)": "1.14",
+            "Subscription (x)": "1.55",
             "Shares Offered*": "2,46,914",
-            "Shares bid for": "2,80,872",
-            "Total Amt* (₹ Cr.)": "5.028"
+            "Shares bid for": "3,82,215",
+            "Total Amt* (₹ Cr.)": "6.842"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.39",
-            "Shares Offered*": "5,54,06,600",
-            "Shares bid for": "2,15,05,798",
-            "Total Amt* (₹ Cr.)": "384.954"
+            "Subscription (x)": "0.63",
+            "Shares Offered*": "5,55,58,379",
+            "Shares bid for": "3,47,36,496",
+            "Total Amt* (₹ Cr.)": "621.783"
           }
         ],
         "applications": null

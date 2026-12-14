@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-13T12:29:38+00:00",
+  "scrapedAt": "2026-12-14T07:30:52+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,11 +15,11 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 12,
+    "upcoming": 14,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 12
+    "total": 14
   },
   "ipos": [
     {
@@ -50,7 +50,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "13-Dec 5:55"
+        "updatedOn": "14-Dec 5:55"
       },
       "subscription": {
         "total": null,
@@ -78,6 +78,61 @@
       "registrar": "MUFG Intime India Pvt.Ltd."
     },
     {
+      "slug": "apar-advertisers-ipo",
+      "ipoId": 3196,
+      "name": "Apar Advertisers",
+      "type": "sme",
+      "status": "upcoming",
+      "exchange": "BSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 71.0,
+        "max": 75.0,
+        "display": "₹71–75"
+      },
+      "lotSize": 1600,
+      "issueSize": "₹18.74 Cr",
+      "issueSizeCr": 18.74,
+      "freshIssueCr": 17.84,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-18",
+        "close": "2026-12-22",
+        "allotment": "2026-12-23",
+        "listing": "2026-12-28"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "14-Dec 12:33"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Pune E Stock Broking",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/chatgpt-image-jul-20-2026-09_57_53-am.png",
+      "hasDetail": true,
+      "detailPath": "details/apar-advertisers-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=apar-advertisers-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+        "gmp": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/"
+      },
+      "gmpId": 2350,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated on May 11, 2020, Apar Advertisers Limited is engaged in providing advertising and publicity services, primarily focusing on Out-of-Home (“OOH”) advertising media across India. The Company offers advertising solutions through multiple media formats, including outdoor hoardings, transit media such as railway and bus branding, kiosks, mall branding and digital marketing platforms. Its services also include media planning, advertising space allocation, campaign execution and client mana",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
       "slug": "ndr-invit-trust-invit",
       "ipoId": 3236,
       "name": "NDR InvIT Trust InvIT",
@@ -98,14 +153,14 @@
       "dates": {
         "open": "2026-12-18",
         "close": "2026-12-22",
-        "allotment": "2026-12-23",
-        "listing": "2026-12-28"
+        "allotment": "2026-12-28",
+        "listing": "2026-12-31"
       },
       "gmp": {
         "value": 0.0,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "13-Dec 5:55"
+        "updatedOn": "14-Dec 5:55"
       },
       "subscription": {
         "total": null,
@@ -159,7 +214,7 @@
         "value": 18.0,
         "percent": 2.2,
         "xLot": 324.0,
-        "updatedOn": "13-Dec 17:37"
+        "updatedOn": "14-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -195,15 +250,15 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": null,
-        "max": null,
-        "display": null
+        "min": 255.0,
+        "max": 268.0,
+        "display": "₹255–268"
       },
-      "lotSize": null,
-      "issueSize": "₹0.0 Cr",
-      "issueSizeCr": 0.0,
+      "lotSize": 55,
+      "issueSize": "₹418.00 Cr",
+      "issueSizeCr": 418.0,
       "freshIssueCr": 250.0,
-      "ofsCr": null,
+      "ofsCr": 168.0,
       "dates": {
         "open": "2026-12-17",
         "close": "2026-12-21",
@@ -213,8 +268,8 @@
       "gmp": {
         "value": 0.0,
         "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "13-Dec 5:55"
+        "xLot": 0.0,
+        "updatedOn": "14-Dec 12:30"
       },
       "subscription": {
         "total": null,
@@ -242,22 +297,22 @@
       "registrar": "MUFG Intime India Pvt.Ltd."
     },
     {
-      "slug": "ujin-pharma-ipo",
-      "ipoId": 3154,
-      "name": "Ujin Pharma",
-      "type": "mainboard",
+      "slug": "harit-industries-ipo",
+      "ipoId": 2960,
+      "name": "Harit Industries",
+      "type": "sme",
       "status": "upcoming",
-      "exchange": "BSE, NSE",
+      "exchange": "NSE SME",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": null,
-        "max": null,
-        "display": null
+        "min": 114.0,
+        "max": 120.0,
+        "display": "₹114–120"
       },
-      "lotSize": null,
-      "issueSize": "-",
-      "issueSizeCr": 0.0,
-      "freshIssueCr": null,
+      "lotSize": 1200,
+      "issueSize": "₹70.00 Cr",
+      "issueSizeCr": 70.0,
+      "freshIssueCr": 70.0,
       "ofsCr": null,
       "dates": {
         "open": "2026-12-17",
@@ -268,8 +323,63 @@
       "gmp": {
         "value": 0.0,
         "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "13-Dec 5:55"
+        "xLot": 0.0,
+        "updatedOn": "14-Dec 12:35"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Indorient Financial",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/harit_industries_logo.png",
+      "hasDetail": true,
+      "detailPath": "details/harit-industries-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=harit-industries-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+        "gmp": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/"
+      },
+      "gmpId": 2221,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital only",
+      "about": "Incorporated on November 1, 2019, Harit Industries Limited is engaged in the manufacturing and processing of home textile products, with a primary focus on ready-made curtains, curtain fabrics and upholstery fabrics. It operates an integrated textile manufacturing model covering design, weaving, processing and finishing, with certain weaving activities outsourced during periods of peak demand. The Company operates through three principal business divisions: fabrics for curtains and upholstery, f",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
+      "slug": "ujin-pharma-ipo",
+      "ipoId": 3154,
+      "name": "Ujin Pharma",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 145.0,
+        "max": 153.0,
+        "display": "₹145–153"
+      },
+      "lotSize": 90,
+      "issueSize": "₹293.02 Cr",
+      "issueSizeCr": 293.02,
+      "freshIssueCr": 181.6,
+      "ofsCr": 111.42,
+      "dates": {
+        "open": "2026-12-17",
+        "close": "2026-12-21",
+        "allotment": "2026-12-22",
+        "listing": "2026-12-24"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "14-Dec 12:29"
       },
       "subscription": {
         "total": null,
@@ -305,15 +415,15 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": 0.0,
-        "max": 0.0,
-        "display": "₹0"
+        "min": 404.0,
+        "max": 425.0,
+        "display": "₹404–425"
       },
-      "lotSize": null,
-      "issueSize": "-",
-      "issueSizeCr": 0.0,
+      "lotSize": 35,
+      "issueSize": "₹3672.80 Cr",
+      "issueSizeCr": 3672.8,
       "freshIssueCr": null,
-      "ofsCr": null,
+      "ofsCr": 3672.8,
       "dates": {
         "open": "2026-12-17",
         "close": "2026-12-21",
@@ -321,10 +431,10 @@
         "listing": "2026-12-24"
       },
       "gmp": {
-        "value": 128.0,
-        "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "13-Dec 17:37"
+        "value": 120.0,
+        "percent": 28.24,
+        "xLot": 4200.0,
+        "updatedOn": "14-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -379,7 +489,7 @@
         "value": 7.0,
         "percent": 9.72,
         "xLot": 1456.0,
-        "updatedOn": "13-Dec 17:37"
+        "updatedOn": "14-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -434,7 +544,7 @@
         "value": 9.0,
         "percent": 8.18,
         "xLot": 1224.0,
-        "updatedOn": "13-Dec 17:37"
+        "updatedOn": "14-Dec 12:37"
       },
       "subscription": {
         "total": null,
@@ -489,7 +599,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "13-Dec 17:31"
+        "updatedOn": "14-Dec 12:34"
       },
       "subscription": {
         "total": null,
@@ -544,7 +654,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "13-Dec 17:31"
+        "updatedOn": "14-Dec 12:33"
       },
       "subscription": {
         "total": null,
@@ -599,7 +709,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "13-Dec 17:32"
+        "updatedOn": "14-Dec 12:31"
       },
       "subscription": {
         "total": null,
@@ -654,7 +764,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "13-Dec 17:28"
+        "updatedOn": "14-Dec 12:35"
       },
       "subscription": {
         "total": null,

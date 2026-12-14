@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-13T12:29:45+00:00",
+  "scrapedAt": "2026-12-14T07:31:00+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,9 +9,9 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 347,
+    "total": 349,
     "mainboard": 135,
-    "sme": 212
+    "sme": 214
   },
   "ipos": [
     {
@@ -8271,6 +8271,30 @@
       }
     },
     {
+      "ipoId": 2960,
+      "name": "Harit Industries Ltd.",
+      "slug": "harit-industries-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-17",
+        "close": "2026-12-21",
+        "allotment": "2026-12-22",
+        "refunds": "2026-12-23",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "17-Dec-2026",
+        "close": "21-Dec-2026",
+        "allotment": "22-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/harit_industries_logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
+      }
+    },
+    {
       "ipoId": 2649,
       "name": "Hotel Polo Towers Ltd.",
       "slug": "hotel-polo-towers-ipo",
@@ -8340,6 +8364,30 @@
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 3196,
+      "name": "Apar Advertisers Ltd.",
+      "slug": "apar-advertisers-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-18",
+        "close": "2026-12-22",
+        "allotment": "2026-12-23",
+        "refunds": "2026-12-24",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "18-Dec-2026",
+        "close": "22-Dec-2026",
+        "allotment": "23-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/chatgpt-image-jul-20-2026-09_57_53-am.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
       }
     }
   ]
