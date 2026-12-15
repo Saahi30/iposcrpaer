@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-14T07:30:58+00:00",
+  "scrapedAt": "2026-12-15T09:47:33+00:00",
   "source": {
     "mainboard": "https://www.chittorgarh.com/calendar/ipo-calendar/1/",
     "sme": "https://www.chittorgarh.com/calendar/sme-ipo-calendar/2/"
@@ -17,14 +17,14 @@
     }
   ],
   "summary": {
-    "totalEvents": 101,
-    "mainboard": 64,
-    "sme": 37,
+    "totalEvents": 110,
+    "mainboard": 68,
+    "sme": 42,
     "byEventType": {
-      "allotment": 12,
-      "close": 39,
-      "listing": 10,
-      "open": 38,
+      "allotment": 14,
+      "close": 41,
+      "listing": 13,
+      "open": 40,
       "other": 2
     }
   },
@@ -38,9 +38,9 @@
         "sme": "https://www.chittorgarh.com/calendar/sme-ipo-calendar/2/?month=12&year=2026"
       },
       "summary": {
-        "total": 101,
-        "mainboard": 64,
-        "sme": 37
+        "total": 110,
+        "mainboard": 68,
+        "sme": 42
       },
       "byDate": {
         "2026-12-01": [
@@ -1395,6 +1395,25 @@
         ],
         "2026-12-14": [
           {
+            "title": "Gujarat Victory Forging IPO Listing Date & Info",
+            "company": "Gujarat Victory Forging",
+            "eventType": "listing",
+            "date": "2026-12-14",
+            "dateEnd": "2026-12-14",
+            "details": "The IPO Shares of Gujarat Victory Forging Ltd. IPO are proposed to list on Monday, December 14, 2026 at BSE, NSE. The public issue of Gujarat Victory Forging IPO was opened on Dec 7, 2026 and closed f",
+            "type": "mainboard",
+            "slug": "gujarat-victory-forging-ipo",
+            "ipoId": 2975,
+            "eventId": 16024,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/gujarat-victory-forging-ipo/2975/#16024",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Gujarat%20Victory%20Forging%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261214/20261215&details=The%20IPO%20Shares%20of%20Gujarat%20Victory%20Forging%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Monday%2C%20December%2014%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20Gujarat%20Victory%20Forging%20IPO%20was%20opened%20on%20Dec%207%2C%202026%20and%20closed%20f"
+            }
+          },
+          {
             "title": "Lalbaba Engineering IPO Closes on Dec 14, 2026",
             "company": "Lalbaba Engineering",
             "eventType": "close",
@@ -1431,6 +1450,25 @@
               "chittorgarh": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
               "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Social%20Worth%20Technologies%20IPO%20Closes%20on%20Dec%2014%2C%202026&location=&dates=20261214/20261215&details=The%20issue%20of%20Social%20Worth%20Technologies%20Ltd.%20opens%20on%20Dec%2010%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2014%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%2C%20NSE.%20The%20price%20for%20the%20issue%20has%20been"
             }
+          },
+          {
+            "title": "Shreyas Fabtech IPO Listing Date & Info",
+            "company": "Shreyas Fabtech",
+            "eventType": "listing",
+            "date": "2026-12-14",
+            "dateEnd": "2026-12-14",
+            "details": "SME : The IPO Shares of Shreyas Fabtech Ltd. IPO are proposed to list on Monday, December 14, 2026 at NSE SME. The public issue of Shreyas Fabtech IPO was opened on Dec 7, 2026 and closed for subscrip",
+            "type": "sme",
+            "slug": "shreyas-fabtech-ipo",
+            "ipoId": 2466,
+            "eventId": 16025,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/shreyas-fabtech-ipo/2466/#16025",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Shreyas%20Fabtech%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261214/20261215&details=SME%20%3A%20The%20IPO%20Shares%20of%20Shreyas%20Fabtech%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Monday%2C%20December%2014%2C%202026%20at%20NSE%20SME.%20The%20public%20issue%20of%20Shreyas%20Fabtech%20IPO%20was%20opened%20on%20Dec%207%2C%202026%20and%20closed%20for%20subscrip"
+            }
           }
         ],
         "2026-12-15": [
@@ -1451,6 +1489,63 @@
               "news": "https://www.chittorgarh.com/ipo_news/atomberg-technologies-ipo/3227/#15965",
               "chittorgarh": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
               "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Atomberg%20Technologies%20IPO%20Closes%20on%20Dec%2015%2C%202026&location=&dates=20261215/20261216&details=The%20issue%20of%20Atomberg%20Technologies%20Ltd.%20opens%20on%20Dec%2011%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2015%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%2C%20NSE.%20The%20price%20for%20the%20issue%20has%20been%20set"
+            }
+          },
+          {
+            "title": "Gujarat Victory Forging IPO Allotment Status",
+            "company": "Gujarat Victory Forging",
+            "eventType": "allotment",
+            "date": "2026-12-15",
+            "dateEnd": "2026-12-15",
+            "details": "The allotment status of Gujarat Victory Forging Ltd. IPO is now available online. The public issue of Gujarat Victory Forging IPO was open on Dec 7, 2026 and closed for subscription on Dec 9, 2026. Th",
+            "type": "mainboard",
+            "slug": "gujarat-victory-forging-ipo",
+            "ipoId": 2975,
+            "eventId": 16030,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/gujarat-victory-forging-ipo/2975/#16030",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Gujarat%20Victory%20Forging%20IPO%20Allotment%20Status&location=&dates=20261215/20261216&details=The%20allotment%20status%20of%20Gujarat%20Victory%20Forging%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Gujarat%20Victory%20Forging%20IPO%20was%20open%20on%20Dec%207%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%209%2C%202026.%20Th"
+            }
+          },
+          {
+            "title": "Integris Medtech IPO Allotment Status",
+            "company": "Integris Medtech",
+            "eventType": "allotment",
+            "date": "2026-12-15",
+            "dateEnd": "2026-12-15",
+            "details": "The allotment status of Integris Medtech Ltd. IPO is now available online. The public issue of Integris Medtech IPO was open on Dec 4, 2026 and closed for subscription on Dec 8, 2026. The equity share",
+            "type": "mainboard",
+            "slug": "integris-medtech-ipo",
+            "ipoId": 2774,
+            "eventId": 16029,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/integris-medtech-ipo/2774/#16029",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Integris%20Medtech%20IPO%20Allotment%20Status&location=&dates=20261215/20261216&details=The%20allotment%20status%20of%20Integris%20Medtech%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Integris%20Medtech%20IPO%20was%20open%20on%20Dec%204%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%208%2C%202026.%20The%20equity%20share"
+            }
+          },
+          {
+            "title": "Milestone Gears IPO Listing Date & Info",
+            "company": "Milestone Gears",
+            "eventType": "listing",
+            "date": "2026-12-15",
+            "dateEnd": "2026-12-15",
+            "details": "The IPO Shares of Milestone Gears Ltd. IPO are proposed to list on Tuesday, December 15, 2026 at BSE, NSE. The public issue of Milestone Gears IPO was opened on Dec 8, 2026 and closed for subscription",
+            "type": "mainboard",
+            "slug": "milestone-gears-ipo",
+            "ipoId": 2799,
+            "eventId": 16028,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/milestone-gears-ipo/2799/#16028",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Milestone%20Gears%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261215/20261216&details=The%20IPO%20Shares%20of%20Milestone%20Gears%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Tuesday%2C%20December%2015%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20Milestone%20Gears%20IPO%20was%20opened%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription"
             }
           },
           {
@@ -1634,7 +1729,7 @@
             "eventType": "open",
             "date": "2026-12-17",
             "dateEnd": "2026-12-17",
-            "details": "Carlsberg India Ltd. is entering in the capital market with an IPO of 8.64 Equity Shares of Rs 1 aggregating up to Rs 0.00 Crore. The price for the issue has been set at Rs [.] - Rs [.] Per Equity Sha",
+            "details": "Carlsberg India Ltd. is entering in the capital market with an IPO of 8.64 Equity Shares of Rs 1 aggregating up to Rs 3,672.80 Crore. The price for the issue has been set at Rs 404 - Rs 425 Per Equity",
             "type": "mainboard",
             "slug": "carlsberg-india-ipo",
             "ipoId": 3190,
@@ -1644,7 +1739,7 @@
             "urls": {
               "news": "https://www.chittorgarh.com/ipo_news/carlsberg-india-ipo/3190/#16018",
               "chittorgarh": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
-              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Carlsberg%20India%20IPO%20Opens%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=Carlsberg%20India%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%208.64%20Equity%20Shares%20of%20Rs%201%20aggregating%20up%20to%20Rs%200.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20%5B.%5D%20-%20Rs%20%5B.%5D%20Per%20Equity%20Sha"
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Carlsberg%20India%20IPO%20Opens%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=Carlsberg%20India%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%208.64%20Equity%20Shares%20of%20Rs%201%20aggregating%20up%20to%20Rs%203%2C672.80%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20404%20-%20Rs%20425%20Per%20Equity"
             }
           },
           {
@@ -1724,6 +1819,25 @@
             }
           },
           {
+            "title": "Harit Industries IPO Opens on Dec 17, 2026",
+            "company": "Harit Industries",
+            "eventType": "open",
+            "date": "2026-12-17",
+            "dateEnd": "2026-12-17",
+            "details": "Harit Industries Ltd. is entering in the capital market with an IPO of 0.58 Equity Shares of Rs 10 aggregating up to Rs 70.00 Crore. The price for the issue has been set at Rs 114 - Rs 120 Per Equity",
+            "type": "sme",
+            "slug": "harit-industries-ipo",
+            "ipoId": 2960,
+            "eventId": 16022,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/harit-industries-ipo/2960/#16022",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Harit%20Industries%20IPO%20Opens%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=Harit%20Industries%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.58%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2070.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20114%20-%20Rs%20120%20Per%20Equity%20"
+            }
+          },
+          {
             "title": "Meta Tech Ventures IPO Closes on Dec 17, 2026",
             "company": "Meta Tech Ventures",
             "eventType": "close",
@@ -1769,7 +1883,7 @@
             "eventType": "open",
             "date": "2026-12-18",
             "dateEnd": "2026-12-18",
-            "details": "Anjali Labtech Ltd. is entering in the capital market with an IPO of [.] Equity Shares of Rs null aggregating up to Rs 1,225.00 Crore. The price for the issue has been set at Rs [.] - Rs [.] Per Equit",
+            "details": "Anjali Labtech Ltd. is entering in the capital market with an IPO of 2.04 Equity Shares of Rs 5 aggregating up to Rs 1,100.00 Crore. The price for the issue has been set at Rs 512 - Rs 539 Per Equity",
             "type": "mainboard",
             "slug": "anjali-labtech-ipo",
             "ipoId": 2786,
@@ -1779,7 +1893,7 @@
             "urls": {
               "news": "https://www.chittorgarh.com/ipo_news/anjali-labtech-ipo/2786/#16003",
               "chittorgarh": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
-              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Anjali%20Labtech%20IPO%20Opens%20on%20Dec%2018%2C%202026&location=&dates=20261218/20261219&details=Anjali%20Labtech%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%20%5B.%5D%20Equity%20Shares%20of%20Rs%20null%20aggregating%20up%20to%20Rs%201%2C225.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20%5B.%5D%20-%20Rs%20%5B.%5D%20Per%20Equit"
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Anjali%20Labtech%20IPO%20Opens%20on%20Dec%2018%2C%202026&location=&dates=20261218/20261219&details=Anjali%20Labtech%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%202.04%20Equity%20Shares%20of%20Rs%205%20aggregating%20up%20to%20Rs%201%2C100.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20512%20-%20Rs%20539%20Per%20Equity%20"
             }
           },
           {
@@ -1837,6 +1951,25 @@
               "news": "https://www.chittorgarh.com/ipo_news/svatantra-microfin-ipo/3220/#15996",
               "chittorgarh": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
               "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Svatantra%20Microfin%20IPO%20Closes%20on%20Dec%2018%2C%202026&location=&dates=20261218/20261219&details=The%20issue%20of%20Svatantra%20Microfin%20Ltd.%20opens%20on%20Dec%2016%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2018%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%2C%20NSE.%20The%20price%20for%20the%20issue%20has%20been%20set%20at"
+            }
+          },
+          {
+            "title": "Apar Advertisers IPO Opens on Dec 18, 2026",
+            "company": "Apar Advertisers",
+            "eventType": "open",
+            "date": "2026-12-18",
+            "dateEnd": "2026-12-18",
+            "details": "Apar Advertisers Ltd. is entering in the capital market with an IPO of 0.24 Equity Shares of Rs 10 aggregating up to Rs 17.84 Crore. The price for the issue has been set at Rs 71 - Rs 75 Per Equity Sh",
+            "type": "sme",
+            "slug": "apar-advertisers-ipo",
+            "ipoId": 3196,
+            "eventId": 16020,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/apar-advertisers-ipo/3196/#16020",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Apar%20Advertisers%20IPO%20Opens%20on%20Dec%2018%2C%202026&location=&dates=20261218/20261219&details=Apar%20Advertisers%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.24%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2017.84%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%2071%20-%20Rs%2075%20Per%20Equity%20Sh"
             }
           }
         ],
@@ -1916,6 +2049,25 @@
               "chittorgarh": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
               "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Ujin%20Pharma%20IPO%20Closes%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=The%20issue%20of%20Ujin%20Pharma%20Ltd.%20opens%20on%20Dec%2017%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%2C%20NSE.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20%5B.%5D"
             }
+          },
+          {
+            "title": "Harit Industries IPO Closes on Dec 21, 2026",
+            "company": "Harit Industries",
+            "eventType": "close",
+            "date": "2026-12-21",
+            "dateEnd": "2026-12-21",
+            "details": "The issue of Harit Industries Ltd. opens on Dec 17, 2026 and closes for subscription on Dec 21, 2026. The equity shares of the company to be list at NSE SME. The price for the issue has been set at Rs",
+            "type": "sme",
+            "slug": "harit-industries-ipo",
+            "ipoId": 2960,
+            "eventId": 16023,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/harit-industries-ipo/2960/#16023",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Harit%20Industries%20IPO%20Closes%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=The%20issue%20of%20Harit%20Industries%20Ltd.%20opens%20on%20Dec%2017%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20NSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
+            }
           }
         ],
         "2026-12-22": [
@@ -1955,6 +2107,25 @@
               "news": null,
               "chittorgarh": null,
               "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=NDR%20InvIT%20Trust%20InvIT%20Closes%20on%20Dec%2022%2C%202026&location=&dates=20261222/20261223&details=The%20issue%20of%20NDR%20InvIT%20Trust%20opens%20on%20Dec%2018%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2022%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%2C%20NSE.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20%5B.%5D%20"
+            }
+          },
+          {
+            "title": "Apar Advertisers IPO Closes on Dec 22, 2026",
+            "company": "Apar Advertisers",
+            "eventType": "close",
+            "date": "2026-12-22",
+            "dateEnd": "2026-12-22",
+            "details": "The issue of Apar Advertisers Ltd. opens on Dec 18, 2026 and closes for subscription on Dec 22, 2026. The equity shares of the company to be list at BSE SME. The price for the issue has been set at Rs",
+            "type": "sme",
+            "slug": "apar-advertisers-ipo",
+            "ipoId": 3196,
+            "eventId": 16021,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/apar-advertisers-ipo/3196/#16021",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Apar%20Advertisers%20IPO%20Closes%20on%20Dec%2022%2C%202026&location=&dates=20261222/20261223&details=The%20issue%20of%20Apar%20Advertisers%20Ltd.%20opens%20on%20Dec%2018%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2022%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
             }
           }
         ],
@@ -2818,6 +2989,25 @@
           }
         },
         {
+          "title": "Gujarat Victory Forging IPO Listing Date & Info",
+          "company": "Gujarat Victory Forging",
+          "eventType": "listing",
+          "date": "2026-12-14",
+          "dateEnd": "2026-12-14",
+          "details": "The IPO Shares of Gujarat Victory Forging Ltd. IPO are proposed to list on Monday, December 14, 2026 at BSE, NSE. The public issue of Gujarat Victory Forging IPO was opened on Dec 7, 2026 and closed f",
+          "type": "mainboard",
+          "slug": "gujarat-victory-forging-ipo",
+          "ipoId": 2975,
+          "eventId": 16024,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/gujarat-victory-forging-ipo/2975/#16024",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Gujarat%20Victory%20Forging%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261214/20261215&details=The%20IPO%20Shares%20of%20Gujarat%20Victory%20Forging%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Monday%2C%20December%2014%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20Gujarat%20Victory%20Forging%20IPO%20was%20opened%20on%20Dec%207%2C%202026%20and%20closed%20f"
+          }
+        },
+        {
           "title": "Lalbaba Engineering IPO Closes on Dec 14, 2026",
           "company": "Lalbaba Engineering",
           "eventType": "close",
@@ -2872,6 +3062,63 @@
             "news": "https://www.chittorgarh.com/ipo_news/atomberg-technologies-ipo/3227/#15965",
             "chittorgarh": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
             "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Atomberg%20Technologies%20IPO%20Closes%20on%20Dec%2015%2C%202026&location=&dates=20261215/20261216&details=The%20issue%20of%20Atomberg%20Technologies%20Ltd.%20opens%20on%20Dec%2011%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2015%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%2C%20NSE.%20The%20price%20for%20the%20issue%20has%20been%20set"
+          }
+        },
+        {
+          "title": "Gujarat Victory Forging IPO Allotment Status",
+          "company": "Gujarat Victory Forging",
+          "eventType": "allotment",
+          "date": "2026-12-15",
+          "dateEnd": "2026-12-15",
+          "details": "The allotment status of Gujarat Victory Forging Ltd. IPO is now available online. The public issue of Gujarat Victory Forging IPO was open on Dec 7, 2026 and closed for subscription on Dec 9, 2026. Th",
+          "type": "mainboard",
+          "slug": "gujarat-victory-forging-ipo",
+          "ipoId": 2975,
+          "eventId": 16030,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/gujarat-victory-forging-ipo/2975/#16030",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Gujarat%20Victory%20Forging%20IPO%20Allotment%20Status&location=&dates=20261215/20261216&details=The%20allotment%20status%20of%20Gujarat%20Victory%20Forging%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Gujarat%20Victory%20Forging%20IPO%20was%20open%20on%20Dec%207%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%209%2C%202026.%20Th"
+          }
+        },
+        {
+          "title": "Integris Medtech IPO Allotment Status",
+          "company": "Integris Medtech",
+          "eventType": "allotment",
+          "date": "2026-12-15",
+          "dateEnd": "2026-12-15",
+          "details": "The allotment status of Integris Medtech Ltd. IPO is now available online. The public issue of Integris Medtech IPO was open on Dec 4, 2026 and closed for subscription on Dec 8, 2026. The equity share",
+          "type": "mainboard",
+          "slug": "integris-medtech-ipo",
+          "ipoId": 2774,
+          "eventId": 16029,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/integris-medtech-ipo/2774/#16029",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Integris%20Medtech%20IPO%20Allotment%20Status&location=&dates=20261215/20261216&details=The%20allotment%20status%20of%20Integris%20Medtech%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Integris%20Medtech%20IPO%20was%20open%20on%20Dec%204%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%208%2C%202026.%20The%20equity%20share"
+          }
+        },
+        {
+          "title": "Milestone Gears IPO Listing Date & Info",
+          "company": "Milestone Gears",
+          "eventType": "listing",
+          "date": "2026-12-15",
+          "dateEnd": "2026-12-15",
+          "details": "The IPO Shares of Milestone Gears Ltd. IPO are proposed to list on Tuesday, December 15, 2026 at BSE, NSE. The public issue of Milestone Gears IPO was opened on Dec 8, 2026 and closed for subscription",
+          "type": "mainboard",
+          "slug": "milestone-gears-ipo",
+          "ipoId": 2799,
+          "eventId": 16028,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/milestone-gears-ipo/2799/#16028",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Milestone%20Gears%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261215/20261216&details=The%20IPO%20Shares%20of%20Milestone%20Gears%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Tuesday%2C%20December%2015%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20Milestone%20Gears%20IPO%20was%20opened%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription"
           }
         },
         {
@@ -2956,7 +3203,7 @@
           "eventType": "open",
           "date": "2026-12-17",
           "dateEnd": "2026-12-17",
-          "details": "Carlsberg India Ltd. is entering in the capital market with an IPO of 8.64 Equity Shares of Rs 1 aggregating up to Rs 0.00 Crore. The price for the issue has been set at Rs [.] - Rs [.] Per Equity Sha",
+          "details": "Carlsberg India Ltd. is entering in the capital market with an IPO of 8.64 Equity Shares of Rs 1 aggregating up to Rs 3,672.80 Crore. The price for the issue has been set at Rs 404 - Rs 425 Per Equity",
           "type": "mainboard",
           "slug": "carlsberg-india-ipo",
           "ipoId": 3190,
@@ -2966,7 +3213,7 @@
           "urls": {
             "news": "https://www.chittorgarh.com/ipo_news/carlsberg-india-ipo/3190/#16018",
             "chittorgarh": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
-            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Carlsberg%20India%20IPO%20Opens%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=Carlsberg%20India%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%208.64%20Equity%20Shares%20of%20Rs%201%20aggregating%20up%20to%20Rs%200.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20%5B.%5D%20-%20Rs%20%5B.%5D%20Per%20Equity%20Sha"
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Carlsberg%20India%20IPO%20Opens%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=Carlsberg%20India%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%208.64%20Equity%20Shares%20of%20Rs%201%20aggregating%20up%20to%20Rs%203%2C672.80%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20404%20-%20Rs%20425%20Per%20Equity"
           }
         },
         {
@@ -3013,7 +3260,7 @@
           "eventType": "open",
           "date": "2026-12-18",
           "dateEnd": "2026-12-18",
-          "details": "Anjali Labtech Ltd. is entering in the capital market with an IPO of [.] Equity Shares of Rs null aggregating up to Rs 1,225.00 Crore. The price for the issue has been set at Rs [.] - Rs [.] Per Equit",
+          "details": "Anjali Labtech Ltd. is entering in the capital market with an IPO of 2.04 Equity Shares of Rs 5 aggregating up to Rs 1,100.00 Crore. The price for the issue has been set at Rs 512 - Rs 539 Per Equity",
           "type": "mainboard",
           "slug": "anjali-labtech-ipo",
           "ipoId": 2786,
@@ -3023,7 +3270,7 @@
           "urls": {
             "news": "https://www.chittorgarh.com/ipo_news/anjali-labtech-ipo/2786/#16003",
             "chittorgarh": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
-            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Anjali%20Labtech%20IPO%20Opens%20on%20Dec%2018%2C%202026&location=&dates=20261218/20261219&details=Anjali%20Labtech%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%20%5B.%5D%20Equity%20Shares%20of%20Rs%20null%20aggregating%20up%20to%20Rs%201%2C225.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20%5B.%5D%20-%20Rs%20%5B.%5D%20Per%20Equit"
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Anjali%20Labtech%20IPO%20Opens%20on%20Dec%2018%2C%202026&location=&dates=20261218/20261219&details=Anjali%20Labtech%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%202.04%20Equity%20Shares%20of%20Rs%205%20aggregating%20up%20to%20Rs%201%2C100.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20512%20-%20Rs%20539%20Per%20Equity%20"
           }
         },
         {
@@ -3730,6 +3977,25 @@
           }
         },
         {
+          "title": "Shreyas Fabtech IPO Listing Date & Info",
+          "company": "Shreyas Fabtech",
+          "eventType": "listing",
+          "date": "2026-12-14",
+          "dateEnd": "2026-12-14",
+          "details": "SME : The IPO Shares of Shreyas Fabtech Ltd. IPO are proposed to list on Monday, December 14, 2026 at NSE SME. The public issue of Shreyas Fabtech IPO was opened on Dec 7, 2026 and closed for subscrip",
+          "type": "sme",
+          "slug": "shreyas-fabtech-ipo",
+          "ipoId": 2466,
+          "eventId": 16025,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/shreyas-fabtech-ipo/2466/#16025",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Shreyas%20Fabtech%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261214/20261215&details=SME%20%3A%20The%20IPO%20Shares%20of%20Shreyas%20Fabtech%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Monday%2C%20December%2014%2C%202026%20at%20NSE%20SME.%20The%20public%20issue%20of%20Shreyas%20Fabtech%20IPO%20was%20opened%20on%20Dec%207%2C%202026%20and%20closed%20for%20subscrip"
+          }
+        },
+        {
           "title": "Alps Digital Devices IPO Opens on Dec 15, 2026",
           "company": "Alps Digital Devices",
           "eventType": "open",
@@ -3863,6 +4129,25 @@
           }
         },
         {
+          "title": "Harit Industries IPO Opens on Dec 17, 2026",
+          "company": "Harit Industries",
+          "eventType": "open",
+          "date": "2026-12-17",
+          "dateEnd": "2026-12-17",
+          "details": "Harit Industries Ltd. is entering in the capital market with an IPO of 0.58 Equity Shares of Rs 10 aggregating up to Rs 70.00 Crore. The price for the issue has been set at Rs 114 - Rs 120 Per Equity",
+          "type": "sme",
+          "slug": "harit-industries-ipo",
+          "ipoId": 2960,
+          "eventId": 16022,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/harit-industries-ipo/2960/#16022",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Harit%20Industries%20IPO%20Opens%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=Harit%20Industries%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.58%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2070.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20114%20-%20Rs%20120%20Per%20Equity%20"
+          }
+        },
+        {
           "title": "Meta Tech Ventures IPO Closes on Dec 17, 2026",
           "company": "Meta Tech Ventures",
           "eventType": "close",
@@ -3898,6 +4183,63 @@
             "news": "https://www.chittorgarh.com/ipo_news/paptech-corp-ipo/3250/#16002",
             "chittorgarh": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/",
             "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Paptech%20Corp%20IPO%20Closes%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=The%20issue%20of%20Paptech%20Corp%20Ltd.%20opens%20on%20Dec%2015%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2017%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%2095%20"
+          }
+        },
+        {
+          "title": "Apar Advertisers IPO Opens on Dec 18, 2026",
+          "company": "Apar Advertisers",
+          "eventType": "open",
+          "date": "2026-12-18",
+          "dateEnd": "2026-12-18",
+          "details": "Apar Advertisers Ltd. is entering in the capital market with an IPO of 0.24 Equity Shares of Rs 10 aggregating up to Rs 17.84 Crore. The price for the issue has been set at Rs 71 - Rs 75 Per Equity Sh",
+          "type": "sme",
+          "slug": "apar-advertisers-ipo",
+          "ipoId": 3196,
+          "eventId": 16020,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/apar-advertisers-ipo/3196/#16020",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Apar%20Advertisers%20IPO%20Opens%20on%20Dec%2018%2C%202026&location=&dates=20261218/20261219&details=Apar%20Advertisers%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.24%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2017.84%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%2071%20-%20Rs%2075%20Per%20Equity%20Sh"
+          }
+        },
+        {
+          "title": "Harit Industries IPO Closes on Dec 21, 2026",
+          "company": "Harit Industries",
+          "eventType": "close",
+          "date": "2026-12-21",
+          "dateEnd": "2026-12-21",
+          "details": "The issue of Harit Industries Ltd. opens on Dec 17, 2026 and closes for subscription on Dec 21, 2026. The equity shares of the company to be list at NSE SME. The price for the issue has been set at Rs",
+          "type": "sme",
+          "slug": "harit-industries-ipo",
+          "ipoId": 2960,
+          "eventId": 16023,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/harit-industries-ipo/2960/#16023",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Harit%20Industries%20IPO%20Closes%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=The%20issue%20of%20Harit%20Industries%20Ltd.%20opens%20on%20Dec%2017%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20NSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
+          }
+        },
+        {
+          "title": "Apar Advertisers IPO Closes on Dec 22, 2026",
+          "company": "Apar Advertisers",
+          "eventType": "close",
+          "date": "2026-12-22",
+          "dateEnd": "2026-12-22",
+          "details": "The issue of Apar Advertisers Ltd. opens on Dec 18, 2026 and closes for subscription on Dec 22, 2026. The equity shares of the company to be list at BSE SME. The price for the issue has been set at Rs",
+          "type": "sme",
+          "slug": "apar-advertisers-ipo",
+          "ipoId": 3196,
+          "eventId": 16021,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/apar-advertisers-ipo/3196/#16021",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Apar%20Advertisers%20IPO%20Closes%20on%20Dec%2022%2C%202026&location=&dates=20261222/20261223&details=The%20issue%20of%20Apar%20Advertisers%20Ltd.%20opens%20on%20Dec%2018%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2022%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
           }
         },
         {
@@ -4757,6 +5099,25 @@
       }
     },
     {
+      "title": "Gujarat Victory Forging IPO Listing Date & Info",
+      "company": "Gujarat Victory Forging",
+      "eventType": "listing",
+      "date": "2026-12-14",
+      "dateEnd": "2026-12-14",
+      "details": "The IPO Shares of Gujarat Victory Forging Ltd. IPO are proposed to list on Monday, December 14, 2026 at BSE, NSE. The public issue of Gujarat Victory Forging IPO was opened on Dec 7, 2026 and closed f",
+      "type": "mainboard",
+      "slug": "gujarat-victory-forging-ipo",
+      "ipoId": 2975,
+      "eventId": 16024,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/gujarat-victory-forging-ipo/2975/#16024",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Gujarat%20Victory%20Forging%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261214/20261215&details=The%20IPO%20Shares%20of%20Gujarat%20Victory%20Forging%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Monday%2C%20December%2014%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20Gujarat%20Victory%20Forging%20IPO%20was%20opened%20on%20Dec%207%2C%202026%20and%20closed%20f"
+      }
+    },
+    {
       "title": "Lalbaba Engineering IPO Closes on Dec 14, 2026",
       "company": "Lalbaba Engineering",
       "eventType": "close",
@@ -4811,6 +5172,63 @@
         "news": "https://www.chittorgarh.com/ipo_news/atomberg-technologies-ipo/3227/#15965",
         "chittorgarh": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
         "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Atomberg%20Technologies%20IPO%20Closes%20on%20Dec%2015%2C%202026&location=&dates=20261215/20261216&details=The%20issue%20of%20Atomberg%20Technologies%20Ltd.%20opens%20on%20Dec%2011%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2015%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%2C%20NSE.%20The%20price%20for%20the%20issue%20has%20been%20set"
+      }
+    },
+    {
+      "title": "Gujarat Victory Forging IPO Allotment Status",
+      "company": "Gujarat Victory Forging",
+      "eventType": "allotment",
+      "date": "2026-12-15",
+      "dateEnd": "2026-12-15",
+      "details": "The allotment status of Gujarat Victory Forging Ltd. IPO is now available online. The public issue of Gujarat Victory Forging IPO was open on Dec 7, 2026 and closed for subscription on Dec 9, 2026. Th",
+      "type": "mainboard",
+      "slug": "gujarat-victory-forging-ipo",
+      "ipoId": 2975,
+      "eventId": 16030,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/gujarat-victory-forging-ipo/2975/#16030",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Gujarat%20Victory%20Forging%20IPO%20Allotment%20Status&location=&dates=20261215/20261216&details=The%20allotment%20status%20of%20Gujarat%20Victory%20Forging%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Gujarat%20Victory%20Forging%20IPO%20was%20open%20on%20Dec%207%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%209%2C%202026.%20Th"
+      }
+    },
+    {
+      "title": "Integris Medtech IPO Allotment Status",
+      "company": "Integris Medtech",
+      "eventType": "allotment",
+      "date": "2026-12-15",
+      "dateEnd": "2026-12-15",
+      "details": "The allotment status of Integris Medtech Ltd. IPO is now available online. The public issue of Integris Medtech IPO was open on Dec 4, 2026 and closed for subscription on Dec 8, 2026. The equity share",
+      "type": "mainboard",
+      "slug": "integris-medtech-ipo",
+      "ipoId": 2774,
+      "eventId": 16029,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/integris-medtech-ipo/2774/#16029",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Integris%20Medtech%20IPO%20Allotment%20Status&location=&dates=20261215/20261216&details=The%20allotment%20status%20of%20Integris%20Medtech%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Integris%20Medtech%20IPO%20was%20open%20on%20Dec%204%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%208%2C%202026.%20The%20equity%20share"
+      }
+    },
+    {
+      "title": "Milestone Gears IPO Listing Date & Info",
+      "company": "Milestone Gears",
+      "eventType": "listing",
+      "date": "2026-12-15",
+      "dateEnd": "2026-12-15",
+      "details": "The IPO Shares of Milestone Gears Ltd. IPO are proposed to list on Tuesday, December 15, 2026 at BSE, NSE. The public issue of Milestone Gears IPO was opened on Dec 8, 2026 and closed for subscription",
+      "type": "mainboard",
+      "slug": "milestone-gears-ipo",
+      "ipoId": 2799,
+      "eventId": 16028,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/milestone-gears-ipo/2799/#16028",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Milestone%20Gears%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261215/20261216&details=The%20IPO%20Shares%20of%20Milestone%20Gears%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Tuesday%2C%20December%2015%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20Milestone%20Gears%20IPO%20was%20opened%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription"
       }
     },
     {
@@ -4895,7 +5313,7 @@
       "eventType": "open",
       "date": "2026-12-17",
       "dateEnd": "2026-12-17",
-      "details": "Carlsberg India Ltd. is entering in the capital market with an IPO of 8.64 Equity Shares of Rs 1 aggregating up to Rs 0.00 Crore. The price for the issue has been set at Rs [.] - Rs [.] Per Equity Sha",
+      "details": "Carlsberg India Ltd. is entering in the capital market with an IPO of 8.64 Equity Shares of Rs 1 aggregating up to Rs 3,672.80 Crore. The price for the issue has been set at Rs 404 - Rs 425 Per Equity",
       "type": "mainboard",
       "slug": "carlsberg-india-ipo",
       "ipoId": 3190,
@@ -4905,7 +5323,7 @@
       "urls": {
         "news": "https://www.chittorgarh.com/ipo_news/carlsberg-india-ipo/3190/#16018",
         "chittorgarh": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
-        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Carlsberg%20India%20IPO%20Opens%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=Carlsberg%20India%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%208.64%20Equity%20Shares%20of%20Rs%201%20aggregating%20up%20to%20Rs%200.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20%5B.%5D%20-%20Rs%20%5B.%5D%20Per%20Equity%20Sha"
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Carlsberg%20India%20IPO%20Opens%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=Carlsberg%20India%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%208.64%20Equity%20Shares%20of%20Rs%201%20aggregating%20up%20to%20Rs%203%2C672.80%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20404%20-%20Rs%20425%20Per%20Equity"
       }
     },
     {
@@ -4952,7 +5370,7 @@
       "eventType": "open",
       "date": "2026-12-18",
       "dateEnd": "2026-12-18",
-      "details": "Anjali Labtech Ltd. is entering in the capital market with an IPO of [.] Equity Shares of Rs null aggregating up to Rs 1,225.00 Crore. The price for the issue has been set at Rs [.] - Rs [.] Per Equit",
+      "details": "Anjali Labtech Ltd. is entering in the capital market with an IPO of 2.04 Equity Shares of Rs 5 aggregating up to Rs 1,100.00 Crore. The price for the issue has been set at Rs 512 - Rs 539 Per Equity",
       "type": "mainboard",
       "slug": "anjali-labtech-ipo",
       "ipoId": 2786,
@@ -4962,7 +5380,7 @@
       "urls": {
         "news": "https://www.chittorgarh.com/ipo_news/anjali-labtech-ipo/2786/#16003",
         "chittorgarh": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
-        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Anjali%20Labtech%20IPO%20Opens%20on%20Dec%2018%2C%202026&location=&dates=20261218/20261219&details=Anjali%20Labtech%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%20%5B.%5D%20Equity%20Shares%20of%20Rs%20null%20aggregating%20up%20to%20Rs%201%2C225.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20%5B.%5D%20-%20Rs%20%5B.%5D%20Per%20Equit"
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Anjali%20Labtech%20IPO%20Opens%20on%20Dec%2018%2C%202026&location=&dates=20261218/20261219&details=Anjali%20Labtech%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%202.04%20Equity%20Shares%20of%20Rs%205%20aggregating%20up%20to%20Rs%201%2C100.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20512%20-%20Rs%20539%20Per%20Equity%20"
       }
     },
     {
@@ -5669,6 +6087,25 @@
       }
     },
     {
+      "title": "Shreyas Fabtech IPO Listing Date & Info",
+      "company": "Shreyas Fabtech",
+      "eventType": "listing",
+      "date": "2026-12-14",
+      "dateEnd": "2026-12-14",
+      "details": "SME : The IPO Shares of Shreyas Fabtech Ltd. IPO are proposed to list on Monday, December 14, 2026 at NSE SME. The public issue of Shreyas Fabtech IPO was opened on Dec 7, 2026 and closed for subscrip",
+      "type": "sme",
+      "slug": "shreyas-fabtech-ipo",
+      "ipoId": 2466,
+      "eventId": 16025,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/shreyas-fabtech-ipo/2466/#16025",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Shreyas%20Fabtech%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261214/20261215&details=SME%20%3A%20The%20IPO%20Shares%20of%20Shreyas%20Fabtech%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Monday%2C%20December%2014%2C%202026%20at%20NSE%20SME.%20The%20public%20issue%20of%20Shreyas%20Fabtech%20IPO%20was%20opened%20on%20Dec%207%2C%202026%20and%20closed%20for%20subscrip"
+      }
+    },
+    {
       "title": "Alps Digital Devices IPO Opens on Dec 15, 2026",
       "company": "Alps Digital Devices",
       "eventType": "open",
@@ -5802,6 +6239,25 @@
       }
     },
     {
+      "title": "Harit Industries IPO Opens on Dec 17, 2026",
+      "company": "Harit Industries",
+      "eventType": "open",
+      "date": "2026-12-17",
+      "dateEnd": "2026-12-17",
+      "details": "Harit Industries Ltd. is entering in the capital market with an IPO of 0.58 Equity Shares of Rs 10 aggregating up to Rs 70.00 Crore. The price for the issue has been set at Rs 114 - Rs 120 Per Equity",
+      "type": "sme",
+      "slug": "harit-industries-ipo",
+      "ipoId": 2960,
+      "eventId": 16022,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/harit-industries-ipo/2960/#16022",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Harit%20Industries%20IPO%20Opens%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=Harit%20Industries%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.58%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2070.00%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20114%20-%20Rs%20120%20Per%20Equity%20"
+      }
+    },
+    {
       "title": "Meta Tech Ventures IPO Closes on Dec 17, 2026",
       "company": "Meta Tech Ventures",
       "eventType": "close",
@@ -5837,6 +6293,63 @@
         "news": "https://www.chittorgarh.com/ipo_news/paptech-corp-ipo/3250/#16002",
         "chittorgarh": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/",
         "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Paptech%20Corp%20IPO%20Closes%20on%20Dec%2017%2C%202026&location=&dates=20261217/20261218&details=The%20issue%20of%20Paptech%20Corp%20Ltd.%20opens%20on%20Dec%2015%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2017%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%2095%20"
+      }
+    },
+    {
+      "title": "Apar Advertisers IPO Opens on Dec 18, 2026",
+      "company": "Apar Advertisers",
+      "eventType": "open",
+      "date": "2026-12-18",
+      "dateEnd": "2026-12-18",
+      "details": "Apar Advertisers Ltd. is entering in the capital market with an IPO of 0.24 Equity Shares of Rs 10 aggregating up to Rs 17.84 Crore. The price for the issue has been set at Rs 71 - Rs 75 Per Equity Sh",
+      "type": "sme",
+      "slug": "apar-advertisers-ipo",
+      "ipoId": 3196,
+      "eventId": 16020,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/apar-advertisers-ipo/3196/#16020",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Apar%20Advertisers%20IPO%20Opens%20on%20Dec%2018%2C%202026&location=&dates=20261218/20261219&details=Apar%20Advertisers%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.24%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2017.84%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%2071%20-%20Rs%2075%20Per%20Equity%20Sh"
+      }
+    },
+    {
+      "title": "Harit Industries IPO Closes on Dec 21, 2026",
+      "company": "Harit Industries",
+      "eventType": "close",
+      "date": "2026-12-21",
+      "dateEnd": "2026-12-21",
+      "details": "The issue of Harit Industries Ltd. opens on Dec 17, 2026 and closes for subscription on Dec 21, 2026. The equity shares of the company to be list at NSE SME. The price for the issue has been set at Rs",
+      "type": "sme",
+      "slug": "harit-industries-ipo",
+      "ipoId": 2960,
+      "eventId": 16023,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/harit-industries-ipo/2960/#16023",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Harit%20Industries%20IPO%20Closes%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=The%20issue%20of%20Harit%20Industries%20Ltd.%20opens%20on%20Dec%2017%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20NSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
+      }
+    },
+    {
+      "title": "Apar Advertisers IPO Closes on Dec 22, 2026",
+      "company": "Apar Advertisers",
+      "eventType": "close",
+      "date": "2026-12-22",
+      "dateEnd": "2026-12-22",
+      "details": "The issue of Apar Advertisers Ltd. opens on Dec 18, 2026 and closes for subscription on Dec 22, 2026. The equity shares of the company to be list at BSE SME. The price for the issue has been set at Rs",
+      "type": "sme",
+      "slug": "apar-advertisers-ipo",
+      "ipoId": 3196,
+      "eventId": 16021,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/apar-advertisers-ipo/3196/#16021",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Apar%20Advertisers%20IPO%20Closes%20on%20Dec%2022%2C%202026&location=&dates=20261222/20261223&details=The%20issue%20of%20Apar%20Advertisers%20Ltd.%20opens%20on%20Dec%2018%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2022%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
       }
     },
     {
