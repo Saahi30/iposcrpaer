@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-15T09:47:25+00:00",
+  "scrapedAt": "2026-12-16T05:43:52+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -14,14 +14,233 @@
     "limit": null
   },
   "summary": {
-    "open": 7,
+    "open": 6,
     "upcoming": 0,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 7
+    "total": 6
   },
   "ipos": [
+    {
+      "slug": "sillverton-industries-ipo",
+      "ipoId": 2499,
+      "name": "Sillverton Industries",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 68.0,
+        "max": 72.0,
+        "display": "₹68–72"
+      },
+      "lotSize": 208,
+      "issueSize": "₹425.00 Cr",
+      "issueSizeCr": 425.0,
+      "freshIssueCr": 255.8,
+      "ofsCr": 169.2,
+      "dates": {
+        "open": "2026-12-16",
+        "close": "2026-12-18",
+        "allotment": "2026-12-21",
+        "listing": "2026-12-23"
+      },
+      "gmp": {
+        "value": 9.0,
+        "percent": 12.5,
+        "xLot": 1872.0,
+        "updatedOn": "16-Dec 11:02"
+      },
+      "subscription": {
+        "total": 0.2,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "1,77,08,332",
+            "Shares bid for": "1,77,08,332",
+            "Total Amt* (₹ Cr.)": "127.500"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.01",
+            "Shares Offered*": "1,18,05,557",
+            "Shares bid for": "1,18,768",
+            "Total Amt* (₹ Cr.)": "0.855"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "0.48",
+            "Shares Offered*": "88,54,167",
+            "Shares bid for": "42,87,296",
+            "Total Amt* (₹ Cr.)": "30.869"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "0.64",
+            "Shares Offered*": "59,02,778",
+            "Shares bid for": "37,63,968",
+            "Total Amt* (₹ Cr.)": "27.101"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "0.18",
+            "Shares Offered*": "29,51,389",
+            "Shares bid for": "5,23,328",
+            "Total Amt* (₹ Cr.)": "3.768"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "0.19",
+            "Shares Offered*": "2,06,59,722",
+            "Shares bid for": "39,05,824",
+            "Total Amt* (₹ Cr.)": "28.122"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "0.20",
+            "Shares Offered*": "4,13,19,446",
+            "Shares bid for": "83,11,888",
+            "Total Amt* (₹ Cr.)": "59.846"
+          }
+        ],
+        "applications": null
+      },
+      "leadManager": "Pantomath Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/silverton-industries-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/sillverton-industries-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=sillverton-industries-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+        "gmp": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/"
+      },
+      "gmpId": 1814,
+      "faceValue": "₹5 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated on May 15, 1995, as Silverton Pulp & Papers Limited is engaged in the manufacturing and marketing of eco-friendly specialty paper and paper-based packaging solutions. The Company offers a diversified portfolio of paper-based products, including writing and printing paper, kraft paper, cupstock paper and other specialty-grade paper, including flexible packaging solutions. These products cater to various end-use industries such as retail, corporate, education, government, packaging, F",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
+      "slug": "svatantra-microfin-ipo",
+      "ipoId": 3220,
+      "name": "Svatantra Microfin",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 104.0,
+        "max": 110.0,
+        "display": "₹104–110"
+      },
+      "lotSize": 136,
+      "issueSize": "₹2116.21 Cr",
+      "issueSizeCr": 2116.21,
+      "freshIssueCr": 1366.21,
+      "ofsCr": 750.0,
+      "dates": {
+        "open": "2026-12-16",
+        "close": "2026-12-18",
+        "allotment": "2026-12-21",
+        "listing": "2026-12-23"
+      },
+      "gmp": {
+        "value": 2.0,
+        "percent": 1.82,
+        "xLot": 272.0,
+        "updatedOn": "16-Dec 11:02"
+      },
+      "subscription": {
+        "total": 0.03,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "5,73,51,817",
+            "Shares bid for": "5,73,51,817",
+            "Total Amt* (₹ Cr.)": "630.870"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.00",
+            "Shares Offered*": "3,82,34,546",
+            "Shares bid for": "0",
+            "Total Amt* (₹ Cr.)": "0"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "0.02",
+            "Shares Offered*": "2,86,75,909",
+            "Shares bid for": "6,48,720",
+            "Total Amt* (₹ Cr.)": "7.136"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "0.02",
+            "Shares Offered*": "1,91,17,273",
+            "Shares bid for": "2,88,728",
+            "Total Amt* (₹ Cr.)": "3.176"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "0.04",
+            "Shares Offered*": "95,58,636",
+            "Shares bid for": "3,59,992",
+            "Total Amt* (₹ Cr.)": "3.960"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "0.05",
+            "Shares Offered*": "6,69,10,454",
+            "Shares bid for": "35,54,224",
+            "Total Amt* (₹ Cr.)": "39.096"
+          },
+          {
+            "Category": "Employees",
+            "Subscription (x)": "0.20",
+            "Shares Offered*": "12,10,000",
+            "Shares bid for": "2,36,912",
+            "Total Amt* (₹ Cr.)": "2.606"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "0.03",
+            "Shares Offered*": "13,50,30,909",
+            "Shares bid for": "44,39,856",
+            "Total Amt* (₹ Cr.)": "48.838"
+          }
+        ],
+        "applications": null
+      },
+      "leadManager": "Axis Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/svatantra-microfin-limited-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/svatantra-microfin-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=svatantra-microfin-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
+        "gmp": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/"
+      },
+      "gmpId": 2374,
+      "faceValue": "₹10 per share",
+      "issueType": "Bookbuilding IPO",
+      "saleType": "Fresh capital cum OFS",
+      "about": "Incorporated in February 2012, Svatantra Microfin Limited is an NBFC-MFI that provides financial services to low-income and underserved communities across India. The Company primarily offers microfinance loans to women in rural and semi-urban areas through the Joint Liability Group (JLG) model. It also provides individual loans to select borrowers and, through its subsidiary, SMHFCL, offers secured housing finance.\n\nAs of September 30, 2026, the Company had consolidated assets under management (",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
     {
       "slug": "dasra-healthcare-ipo",
       "ipoId": 2185,
@@ -50,10 +269,10 @@
         "value": 25.0,
         "percent": 12.89,
         "xLot": 15000.0,
-        "updatedOn": "15-Dec 15:02"
+        "updatedOn": "16-Dec 11:02"
       },
       "subscription": {
-        "total": 0.32,
+        "total": 0.34,
         "byCategory": [
           {
             "Category": "Market Maker",
@@ -64,45 +283,45 @@
           },
           {
             "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "2.76",
+            "Subscription (x)": "3.76",
             "Shares Offered*": "37,800",
-            "Shares bid for": "1,04,400",
-            "Total Amt* (₹ Cr.)": "2.025"
+            "Shares bid for": "1,42,200",
+            "Total Amt* (₹ Cr.)": "2.759"
           },
           {
             "Category": "NII***",
-            "Subscription (x)": "0.92",
+            "Subscription (x)": "0.78",
             "Shares Offered*": "9,43,200",
-            "Shares bid for": "8,71,800",
-            "Total Amt* (₹ Cr.)": "16.913"
+            "Shares bid for": "7,35,600",
+            "Total Amt* (₹ Cr.)": "14.271"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "0.92",
+            "Subscription (x)": "0.66",
             "Shares Offered*": "6,28,800",
-            "Shares bid for": "5,75,400",
-            "Total Amt* (₹ Cr.)": "11.163"
+            "Shares bid for": "4,13,400",
+            "Total Amt* (₹ Cr.)": "8.020"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.94",
+            "Subscription (x)": "1.02",
             "Shares Offered*": "3,14,400",
-            "Shares bid for": "2,96,400",
-            "Total Amt* (₹ Cr.)": "5.750"
+            "Shares bid for": "3,22,200",
+            "Total Amt* (₹ Cr.)": "6.251"
           },
           {
             "Category": "Individual Investors",
-            "Subscription (x)": "0.06",
+            "Subscription (x)": "0.13",
             "Shares Offered*": "25,80,000",
-            "Shares bid for": "1,62,000",
-            "Total Amt* (₹ Cr.)": "3.143"
+            "Shares bid for": "3,26,400",
+            "Total Amt* (₹ Cr.)": "6.332"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.32",
+            "Subscription (x)": "0.34",
             "Shares Offered*": "35,61,000",
-            "Shares bid for": "11,38,200",
-            "Total Amt* (₹ Cr.)": "22.081"
+            "Shares bid for": "12,04,200",
+            "Total Amt* (₹ Cr.)": "23.361"
           }
         ],
         "applications": null
@@ -156,10 +375,10 @@
         "value": 8.0,
         "percent": 10.39,
         "xLot": 12800.0,
-        "updatedOn": "15-Dec 15:02"
+        "updatedOn": "16-Dec 11:02"
       },
       "subscription": {
-        "total": 0.59,
+        "total": 1.47,
         "byCategory": [
           {
             "Category": "Market Maker",
@@ -170,24 +389,24 @@
           },
           {
             "Category": "NII***",
-            "Subscription (x)": "0.72",
+            "Subscription (x)": "1.65",
             "Shares Offered*": "9,96,800",
-            "Shares bid for": "7,15,200",
-            "Total Amt* (₹ Cr.)": "5.51"
+            "Shares bid for": "16,46,400",
+            "Total Amt* (₹ Cr.)": "12.68"
           },
           {
             "Category": "Individual Investors",
-            "Subscription (x)": "0.46",
+            "Subscription (x)": "1.29",
             "Shares Offered*": "9,98,400",
-            "Shares bid for": "4,60,800",
-            "Total Amt* (₹ Cr.)": "3.55"
+            "Shares bid for": "12,92,800",
+            "Total Amt* (₹ Cr.)": "9.95"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.59",
+            "Subscription (x)": "1.47",
             "Shares Offered*": "19,95,200",
-            "Shares bid for": "11,76,000",
-            "Total Amt* (₹ Cr.)": "9.06"
+            "Shares bid for": "29,39,200",
+            "Total Amt* (₹ Cr.)": "22.63"
           }
         ],
         "applications": null
@@ -241,10 +460,10 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "15-Dec 14:59"
+        "updatedOn": "16-Dec 10:54"
       },
       "subscription": {
-        "total": 0.48,
+        "total": 0.63,
         "byCategory": [
           {
             "Category": "Market Maker",
@@ -255,45 +474,45 @@
           },
           {
             "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "0.52",
+            "Subscription (x)": "1.06",
             "Shares Offered*": "3,79,200",
-            "Shares bid for": "1,98,000",
-            "Total Amt* (₹ Cr.)": "1.980"
+            "Shares bid for": "4,00,800",
+            "Total Amt* (₹ Cr.)": "4.008"
           },
           {
             "Category": "NII***",
-            "Subscription (x)": "0.87",
+            "Subscription (x)": "1.01",
             "Shares Offered*": "17,06,400",
-            "Shares bid for": "14,85,600",
-            "Total Amt* (₹ Cr.)": "14.856"
+            "Shares bid for": "17,28,000",
+            "Total Amt* (₹ Cr.)": "17.280"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "1.26",
+            "Subscription (x)": "1.46",
             "Shares Offered*": "11,37,600",
-            "Shares bid for": "14,32,800",
-            "Total Amt* (₹ Cr.)": "14.328"
+            "Shares bid for": "16,60,800",
+            "Total Amt* (₹ Cr.)": "16.608"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.09",
+            "Subscription (x)": "0.12",
             "Shares Offered*": "5,68,800",
-            "Shares bid for": "52,800",
-            "Total Amt* (₹ Cr.)": "0.528"
+            "Shares bid for": "67,200",
+            "Total Amt* (₹ Cr.)": "0.672"
           },
           {
             "Category": "Individual Investors",
-            "Subscription (x)": "0.07",
+            "Subscription (x)": "0.15",
             "Shares Offered*": "17,06,400",
-            "Shares bid for": "1,17,600",
-            "Total Amt* (₹ Cr.)": "1.176"
+            "Shares bid for": "2,54,400",
+            "Total Amt* (₹ Cr.)": "2.544"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.48",
+            "Subscription (x)": "0.63",
             "Shares Offered*": "37,92,000",
-            "Shares bid for": "18,01,200",
-            "Total Amt* (₹ Cr.)": "18.012"
+            "Shares bid for": "23,83,200",
+            "Total Amt* (₹ Cr.)": "23.832"
           }
         ],
         "applications": null
@@ -347,10 +566,10 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "15-Dec 14:57"
+        "updatedOn": "16-Dec 10:56"
       },
       "subscription": {
-        "total": 0.34,
+        "total": 1.42,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -368,45 +587,45 @@
           },
           {
             "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "1.00",
+            "Subscription (x)": "4.50",
             "Shares Offered*": "9,14,800",
-            "Shares bid for": "9,14,400",
-            "Total Amt* (₹ Cr.)": "10.790"
+            "Shares bid for": "41,14,800",
+            "Total Amt* (₹ Cr.)": "48.555"
           },
           {
             "Category": "NII***",
-            "Subscription (x)": "0.09",
+            "Subscription (x)": "0.21",
             "Shares Offered*": "6,87,600",
-            "Shares bid for": "62,400",
-            "Total Amt* (₹ Cr.)": "0.736"
+            "Shares bid for": "1,41,600",
+            "Total Amt* (₹ Cr.)": "1.671"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "0.10",
+            "Subscription (x)": "0.23",
             "Shares Offered*": "4,57,200",
-            "Shares bid for": "48,000",
-            "Total Amt* (₹ Cr.)": "0.566"
+            "Shares bid for": "1,06,800",
+            "Total Amt* (₹ Cr.)": "1.260"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.06",
+            "Subscription (x)": "0.15",
             "Shares Offered*": "2,30,400",
-            "Shares bid for": "14,400",
-            "Total Amt* (₹ Cr.)": "0.170"
+            "Shares bid for": "34,800",
+            "Total Amt* (₹ Cr.)": "0.411"
           },
           {
             "Category": "Individual Investors",
-            "Subscription (x)": "0.07",
+            "Subscription (x)": "0.17",
             "Shares Offered*": "15,98,400",
-            "Shares bid for": "1,05,600",
-            "Total Amt* (₹ Cr.)": "1.246"
+            "Shares bid for": "2,73,600",
+            "Total Amt* (₹ Cr.)": "3.228"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.34",
+            "Subscription (x)": "1.42",
             "Shares Offered*": "32,00,800",
-            "Shares bid for": "10,82,400",
-            "Total Amt* (₹ Cr.)": "12.772"
+            "Shares bid for": "45,30,000",
+            "Total Amt* (₹ Cr.)": "53.454"
           }
         ],
         "applications": null
@@ -431,338 +650,6 @@
       "saleType": "Fresh capital only",
       "about": "Incorporated on January 31, 2014, Alps Digital Devices Limited is engaged in the distribution and stockist business of consumer electronics and digital devices in Kerala, Tamil Nadu and the Union Territory of Puducherry. It operates as a Regional Distributor and Stockist for a leading global digital device manufacturer, distributing its products through the general trade channel. The Company's product portfolio includes smartphones, laptops, desktop computers, tablets, smartwatches, earphones, h",
       "registrar": "Cameo Corporate Services Ltd."
-    },
-    {
-      "slug": "govindah-nutrition-ipo",
-      "ipoId": 2744,
-      "name": "Govindah Nutrition",
-      "type": "sme",
-      "status": "open",
-      "exchange": "BSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 169.0,
-        "max": 178.0,
-        "display": "₹169–178"
-      },
-      "lotSize": 800,
-      "issueSize": "₹72.08 Cr",
-      "issueSizeCr": 72.08,
-      "freshIssueCr": 68.45,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-11",
-        "close": "2026-12-15",
-        "allotment": "2026-12-16",
-        "listing": "2026-12-18"
-      },
-      "gmp": {
-        "value": 1.0,
-        "percent": 0.56,
-        "xLot": 800.0,
-        "updatedOn": "15-Dec 15:02"
-      },
-      "subscription": {
-        "total": 2.05,
-        "byCategory": [
-          {
-            "Category": "Market Maker",
-            "Subscription (x)": "1",
-            "Shares Offered*": "2,04,000",
-            "Shares bid for": "2,04,000",
-            "Total Amt* (₹ Cr.)": "3.631"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "3.88",
-            "Shares Offered*": "40,800",
-            "Shares bid for": "1,58,400",
-            "Total Amt* (₹ Cr.)": "2.820"
-          },
-          {
-            "Category": "NII***",
-            "Subscription (x)": "2.08",
-            "Shares Offered*": "9,64,800",
-            "Shares bid for": "20,06,400",
-            "Total Amt* (₹ Cr.)": "35.714"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "1.89",
-            "Shares Offered*": "6,43,200",
-            "Shares bid for": "12,17,600",
-            "Total Amt* (₹ Cr.)": "21.673"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "2.45",
-            "Shares Offered*": "3,21,600",
-            "Shares bid for": "7,88,800",
-            "Total Amt* (₹ Cr.)": "14.041"
-          },
-          {
-            "Category": "Individual Investors",
-            "Subscription (x)": "2.02",
-            "Shares Offered*": "28,40,000",
-            "Shares bid for": "57,29,600",
-            "Total Amt* (₹ Cr.)": "101.987"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "2.05",
-            "Shares Offered*": "38,45,600",
-            "Shares bid for": "78,94,400",
-            "Total Amt* (₹ Cr.)": "140.520"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "Corpwis Advisors",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/govindah-ipo-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/govindah-nutrition-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=govindah-nutrition-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
-        "gmp": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/"
-      },
-      "gmpId": 2002,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated on November 7, 2017, Govindah Nutrition Limited is engaged in the collection, processing and distribution of packaged milk and milk-based products under the brand name “Govin”. The Company offers a portfolio of packaged dairy products comprising six variants of milk and value-added dairy products, including curd (dahi), chaach, paneer and ghee. Its milk portfolio includes full cream milk, cow milk, enriched standard milk, daily fresh toned milk and double-toned milk. The Company cat",
-      "registrar": "Bigshare Services Pvt.Ltd."
-    },
-    {
-      "slug": "oyo-ipo",
-      "ipoId": 2843,
-      "name": "OYO",
-      "type": "mainboard",
-      "status": "open",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 12.0,
-        "max": 13.0,
-        "display": "₹12–13"
-      },
-      "lotSize": 1153,
-      "issueSize": "₹3350.00 Cr",
-      "issueSizeCr": 3350.0,
-      "freshIssueCr": 3350.0,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-11",
-        "close": "2026-12-15",
-        "allotment": "2026-12-16",
-        "listing": "2026-12-18"
-      },
-      "gmp": {
-        "value": 0.05,
-        "percent": 0.38,
-        "xLot": 57.65,
-        "updatedOn": "15-Dec 14:58"
-      },
-      "subscription": {
-        "total": 1.72,
-        "byCategory": [
-          {
-            "Category": "Anchor",
-            "Subscription (x)": "1",
-            "Shares Offered*": "1,15,92,69,231",
-            "Shares bid for": "1,15,92,69,231",
-            "Total Amt* (₹ Cr.)": "1,507.050"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "1.59",
-            "Shares Offered*": "77,28,46,153",
-            "Shares bid for": "1,23,08,24,041",
-            "Total Amt* (₹ Cr.)": "1,600.071"
-          },
-          {
-            "Category": "NII",
-            "Subscription (x)": "1.38",
-            "Shares Offered*": "38,64,23,076",
-            "Shares bid for": "53,46,39,182",
-            "Total Amt* (₹ Cr.)": "695.031"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "1.20",
-            "Shares Offered*": "25,76,15,384",
-            "Shares bid for": "30,99,37,930",
-            "Total Amt* (₹ Cr.)": "402.919"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "1.74",
-            "Shares Offered*": "12,88,07,692",
-            "Shares bid for": "22,47,01,252",
-            "Total Amt* (₹ Cr.)": "292.112"
-          },
-          {
-            "Category": "Retail",
-            "Subscription (x)": "2.55",
-            "Shares Offered*": "25,76,15,384",
-            "Shares bid for": "65,70,05,919",
-            "Total Amt* (₹ Cr.)": "854.108"
-          },
-          {
-            "Category": "Employees",
-            "Subscription (x)": "13.32",
-            "Shares Offered*": "8,33,333",
-            "Shares bid for": "1,10,96,472",
-            "Total Amt* (₹ Cr.)": "14.425"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "1.72",
-            "Shares Offered*": "1,41,77,17,946",
-            "Shares bid for": "2,43,35,65,614",
-            "Total Amt* (₹ Cr.)": "3,163.635"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "Axis Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/oravel-ipo-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/oyo-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=oyo-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
-        "gmp": "https://www.investorgain.com/gmp/oyo-ipo/2095/"
-      },
-      "gmpId": 2095,
-      "faceValue": "₹1 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
-      "about": "Incorporated in 2012, Oravel Stays Limited , popularly known as OYO , is a multinational hospitality company that operates a technology-driven platform connecting property owners with travelers seeking affordable and quality accommodation.\n\nThe company partners with hotels, homes, resorts, and other hospitality establishments, enabling them to leverage OYO's technology, brand recognition, and operational expertise to improve occupancy, revenue, and customer experience.\n\nOYO provides a comprehens",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "atomberg-technologies-ipo",
-      "ipoId": 3227,
-      "name": "Atomberg Technologies",
-      "type": "mainboard",
-      "status": "open",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 120.0,
-        "max": 127.0,
-        "display": "₹120–127"
-      },
-      "lotSize": 118,
-      "issueSize": "₹1329.26 Cr",
-      "issueSizeCr": 1329.26,
-      "freshIssueCr": 424.69,
-      "ofsCr": 904.57,
-      "dates": {
-        "open": "2026-12-11",
-        "close": "2026-12-15",
-        "allotment": "2026-12-16",
-        "listing": "2026-12-18"
-      },
-      "gmp": {
-        "value": 51.0,
-        "percent": 40.16,
-        "xLot": 6018.0,
-        "updatedOn": "15-Dec 15:02"
-      },
-      "subscription": {
-        "total": 110.07,
-        "byCategory": [
-          {
-            "Category": "Anchor",
-            "Subscription (x)": "1",
-            "Shares Offered*": "4,69,61,517",
-            "Shares bid for": "4,69,61,517",
-            "Total Amt* (₹ Cr.)": "596.411"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "109.71",
-            "Shares Offered*": "3,13,01,913",
-            "Shares bid for": "3,43,42,27,278",
-            "Total Amt* (₹ Cr.)": "43,614.686"
-          },
-          {
-            "Category": "NII",
-            "Subscription (x)": "137.36",
-            "Shares Offered*": "1,56,52,686",
-            "Shares bid for": "2,15,01,23,548",
-            "Total Amt* (₹ Cr.)": "27,306.569"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "151.55",
-            "Shares Offered*": "1,04,35,124",
-            "Shares bid for": "1,58,14,72,816",
-            "Total Amt* (₹ Cr.)": "20,084.705"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "108.99",
-            "Shares Offered*": "52,17,562",
-            "Shares bid for": "56,86,50,732",
-            "Total Amt* (₹ Cr.)": "7,221.864"
-          },
-          {
-            "Category": "Retail",
-            "Subscription (x)": "73.10",
-            "Shares Offered*": "1,04,35,124",
-            "Shares bid for": "76,27,98,728",
-            "Total Amt* (₹ Cr.)": "9,687.544"
-          },
-          {
-            "Category": "Employees",
-            "Subscription (x)": "20.55",
-            "Shares Offered*": "3,38,983",
-            "Shares bid for": "69,65,186",
-            "Total Amt* (₹ Cr.)": "88.458"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "110.07",
-            "Shares Offered*": "5,77,28,706",
-            "Shares bid for": "6,35,41,14,740",
-            "Total Amt* (₹ Cr.)": "80,697.257"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "ICICI Securities",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/atomberg-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/atomberg-technologies-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=atomberg-technologies-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
-        "gmp": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/"
-      },
-      "gmpId": 2381,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
-      "about": "Incorporated in April 2012, Atomberg Technologies Limited develops and manufactures consumer appliances for Indian households under its Atomberg brand. The company also designs, manufactures and supplies proprietary components, including motors and electronic controllers, to business customers across various industries through its subsidiary, Atomberg Innovation Private Limited.\n\nThe company has developed an in-house technology platform covering motor design, power electronics, control systems, ",
-      "registrar": "MUFG Intime India Pvt.Ltd."
     }
   ]
 }

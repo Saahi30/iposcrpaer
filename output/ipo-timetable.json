@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-15T09:47:35+00:00",
+  "scrapedAt": "2026-12-16T05:43:59+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,9 +9,9 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 349,
+    "total": 351,
     "mainboard": 135,
-    "sme": 214
+    "sme": 216
   },
   "ipos": [
     {
@@ -7872,13 +7872,13 @@
         "close": "2026-12-11",
         "allotment": "2026-12-14",
         "refunds": "2026-12-15",
-        "listing": null
+        "listing": "2026-12-16"
       },
       "displayDates": {
         "open": "09-Dec-2026",
         "close": "11-Dec-2026",
         "allotment": "14-Dec-2026",
-        "listing": null
+        "listing": "16-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/aco-logo.png",
       "urls": {
@@ -7896,13 +7896,13 @@
         "close": "2026-12-11",
         "allotment": "2026-12-14",
         "refunds": "2026-12-15",
-        "listing": null
+        "listing": "2026-12-16"
       },
       "displayDates": {
         "open": "09-Dec-2026",
         "close": "11-Dec-2026",
         "allotment": "14-Dec-2026",
-        "listing": null
+        "listing": "16-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/incred-logo.png",
       "urls": {
@@ -7920,13 +7920,13 @@
         "close": "2026-12-11",
         "allotment": "2026-12-14",
         "refunds": "2026-12-15",
-        "listing": null
+        "listing": "2026-12-16"
       },
       "displayDates": {
         "open": "09-Dec-2026",
         "close": "11-Dec-2026",
         "allotment": "14-Dec-2026",
-        "listing": null
+        "listing": "16-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/sobo-films-logo.png",
       "urls": {
@@ -7944,13 +7944,13 @@
         "close": "2026-12-11",
         "allotment": "2026-12-14",
         "refunds": "2026-12-15",
-        "listing": null
+        "listing": "2026-12-16"
       },
       "displayDates": {
         "open": "09-Dec-2026",
         "close": "11-Dec-2026",
         "allotment": "14-Dec-2026",
-        "listing": null
+        "listing": "16-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/veritas-finance-logo.png",
       "urls": {
@@ -8387,6 +8387,54 @@
       "logo": "https://www.chittorgarh.net/images/ipo/chatgpt-image-jul-20-2026-09_57_53-am.png",
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
+      }
+    },
+    {
+      "ipoId": 2060,
+      "name": "Ecofuel Systems India Ltd.",
+      "slug": "ecofuel-systems-india-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-21",
+        "close": "2026-12-23",
+        "allotment": "2026-12-24",
+        "refunds": "2026-12-28",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "21-Dec-2026",
+        "close": "23-Dec-2026",
+        "allotment": "24-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/ecofuel-logo.jpg",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
+      }
+    },
+    {
+      "ipoId": 2044,
+      "name": "Neptune Holidays Ltd.",
+      "slug": "neptune-holidays-ipo",
+      "type": "sme",
+      "dates": {
+        "open": "2026-12-21",
+        "close": "2026-12-23",
+        "allotment": "2026-12-24",
+        "refunds": "2026-12-28",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "21-Dec-2026",
+        "close": "23-Dec-2026",
+        "allotment": "24-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/neptune-holidays-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
       }
     }
