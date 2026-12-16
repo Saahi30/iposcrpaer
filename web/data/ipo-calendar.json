@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-16T05:43:57+00:00",
+  "scrapedAt": "2026-12-16T16:53:34+00:00",
   "source": {
     "mainboard": "https://www.chittorgarh.com/calendar/ipo-calendar/1/",
     "sme": "https://www.chittorgarh.com/calendar/sme-ipo-calendar/2/"
@@ -17,14 +17,14 @@
     }
   ],
   "summary": {
-    "totalEvents": 115,
-    "mainboard": 71,
-    "sme": 44,
+    "totalEvents": 125,
+    "mainboard": 75,
+    "sme": 50,
     "byEventType": {
-      "allotment": 19,
-      "close": 41,
-      "listing": 13,
-      "open": 40,
+      "allotment": 23,
+      "close": 43,
+      "listing": 15,
+      "open": 42,
       "other": 2
     }
   },
@@ -38,9 +38,9 @@
         "sme": "https://www.chittorgarh.com/calendar/sme-ipo-calendar/2/?month=12&year=2026"
       },
       "summary": {
-        "total": 115,
-        "mainboard": 71,
-        "sme": 44
+        "total": 125,
+        "mainboard": 75,
+        "sme": 50
       },
       "byDate": {
         "2026-12-01": [
@@ -1760,6 +1760,63 @@
         ],
         "2026-12-16": [
           {
+            "title": "InCred Holdings IPO Listing Date & Info",
+            "company": "InCred Holdings",
+            "eventType": "listing",
+            "date": "2026-12-16",
+            "dateEnd": "2026-12-16",
+            "details": "The IPO Shares of InCred Holdings Ltd. IPO are proposed to list on Wednesday, December 16, 2026 at BSE, NSE. The public issue of InCred Holdings IPO was opened on Dec 9, 2026 and closed for subscripti",
+            "type": "mainboard",
+            "slug": "incred-holdings-ipo",
+            "ipoId": 2797,
+            "eventId": 16039,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/incred-holdings-ipo/2797/#16039",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=InCred%20Holdings%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261216/20261217&details=The%20IPO%20Shares%20of%20InCred%20Holdings%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Wednesday%2C%20December%2016%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20InCred%20Holdings%20IPO%20was%20opened%20on%20Dec%209%2C%202026%20and%20closed%20for%20subscripti"
+            }
+          },
+          {
+            "title": "Mehta Hitech Industries IPO Allotment Status",
+            "company": "Mehta Hitech Industries",
+            "eventType": "allotment",
+            "date": "2026-12-16",
+            "dateEnd": "2026-12-16",
+            "details": "The allotment status of Mehta Hitech Industries Ltd. IPO is now available online. The public issue of Mehta Hitech Industries IPO was open on Dec 8, 2026 and closed for subscription on Dec 10, 2026. T",
+            "type": "mainboard",
+            "slug": "mehta-hitech-ipo",
+            "ipoId": 2833,
+            "eventId": 16044,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/mehta-hitech-ipo/2833/#16044",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Mehta%20Hitech%20Industries%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Mehta%20Hitech%20Industries%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Mehta%20Hitech%20Industries%20IPO%20was%20open%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2010%2C%202026.%20T"
+            }
+          },
+          {
+            "title": "Milestone Gears IPO Allotment Status",
+            "company": "Milestone Gears",
+            "eventType": "allotment",
+            "date": "2026-12-16",
+            "dateEnd": "2026-12-16",
+            "details": "The allotment status of Milestone Gears Ltd. IPO is now available online. The public issue of Milestone Gears IPO was open on Dec 8, 2026 and closed for subscription on Dec 10, 2026. The equity shares",
+            "type": "mainboard",
+            "slug": "milestone-gears-ipo",
+            "ipoId": 2799,
+            "eventId": 16042,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/milestone-gears-ipo/2799/#16042",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Milestone%20Gears%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Milestone%20Gears%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Milestone%20Gears%20IPO%20was%20open%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2010%2C%202026.%20The%20equity%20shares"
+            }
+          },
+          {
             "title": "Sillverton Industries IPO Opens on Dec 16, 2026",
             "company": "Sillverton Industries",
             "eventType": "open",
@@ -1795,6 +1852,63 @@
               "news": "https://www.chittorgarh.com/ipo_news/svatantra-microfin-ipo/3220/#15995",
               "chittorgarh": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
               "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Svatantra%20Microfin%20IPO%20Opens%20on%20Dec%2016%2C%202026&location=&dates=20261216/20261217&details=Svatantra%20Microfin%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%2019.24%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%202%2C116.21%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20104%20-%20Rs%20110%20Per%20E"
+            }
+          },
+          {
+            "title": "Veritas Finance IPO Listing Date & Info",
+            "company": "Veritas Finance",
+            "eventType": "listing",
+            "date": "2026-12-16",
+            "dateEnd": "2026-12-16",
+            "details": "The IPO Shares of Veritas Finance Ltd. IPO are proposed to list on Wednesday, December 16, 2026 at BSE, NSE. The public issue of Veritas Finance IPO was opened on Dec 9, 2026 and closed for subscripti",
+            "type": "mainboard",
+            "slug": "veritas-finance-ipo",
+            "ipoId": 2006,
+            "eventId": 16038,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/veritas-finance-ipo/2006/#16038",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Veritas%20Finance%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261216/20261217&details=The%20IPO%20Shares%20of%20Veritas%20Finance%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Wednesday%2C%20December%2016%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20Veritas%20Finance%20IPO%20was%20opened%20on%20Dec%209%2C%202026%20and%20closed%20for%20subscripti"
+            }
+          },
+          {
+            "title": "Aditya Creative Ornaments IPO Allotment Status",
+            "company": "Aditya Creative Ornaments",
+            "eventType": "allotment",
+            "date": "2026-12-16",
+            "dateEnd": "2026-12-16",
+            "details": "The allotment status of Aditya Creative Ornaments Ltd. IPO is now available online. The public issue of Aditya Creative Ornaments IPO was open on Dec 9, 2026 and closed for subscription on Dec 11, 202",
+            "type": "sme",
+            "slug": "aditya-creative-ornaments-ipo",
+            "ipoId": 3237,
+            "eventId": 16045,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/aditya-creative-ornaments-ipo/3237/#16045",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Aditya%20Creative%20Ornaments%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Aditya%20Creative%20Ornaments%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Aditya%20Creative%20Ornaments%20IPO%20was%20open%20on%20Dec%209%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2011%2C%20202"
+            }
+          },
+          {
+            "title": "Mother Agri Food IPO Allotment Status",
+            "company": "Mother Agri Food",
+            "eventType": "allotment",
+            "date": "2026-12-16",
+            "dateEnd": "2026-12-16",
+            "details": "The allotment status of Mother Agri Food Ltd. IPO is now available online. The public issue of Mother Agri Food IPO was open on Dec 8, 2026 and closed for subscription on Dec 10, 2026. The equity shar",
+            "type": "sme",
+            "slug": "mother-agri-food-ipo",
+            "ipoId": 2814,
+            "eventId": 16043,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/mother-agri-food-ipo/2814/#16043",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Mother%20Agri%20Food%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Mother%20Agri%20Food%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Mother%20Agri%20Food%20IPO%20was%20open%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2010%2C%202026.%20The%20equity%20shar"
             }
           }
         ],
@@ -2146,6 +2260,25 @@
             }
           },
           {
+            "title": "Ecofuel Systems India IPO Opens on Dec 21, 2026",
+            "company": "Ecofuel Systems India",
+            "eventType": "open",
+            "date": "2026-12-21",
+            "dateEnd": "2026-12-21",
+            "details": "Ecofuel Systems India Ltd. is entering in the capital market with an IPO of 0.57 Equity Shares of Rs 10 aggregating up to Rs 61.57 Crore. The price for the issue has been set at Rs 102 - Rs 108 Per Eq",
+            "type": "sme",
+            "slug": "ecofuel-systems-india-ipo",
+            "ipoId": 2060,
+            "eventId": 16046,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/ecofuel-systems-india-ipo/2060/#16046",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Ecofuel%20Systems%20India%20IPO%20Opens%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=Ecofuel%20Systems%20India%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.57%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2061.57%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20102%20-%20Rs%20108%20Per%20Eq"
+            }
+          },
+          {
             "title": "Harit Industries IPO Closes on Dec 21, 2026",
             "company": "Harit Industries",
             "eventType": "close",
@@ -2162,6 +2295,25 @@
               "news": "https://www.chittorgarh.com/ipo_news/harit-industries-ipo/2960/#16023",
               "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
               "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Harit%20Industries%20IPO%20Closes%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=The%20issue%20of%20Harit%20Industries%20Ltd.%20opens%20on%20Dec%2017%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20NSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
+            }
+          },
+          {
+            "title": "Neptune Holidays IPO Opens on Dec 21, 2026",
+            "company": "Neptune Holidays",
+            "eventType": "open",
+            "date": "2026-12-21",
+            "dateEnd": "2026-12-21",
+            "details": "Neptune Holidays Ltd. is entering in the capital market with an IPO of 0.42 Equity Shares of Rs 10 aggregating up to Rs 30.53 Crore. The price for the issue has been set at Rs 68 - Rs 72 Per Equity Sh",
+            "type": "sme",
+            "slug": "neptune-holidays-ipo",
+            "ipoId": 2044,
+            "eventId": 16040,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/neptune-holidays-ipo/2044/#16040",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Neptune%20Holidays%20IPO%20Opens%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=Neptune%20Holidays%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.42%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2030.53%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%2068%20-%20Rs%2072%20Per%20Equity%20Sh"
             }
           }
         ],
@@ -2221,6 +2373,46 @@
               "news": "https://www.chittorgarh.com/ipo_news/apar-advertisers-ipo/3196/#16021",
               "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
               "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Apar%20Advertisers%20IPO%20Closes%20on%20Dec%2022%2C%202026&location=&dates=20261222/20261223&details=The%20issue%20of%20Apar%20Advertisers%20Ltd.%20opens%20on%20Dec%2018%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2022%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
+            }
+          }
+        ],
+        "2026-12-23": [
+          {
+            "title": "Ecofuel Systems India IPO Closes on Dec 23, 2026",
+            "company": "Ecofuel Systems India",
+            "eventType": "close",
+            "date": "2026-12-23",
+            "dateEnd": "2026-12-23",
+            "details": "The issue of Ecofuel Systems India Ltd. opens on Dec 21, 2026 and closes for subscription on Dec 23, 2026. The equity shares of the company to be list at NSE SME. The price for the issue has been set",
+            "type": "sme",
+            "slug": "ecofuel-systems-india-ipo",
+            "ipoId": 2060,
+            "eventId": 16047,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/ecofuel-systems-india-ipo/2060/#16047",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Ecofuel%20Systems%20India%20IPO%20Closes%20on%20Dec%2023%2C%202026&location=&dates=20261223/20261224&details=The%20issue%20of%20Ecofuel%20Systems%20India%20Ltd.%20opens%20on%20Dec%2021%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2023%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20NSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20"
+            }
+          },
+          {
+            "title": "Neptune Holidays IPO Closes on Dec 23, 2026",
+            "company": "Neptune Holidays",
+            "eventType": "close",
+            "date": "2026-12-23",
+            "dateEnd": "2026-12-23",
+            "details": "The issue of Neptune Holidays Ltd. opens on Dec 21, 2026 and closes for subscription on Dec 23, 2026. The equity shares of the company to be list at BSE SME. The price for the issue has been set at Rs",
+            "type": "sme",
+            "slug": "neptune-holidays-ipo",
+            "ipoId": 2044,
+            "eventId": 16041,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/neptune-holidays-ipo/2044/#16041",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Neptune%20Holidays%20IPO%20Closes%20on%20Dec%2023%2C%202026&location=&dates=20261223/20261224&details=The%20issue%20of%20Neptune%20Holidays%20Ltd.%20opens%20on%20Dec%2021%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2023%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
             }
           }
         ],
@@ -3293,6 +3485,63 @@
           }
         },
         {
+          "title": "InCred Holdings IPO Listing Date & Info",
+          "company": "InCred Holdings",
+          "eventType": "listing",
+          "date": "2026-12-16",
+          "dateEnd": "2026-12-16",
+          "details": "The IPO Shares of InCred Holdings Ltd. IPO are proposed to list on Wednesday, December 16, 2026 at BSE, NSE. The public issue of InCred Holdings IPO was opened on Dec 9, 2026 and closed for subscripti",
+          "type": "mainboard",
+          "slug": "incred-holdings-ipo",
+          "ipoId": 2797,
+          "eventId": 16039,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/incred-holdings-ipo/2797/#16039",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=InCred%20Holdings%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261216/20261217&details=The%20IPO%20Shares%20of%20InCred%20Holdings%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Wednesday%2C%20December%2016%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20InCred%20Holdings%20IPO%20was%20opened%20on%20Dec%209%2C%202026%20and%20closed%20for%20subscripti"
+          }
+        },
+        {
+          "title": "Mehta Hitech Industries IPO Allotment Status",
+          "company": "Mehta Hitech Industries",
+          "eventType": "allotment",
+          "date": "2026-12-16",
+          "dateEnd": "2026-12-16",
+          "details": "The allotment status of Mehta Hitech Industries Ltd. IPO is now available online. The public issue of Mehta Hitech Industries IPO was open on Dec 8, 2026 and closed for subscription on Dec 10, 2026. T",
+          "type": "mainboard",
+          "slug": "mehta-hitech-ipo",
+          "ipoId": 2833,
+          "eventId": 16044,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/mehta-hitech-ipo/2833/#16044",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Mehta%20Hitech%20Industries%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Mehta%20Hitech%20Industries%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Mehta%20Hitech%20Industries%20IPO%20was%20open%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2010%2C%202026.%20T"
+          }
+        },
+        {
+          "title": "Milestone Gears IPO Allotment Status",
+          "company": "Milestone Gears",
+          "eventType": "allotment",
+          "date": "2026-12-16",
+          "dateEnd": "2026-12-16",
+          "details": "The allotment status of Milestone Gears Ltd. IPO is now available online. The public issue of Milestone Gears IPO was open on Dec 8, 2026 and closed for subscription on Dec 10, 2026. The equity shares",
+          "type": "mainboard",
+          "slug": "milestone-gears-ipo",
+          "ipoId": 2799,
+          "eventId": 16042,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/milestone-gears-ipo/2799/#16042",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Milestone%20Gears%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Milestone%20Gears%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Milestone%20Gears%20IPO%20was%20open%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2010%2C%202026.%20The%20equity%20shares"
+          }
+        },
+        {
           "title": "Sillverton Industries IPO Opens on Dec 16, 2026",
           "company": "Sillverton Industries",
           "eventType": "open",
@@ -3328,6 +3577,25 @@
             "news": "https://www.chittorgarh.com/ipo_news/svatantra-microfin-ipo/3220/#15995",
             "chittorgarh": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
             "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Svatantra%20Microfin%20IPO%20Opens%20on%20Dec%2016%2C%202026&location=&dates=20261216/20261217&details=Svatantra%20Microfin%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%2019.24%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%202%2C116.21%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20104%20-%20Rs%20110%20Per%20E"
+          }
+        },
+        {
+          "title": "Veritas Finance IPO Listing Date & Info",
+          "company": "Veritas Finance",
+          "eventType": "listing",
+          "date": "2026-12-16",
+          "dateEnd": "2026-12-16",
+          "details": "The IPO Shares of Veritas Finance Ltd. IPO are proposed to list on Wednesday, December 16, 2026 at BSE, NSE. The public issue of Veritas Finance IPO was opened on Dec 9, 2026 and closed for subscripti",
+          "type": "mainboard",
+          "slug": "veritas-finance-ipo",
+          "ipoId": 2006,
+          "eventId": 16038,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/veritas-finance-ipo/2006/#16038",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Veritas%20Finance%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261216/20261217&details=The%20IPO%20Shares%20of%20Veritas%20Finance%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Wednesday%2C%20December%2016%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20Veritas%20Finance%20IPO%20was%20opened%20on%20Dec%209%2C%202026%20and%20closed%20for%20subscripti"
           }
         },
         {
@@ -4281,6 +4549,44 @@
           }
         },
         {
+          "title": "Aditya Creative Ornaments IPO Allotment Status",
+          "company": "Aditya Creative Ornaments",
+          "eventType": "allotment",
+          "date": "2026-12-16",
+          "dateEnd": "2026-12-16",
+          "details": "The allotment status of Aditya Creative Ornaments Ltd. IPO is now available online. The public issue of Aditya Creative Ornaments IPO was open on Dec 9, 2026 and closed for subscription on Dec 11, 202",
+          "type": "sme",
+          "slug": "aditya-creative-ornaments-ipo",
+          "ipoId": 3237,
+          "eventId": 16045,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/aditya-creative-ornaments-ipo/3237/#16045",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Aditya%20Creative%20Ornaments%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Aditya%20Creative%20Ornaments%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Aditya%20Creative%20Ornaments%20IPO%20was%20open%20on%20Dec%209%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2011%2C%20202"
+          }
+        },
+        {
+          "title": "Mother Agri Food IPO Allotment Status",
+          "company": "Mother Agri Food",
+          "eventType": "allotment",
+          "date": "2026-12-16",
+          "dateEnd": "2026-12-16",
+          "details": "The allotment status of Mother Agri Food Ltd. IPO is now available online. The public issue of Mother Agri Food IPO was open on Dec 8, 2026 and closed for subscription on Dec 10, 2026. The equity shar",
+          "type": "sme",
+          "slug": "mother-agri-food-ipo",
+          "ipoId": 2814,
+          "eventId": 16043,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/mother-agri-food-ipo/2814/#16043",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Mother%20Agri%20Food%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Mother%20Agri%20Food%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Mother%20Agri%20Food%20IPO%20was%20open%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2010%2C%202026.%20The%20equity%20shar"
+          }
+        },
+        {
           "title": "Alps Digital Devices IPO Closes on Dec 17, 2026",
           "company": "Alps Digital Devices",
           "eventType": "close",
@@ -4395,6 +4701,25 @@
           }
         },
         {
+          "title": "Ecofuel Systems India IPO Opens on Dec 21, 2026",
+          "company": "Ecofuel Systems India",
+          "eventType": "open",
+          "date": "2026-12-21",
+          "dateEnd": "2026-12-21",
+          "details": "Ecofuel Systems India Ltd. is entering in the capital market with an IPO of 0.57 Equity Shares of Rs 10 aggregating up to Rs 61.57 Crore. The price for the issue has been set at Rs 102 - Rs 108 Per Eq",
+          "type": "sme",
+          "slug": "ecofuel-systems-india-ipo",
+          "ipoId": 2060,
+          "eventId": 16046,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/ecofuel-systems-india-ipo/2060/#16046",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Ecofuel%20Systems%20India%20IPO%20Opens%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=Ecofuel%20Systems%20India%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.57%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2061.57%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20102%20-%20Rs%20108%20Per%20Eq"
+          }
+        },
+        {
           "title": "Harit Industries IPO Closes on Dec 21, 2026",
           "company": "Harit Industries",
           "eventType": "close",
@@ -4414,6 +4739,25 @@
           }
         },
         {
+          "title": "Neptune Holidays IPO Opens on Dec 21, 2026",
+          "company": "Neptune Holidays",
+          "eventType": "open",
+          "date": "2026-12-21",
+          "dateEnd": "2026-12-21",
+          "details": "Neptune Holidays Ltd. is entering in the capital market with an IPO of 0.42 Equity Shares of Rs 10 aggregating up to Rs 30.53 Crore. The price for the issue has been set at Rs 68 - Rs 72 Per Equity Sh",
+          "type": "sme",
+          "slug": "neptune-holidays-ipo",
+          "ipoId": 2044,
+          "eventId": 16040,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/neptune-holidays-ipo/2044/#16040",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Neptune%20Holidays%20IPO%20Opens%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=Neptune%20Holidays%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.42%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2030.53%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%2068%20-%20Rs%2072%20Per%20Equity%20Sh"
+          }
+        },
+        {
           "title": "Apar Advertisers IPO Closes on Dec 22, 2026",
           "company": "Apar Advertisers",
           "eventType": "close",
@@ -4430,6 +4774,44 @@
             "news": "https://www.chittorgarh.com/ipo_news/apar-advertisers-ipo/3196/#16021",
             "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
             "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Apar%20Advertisers%20IPO%20Closes%20on%20Dec%2022%2C%202026&location=&dates=20261222/20261223&details=The%20issue%20of%20Apar%20Advertisers%20Ltd.%20opens%20on%20Dec%2018%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2022%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
+          }
+        },
+        {
+          "title": "Ecofuel Systems India IPO Closes on Dec 23, 2026",
+          "company": "Ecofuel Systems India",
+          "eventType": "close",
+          "date": "2026-12-23",
+          "dateEnd": "2026-12-23",
+          "details": "The issue of Ecofuel Systems India Ltd. opens on Dec 21, 2026 and closes for subscription on Dec 23, 2026. The equity shares of the company to be list at NSE SME. The price for the issue has been set",
+          "type": "sme",
+          "slug": "ecofuel-systems-india-ipo",
+          "ipoId": 2060,
+          "eventId": 16047,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/ecofuel-systems-india-ipo/2060/#16047",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Ecofuel%20Systems%20India%20IPO%20Closes%20on%20Dec%2023%2C%202026&location=&dates=20261223/20261224&details=The%20issue%20of%20Ecofuel%20Systems%20India%20Ltd.%20opens%20on%20Dec%2021%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2023%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20NSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20"
+          }
+        },
+        {
+          "title": "Neptune Holidays IPO Closes on Dec 23, 2026",
+          "company": "Neptune Holidays",
+          "eventType": "close",
+          "date": "2026-12-23",
+          "dateEnd": "2026-12-23",
+          "details": "The issue of Neptune Holidays Ltd. opens on Dec 21, 2026 and closes for subscription on Dec 23, 2026. The equity shares of the company to be list at BSE SME. The price for the issue has been set at Rs",
+          "type": "sme",
+          "slug": "neptune-holidays-ipo",
+          "ipoId": 2044,
+          "eventId": 16041,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/neptune-holidays-ipo/2044/#16041",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Neptune%20Holidays%20IPO%20Closes%20on%20Dec%2023%2C%202026&location=&dates=20261223/20261224&details=The%20issue%20of%20Neptune%20Holidays%20Ltd.%20opens%20on%20Dec%2021%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2023%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
           }
         },
         {
@@ -5498,6 +5880,63 @@
       }
     },
     {
+      "title": "InCred Holdings IPO Listing Date & Info",
+      "company": "InCred Holdings",
+      "eventType": "listing",
+      "date": "2026-12-16",
+      "dateEnd": "2026-12-16",
+      "details": "The IPO Shares of InCred Holdings Ltd. IPO are proposed to list on Wednesday, December 16, 2026 at BSE, NSE. The public issue of InCred Holdings IPO was opened on Dec 9, 2026 and closed for subscripti",
+      "type": "mainboard",
+      "slug": "incred-holdings-ipo",
+      "ipoId": 2797,
+      "eventId": 16039,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/incred-holdings-ipo/2797/#16039",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=InCred%20Holdings%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261216/20261217&details=The%20IPO%20Shares%20of%20InCred%20Holdings%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Wednesday%2C%20December%2016%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20InCred%20Holdings%20IPO%20was%20opened%20on%20Dec%209%2C%202026%20and%20closed%20for%20subscripti"
+      }
+    },
+    {
+      "title": "Mehta Hitech Industries IPO Allotment Status",
+      "company": "Mehta Hitech Industries",
+      "eventType": "allotment",
+      "date": "2026-12-16",
+      "dateEnd": "2026-12-16",
+      "details": "The allotment status of Mehta Hitech Industries Ltd. IPO is now available online. The public issue of Mehta Hitech Industries IPO was open on Dec 8, 2026 and closed for subscription on Dec 10, 2026. T",
+      "type": "mainboard",
+      "slug": "mehta-hitech-ipo",
+      "ipoId": 2833,
+      "eventId": 16044,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/mehta-hitech-ipo/2833/#16044",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Mehta%20Hitech%20Industries%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Mehta%20Hitech%20Industries%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Mehta%20Hitech%20Industries%20IPO%20was%20open%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2010%2C%202026.%20T"
+      }
+    },
+    {
+      "title": "Milestone Gears IPO Allotment Status",
+      "company": "Milestone Gears",
+      "eventType": "allotment",
+      "date": "2026-12-16",
+      "dateEnd": "2026-12-16",
+      "details": "The allotment status of Milestone Gears Ltd. IPO is now available online. The public issue of Milestone Gears IPO was open on Dec 8, 2026 and closed for subscription on Dec 10, 2026. The equity shares",
+      "type": "mainboard",
+      "slug": "milestone-gears-ipo",
+      "ipoId": 2799,
+      "eventId": 16042,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/milestone-gears-ipo/2799/#16042",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Milestone%20Gears%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Milestone%20Gears%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Milestone%20Gears%20IPO%20was%20open%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2010%2C%202026.%20The%20equity%20shares"
+      }
+    },
+    {
       "title": "Sillverton Industries IPO Opens on Dec 16, 2026",
       "company": "Sillverton Industries",
       "eventType": "open",
@@ -5533,6 +5972,25 @@
         "news": "https://www.chittorgarh.com/ipo_news/svatantra-microfin-ipo/3220/#15995",
         "chittorgarh": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
         "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Svatantra%20Microfin%20IPO%20Opens%20on%20Dec%2016%2C%202026&location=&dates=20261216/20261217&details=Svatantra%20Microfin%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%2019.24%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%202%2C116.21%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20104%20-%20Rs%20110%20Per%20E"
+      }
+    },
+    {
+      "title": "Veritas Finance IPO Listing Date & Info",
+      "company": "Veritas Finance",
+      "eventType": "listing",
+      "date": "2026-12-16",
+      "dateEnd": "2026-12-16",
+      "details": "The IPO Shares of Veritas Finance Ltd. IPO are proposed to list on Wednesday, December 16, 2026 at BSE, NSE. The public issue of Veritas Finance IPO was opened on Dec 9, 2026 and closed for subscripti",
+      "type": "mainboard",
+      "slug": "veritas-finance-ipo",
+      "ipoId": 2006,
+      "eventId": 16038,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/veritas-finance-ipo/2006/#16038",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Veritas%20Finance%20IPO%20Listing%20Date%20%26%20Info&location=&dates=20261216/20261217&details=The%20IPO%20Shares%20of%20Veritas%20Finance%20Ltd.%20IPO%20are%20proposed%20to%20list%20on%20Wednesday%2C%20December%2016%2C%202026%20at%20BSE%2C%20NSE.%20The%20public%20issue%20of%20Veritas%20Finance%20IPO%20was%20opened%20on%20Dec%209%2C%202026%20and%20closed%20for%20subscripti"
       }
     },
     {
@@ -6486,6 +6944,44 @@
       }
     },
     {
+      "title": "Aditya Creative Ornaments IPO Allotment Status",
+      "company": "Aditya Creative Ornaments",
+      "eventType": "allotment",
+      "date": "2026-12-16",
+      "dateEnd": "2026-12-16",
+      "details": "The allotment status of Aditya Creative Ornaments Ltd. IPO is now available online. The public issue of Aditya Creative Ornaments IPO was open on Dec 9, 2026 and closed for subscription on Dec 11, 202",
+      "type": "sme",
+      "slug": "aditya-creative-ornaments-ipo",
+      "ipoId": 3237,
+      "eventId": 16045,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/aditya-creative-ornaments-ipo/3237/#16045",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Aditya%20Creative%20Ornaments%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Aditya%20Creative%20Ornaments%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Aditya%20Creative%20Ornaments%20IPO%20was%20open%20on%20Dec%209%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2011%2C%20202"
+      }
+    },
+    {
+      "title": "Mother Agri Food IPO Allotment Status",
+      "company": "Mother Agri Food",
+      "eventType": "allotment",
+      "date": "2026-12-16",
+      "dateEnd": "2026-12-16",
+      "details": "The allotment status of Mother Agri Food Ltd. IPO is now available online. The public issue of Mother Agri Food IPO was open on Dec 8, 2026 and closed for subscription on Dec 10, 2026. The equity shar",
+      "type": "sme",
+      "slug": "mother-agri-food-ipo",
+      "ipoId": 2814,
+      "eventId": 16043,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/mother-agri-food-ipo/2814/#16043",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Mother%20Agri%20Food%20IPO%20Allotment%20Status&location=&dates=20261216/20261217&details=The%20allotment%20status%20of%20Mother%20Agri%20Food%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Mother%20Agri%20Food%20IPO%20was%20open%20on%20Dec%208%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2010%2C%202026.%20The%20equity%20shar"
+      }
+    },
+    {
       "title": "Alps Digital Devices IPO Closes on Dec 17, 2026",
       "company": "Alps Digital Devices",
       "eventType": "close",
@@ -6600,6 +7096,25 @@
       }
     },
     {
+      "title": "Ecofuel Systems India IPO Opens on Dec 21, 2026",
+      "company": "Ecofuel Systems India",
+      "eventType": "open",
+      "date": "2026-12-21",
+      "dateEnd": "2026-12-21",
+      "details": "Ecofuel Systems India Ltd. is entering in the capital market with an IPO of 0.57 Equity Shares of Rs 10 aggregating up to Rs 61.57 Crore. The price for the issue has been set at Rs 102 - Rs 108 Per Eq",
+      "type": "sme",
+      "slug": "ecofuel-systems-india-ipo",
+      "ipoId": 2060,
+      "eventId": 16046,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/ecofuel-systems-india-ipo/2060/#16046",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Ecofuel%20Systems%20India%20IPO%20Opens%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=Ecofuel%20Systems%20India%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.57%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2061.57%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%20102%20-%20Rs%20108%20Per%20Eq"
+      }
+    },
+    {
       "title": "Harit Industries IPO Closes on Dec 21, 2026",
       "company": "Harit Industries",
       "eventType": "close",
@@ -6619,6 +7134,25 @@
       }
     },
     {
+      "title": "Neptune Holidays IPO Opens on Dec 21, 2026",
+      "company": "Neptune Holidays",
+      "eventType": "open",
+      "date": "2026-12-21",
+      "dateEnd": "2026-12-21",
+      "details": "Neptune Holidays Ltd. is entering in the capital market with an IPO of 0.42 Equity Shares of Rs 10 aggregating up to Rs 30.53 Crore. The price for the issue has been set at Rs 68 - Rs 72 Per Equity Sh",
+      "type": "sme",
+      "slug": "neptune-holidays-ipo",
+      "ipoId": 2044,
+      "eventId": 16040,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/neptune-holidays-ipo/2044/#16040",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Neptune%20Holidays%20IPO%20Opens%20on%20Dec%2021%2C%202026&location=&dates=20261221/20261222&details=Neptune%20Holidays%20Ltd.%20is%20entering%20in%20the%20capital%20market%20with%20an%20IPO%20of%200.42%20Equity%20Shares%20of%20Rs%2010%20aggregating%20up%20to%20Rs%2030.53%20Crore.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs%2068%20-%20Rs%2072%20Per%20Equity%20Sh"
+      }
+    },
+    {
       "title": "Apar Advertisers IPO Closes on Dec 22, 2026",
       "company": "Apar Advertisers",
       "eventType": "close",
@@ -6635,6 +7169,44 @@
         "news": "https://www.chittorgarh.com/ipo_news/apar-advertisers-ipo/3196/#16021",
         "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
         "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Apar%20Advertisers%20IPO%20Closes%20on%20Dec%2022%2C%202026&location=&dates=20261222/20261223&details=The%20issue%20of%20Apar%20Advertisers%20Ltd.%20opens%20on%20Dec%2018%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2022%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
+      }
+    },
+    {
+      "title": "Ecofuel Systems India IPO Closes on Dec 23, 2026",
+      "company": "Ecofuel Systems India",
+      "eventType": "close",
+      "date": "2026-12-23",
+      "dateEnd": "2026-12-23",
+      "details": "The issue of Ecofuel Systems India Ltd. opens on Dec 21, 2026 and closes for subscription on Dec 23, 2026. The equity shares of the company to be list at NSE SME. The price for the issue has been set",
+      "type": "sme",
+      "slug": "ecofuel-systems-india-ipo",
+      "ipoId": 2060,
+      "eventId": 16047,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/ecofuel-systems-india-ipo/2060/#16047",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Ecofuel%20Systems%20India%20IPO%20Closes%20on%20Dec%2023%2C%202026&location=&dates=20261223/20261224&details=The%20issue%20of%20Ecofuel%20Systems%20India%20Ltd.%20opens%20on%20Dec%2021%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2023%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20NSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20"
+      }
+    },
+    {
+      "title": "Neptune Holidays IPO Closes on Dec 23, 2026",
+      "company": "Neptune Holidays",
+      "eventType": "close",
+      "date": "2026-12-23",
+      "dateEnd": "2026-12-23",
+      "details": "The issue of Neptune Holidays Ltd. opens on Dec 21, 2026 and closes for subscription on Dec 23, 2026. The equity shares of the company to be list at BSE SME. The price for the issue has been set at Rs",
+      "type": "sme",
+      "slug": "neptune-holidays-ipo",
+      "ipoId": 2044,
+      "eventId": 16041,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/neptune-holidays-ipo/2044/#16041",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Neptune%20Holidays%20IPO%20Closes%20on%20Dec%2023%2C%202026&location=&dates=20261223/20261224&details=The%20issue%20of%20Neptune%20Holidays%20Ltd.%20opens%20on%20Dec%2021%2C%202026%20and%20closes%20for%20subscription%20on%20Dec%2023%2C%202026.%20The%20equity%20shares%20of%20the%20company%20to%20be%20list%20at%20BSE%20SME.%20The%20price%20for%20the%20issue%20has%20been%20set%20at%20Rs"
       }
     },
     {

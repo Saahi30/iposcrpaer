@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-16T05:43:52+00:00",
+  "scrapedAt": "2026-12-16T16:53:27+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,13 +15,221 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 10,
+    "upcoming": 14,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 10
+    "total": 14
   },
   "ipos": [
+    {
+      "slug": "transline-technologies-ipo",
+      "ipoId": 2575,
+      "name": "Transline Technologies",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 0.0,
+        "max": 0.0,
+        "display": "₹0"
+      },
+      "lotSize": null,
+      "issueSize": "-",
+      "issueSizeCr": 0.0,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "dates": {
+        "open": "2027-03-26",
+        "close": null,
+        "allotment": null,
+        "listing": null
+      },
+      "gmp": {
+        "value": 7.0,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "16-Dec 22:02"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Motilal Oswal Investment",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/transline-technologies-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/transline-technologies-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=transline-technologies-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
+        "gmp": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/"
+      },
+      "gmpId": 1863,
+      "about": "Incorporated in 2001, Transline Technologies is a specialised technology-solutions provider engaged in integrated security, surveillance, biometric authentication, and AI-driven software platforms. The company generates revenue through system integration contracts, SaaS subscriptions, hardware/software sales, and technical services.\n\nIts proprietary SaaS platforms—StorePulse (AI video analytics), CamStore (video compression & storage optimization), and CheckCam (CCTV health monitoring)—are offer",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
+      "slug": "supreet-chemicals-ipo",
+      "ipoId": 2598,
+      "name": "Supreet Chemicals",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "₹400.00 Cr",
+      "issueSizeCr": 400.0,
+      "freshIssueCr": 400.0,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-22",
+        "close": "2026-12-24",
+        "allotment": "2026-12-28",
+        "listing": "2026-12-30"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": "16-Dec 14:10"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "IIFL Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/logo-supreet.png",
+      "hasDetail": true,
+      "detailPath": "details/supreet-chemicals-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=supreet-chemicals-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
+        "gmp": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/"
+      },
+      "gmpId": 1882,
+      "about": "Incorporated on July 7, 1992, Supreet Chemicals Limited is engaged in the manufacturing of specialty chemical intermediates. It specialises in handling complex chemistries and multi-step unit operations and processes, supplying chemical intermediates used across a range of industrial applications. The Company’s product portfolio is organised into three principal families: Aromatic Amines and Sulphonamides, Amino Phenols and Other Specialties. Its products cater to end-use industries including te",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "krishna-buildspace-ipo",
+      "ipoId": 2839,
+      "name": "Krishna Buildspace",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": null,
+        "max": null,
+        "display": null
+      },
+      "lotSize": null,
+      "issueSize": "-",
+      "issueSizeCr": 0.0,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-22",
+        "close": "2026-12-24",
+        "allotment": "2026-12-28",
+        "listing": "2026-12-30"
+      },
+      "gmp": {
+        "value": 0.0,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": "16-Dec 14:50"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Mefcom Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/krishna-buildspace-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/krishna-buildspace-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=krishna-buildspace-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
+        "gmp": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/"
+      },
+      "gmpId": 2091,
+      "about": "Incorporated on August 26, 2013, Krishna Buildspace Limited is engaged in construction and infrastructure development through an integrated Engineering, Procurement and Construction (“EPC”) business model, with in-house capabilities across design and architecture, pre-construction planning, engineering, project management and execution. The Company undertakes projects across residential, commercial, industrial, institutional, infrastructure, waste management and healthcare segments. Its services",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "sagar-defence-engineering-ipo",
+      "ipoId": 3233,
+      "name": "Sagar Defence Engineering",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 0.0,
+        "max": 0.0,
+        "display": "₹0"
+      },
+      "lotSize": null,
+      "issueSize": "₹3409.50 Cr",
+      "issueSizeCr": 3409.5,
+      "freshIssueCr": 1200.0,
+      "ofsCr": 2209.5,
+      "dates": {
+        "open": "2026-12-22",
+        "close": "2026-12-24",
+        "allotment": "2026-12-28",
+        "listing": "2026-12-30"
+      },
+      "gmp": {
+        "value": 27.0,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "16-Dec 22:02"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "JM Financial",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/sagar-defence-engineering-limited-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/sagar-defence-engineering-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=sagar-defence-engineering-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
+        "gmp": "https://www.investorgain.com/gmp/sagar-defence-engineering-ipo/2387/"
+      },
+      "gmpId": 2387,
+      "about": "Incorporated on May 16, 2015, Sagar Defence Engineering Limited is an Indian deep-technology company engaged in the design, development, manufacturing, integration and lifecycle support of unmanned and autonomous systems across maritime surface, underwater, aerial and land domains. Its platforms are powered by proprietary AI-enabled autonomy software and cater to defence, scientific, commercial and industrial applications. The Company offers a portfolio of unmanned platforms, including Unmanned ",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
     {
       "slug": "neptune-holidays-ipo",
       "ipoId": 2044,
@@ -47,16 +255,16 @@
         "listing": "2026-12-29"
       },
       "gmp": {
-        "value": null,
-        "percent": null,
-        "xLot": null,
-        "updatedOn": null
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "16-Dec 21:55"
       },
       "subscription": {
         "total": null,
         "byCategory": []
       },
-      "leadManager": "Horizon Management",
+      "leadManager": "Smart Horizon Capital",
       "symbols": {
         "isin": null,
         "bse": null,
@@ -71,9 +279,6 @@
         "gmp": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/"
       },
       "gmpId": 1629,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
       "about": "Incorporated in February 2009, Neptune Holidays Limited is a B2B travel service provider specializing in customized solutions for corporate clients and travel agencies. The company offers value-added services like guides, travel insurance, passport and visa processing, activity tickets, and traditional guest welcoming arrangements. The company offers travel services to Bhutan, East and North-East India and Rajasthan.\n\nThe company offers a comprehensive range of travel-related products and servic",
       "registrar": "Bigshare Services Pvt.Ltd."
     },
@@ -102,10 +307,10 @@
         "listing": "2026-12-29"
       },
       "gmp": {
-        "value": null,
-        "percent": null,
-        "xLot": null,
-        "updatedOn": null
+        "value": 0.0,
+        "percent": 0.0,
+        "xLot": 0.0,
+        "updatedOn": "16-Dec 22:00"
       },
       "subscription": {
         "total": null,
@@ -126,9 +331,6 @@
         "gmp": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/"
       },
       "gmpId": 1634,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
       "about": "Incorporated in January 2003, Eco Fuel Systems (India) Limited trades, distributes, retrofits, integrates, and tests alternative fuel systems, such as LPG, CNG, and LNG conversion kits for three-wheelers, four-wheelers, and heavy-duty vehicles. The company's operations are primarily conducted on a B2B and retail basis in India. The company has sole distribution rights in India for the promotion, marketing, sale, installation, and aftermarket assistance of LPG, CNG, and LNG conversion kits under ",
       "registrar": "Skyline Financial Services Pvt.Ltd."
     },
@@ -157,10 +359,10 @@
         "listing": "2026-12-28"
       },
       "gmp": {
-        "value": 295.0,
-        "percent": 54.73,
-        "xLot": 7965.0,
-        "updatedOn": "16-Dec 11:02"
+        "value": 303.0,
+        "percent": 56.22,
+        "xLot": 8181.0,
+        "updatedOn": "16-Dec 22:02"
       },
       "subscription": {
         "total": null,
@@ -181,9 +383,6 @@
         "gmp": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/"
       },
       "gmpId": 2040,
-      "faceValue": "₹5 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
       "about": "Incorporated in May 2021, Anjali LabTech Limited is an Indian company engaged in the lab-grown diamond (LGD) industry, with an integrated presence across the value chain. Its operations cover the design and manufacturing of Microwave Plasma Chemical Vapor Deposition (MPCVD) machines, captive production of rough LGDs, processing of polished LGDs, and manufacturing and sale of LGD-studded jewelry. The company is also engaged in manufacturing diamond wafers used in applications such as semiconducto",
       "registrar": "MUFG Intime India Pvt.Ltd."
     },
@@ -215,7 +414,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "16-Dec 10:53"
+        "updatedOn": "16-Dec 21:58"
       },
       "subscription": {
         "total": null,
@@ -236,9 +435,6 @@
         "gmp": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/"
       },
       "gmpId": 2350,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
       "about": "Incorporated on May 11, 2020, Apar Advertisers Limited is engaged in providing advertising and publicity services, primarily focusing on Out-of-Home (“OOH”) advertising media across India. The Company offers advertising solutions through multiple media formats, including outdoor hoardings, transit media such as railway and bus branding, kiosks, mall branding and digital marketing platforms. Its services also include media planning, advertising space allocation, campaign execution and client mana",
       "registrar": "Bigshare Services Pvt.Ltd."
     },
@@ -251,9 +447,9 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": 144.0,
+        "min": 145.0,
         "max": 145.0,
-        "display": "₹144–145"
+        "display": "₹145"
       },
       "lotSize": 103,
       "issueSize": "₹750.00 Cr",
@@ -270,7 +466,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "16-Dec 10:57"
+        "updatedOn": "16-Dec 22:00"
       },
       "subscription": {
         "total": null,
@@ -291,8 +487,6 @@
         "gmp": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/"
       },
       "gmpId": 2390,
-      "issueType": "Bookbuilding InvIT",
-      "saleType": "Fresh capital cum OFS",
       "about": "Established as India’s first perpetual warehousing and industrial parks InvIT, NDR Warehousing and Industrial Parks InvIT is an infrastructure investment trust focused on owning, developing and operating warehouses and industrial parks across India. Backed by its Sponsor, NDR Warehousing Private Limited, the Trust manages a total leasable area of 22.97 million sq. ft., of which 21.58 million sq. ft. was developed as of June 30, 2026. Its diversified portfolio comprises 97 warehouses and 40 indus",
       "registrar": "Visit Website"
     },
@@ -321,10 +515,10 @@
         "listing": "2026-12-24"
       },
       "gmp": {
-        "value": 24.0,
-        "percent": 2.93,
-        "xLot": 432.0,
-        "updatedOn": "16-Dec 11:02"
+        "value": 26.0,
+        "percent": 3.17,
+        "xLot": 468.0,
+        "updatedOn": "16-Dec 22:02"
       },
       "subscription": {
         "total": null,
@@ -345,9 +539,6 @@
         "gmp": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/"
       },
       "gmpId": 1913,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
       "about": "Appl Containers IPO is a book-built issue of ₹306.72 crores. The issue is a combination of fresh issue of 12.30 lakh shares aggregating to ₹100.74 crores and offer for sale of 25.15 lakh shares aggregating to ₹205.98 crores.\n\nAppl Containers IPO opens for subscription on Dec 17, 2026 and closes on Dec 21, 2026. The allotment for the Appl Containers IPO is expected to be finalized on Dec 22, 2026. Appl Containers IPO will list on NSE and BSE with a tentative listing date fixed as Dec 24, 2026.\n\nA",
       "registrar": "Bigshare Services Pvt.Ltd."
     },
@@ -379,7 +570,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "16-Dec 10:56"
+        "updatedOn": "16-Dec 21:55"
       },
       "subscription": {
         "total": null,
@@ -400,9 +591,6 @@
         "gmp": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/"
       },
       "gmpId": 1918,
-      "faceValue": "₹2 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
       "about": "Incorporated in 1986, Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands.\n\nAs of March 31, 2026, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 411 keys, 16 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhibi",
       "registrar": "MUFG Intime India Pvt.Ltd."
     },
@@ -434,7 +622,7 @@
         "value": 0.0,
         "percent": 0.0,
         "xLot": 0.0,
-        "updatedOn": "16-Dec 10:53"
+        "updatedOn": "16-Dec 22:02"
       },
       "subscription": {
         "total": null,
@@ -455,9 +643,6 @@
         "gmp": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/"
       },
       "gmpId": 2221,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital only",
       "about": "Incorporated on November 1, 2019, Harit Industries Limited is engaged in the manufacturing and processing of home textile products, with a primary focus on ready-made curtains, curtain fabrics and upholstery fabrics. It operates an integrated textile manufacturing model covering design, weaving, processing and finishing, with certain weaving activities outsourced during periods of peak demand. The Company operates through three principal business divisions: fabrics for curtains and upholstery, f",
       "registrar": "Bigshare Services Pvt.Ltd."
     },
@@ -489,7 +674,7 @@
         "value": 5.0,
         "percent": 3.27,
         "xLot": 450.0,
-        "updatedOn": "16-Dec 11:02"
+        "updatedOn": "16-Dec 22:02"
       },
       "subscription": {
         "total": null,
@@ -510,9 +695,6 @@
         "gmp": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/"
       },
       "gmpId": 2308,
-      "faceValue": "₹10 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "Fresh capital cum OFS",
       "about": "Incorporated in May 2024, Ujin Pharma Limited is a chemical distribution and supply company engaged in the trading and distribution of solvents, specialty chemicals, acids, monomers, pharmaceutical raw materials, and nutraceuticals. The company serves a diverse customer base across pharmaceuticals, agrochemicals, specialty chemicals, petrochemicals, automotive, paints & coatings, printing inks, packaging, and industrial sectors.\n\nWith over two decades of industry experience through its predecess",
       "registrar": "Kfin Technologies Ltd."
     },
@@ -541,10 +723,10 @@
         "listing": "2026-12-24"
       },
       "gmp": {
-        "value": 101.0,
-        "percent": 23.76,
-        "xLot": 3535.0,
-        "updatedOn": "16-Dec 11:02"
+        "value": 88.0,
+        "percent": 20.71,
+        "xLot": 3080.0,
+        "updatedOn": "16-Dec 22:02"
       },
       "subscription": {
         "total": null,
@@ -565,9 +747,6 @@
         "gmp": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/"
       },
       "gmpId": 2343,
-      "faceValue": "₹1 per share",
-      "issueType": "Bookbuilding IPO",
-      "saleType": "OFS only",
       "about": "Incorporated on May 3, 2006, Carlsberg India Limited is engaged in the manufacturing, marketing and distribution of beer and other alcoholic beverages in India. It is part of the Carlsberg Group, an international brewing group with a long-standing presence in the global alcoholic beverages industry. The Company offers a portfolio of internationally recognised beer brands across super-premium, premium and mainstream price segments, including Carlsberg, Tuborg and 1664 Blanc. Its operations focus ",
       "registrar": "MUFG Intime India Pvt.Ltd."
     }

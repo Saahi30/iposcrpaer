@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-16T05:43:59+00:00",
+  "scrapedAt": "2026-12-16T16:53:36+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,8 +9,8 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 351,
-    "mainboard": 135,
+    "total": 354,
+    "mainboard": 138,
     "sme": 216
   },
   "ipos": [
@@ -7968,13 +7968,13 @@
         "close": "2026-12-14",
         "allotment": "2026-12-15",
         "refunds": "2026-12-16",
-        "listing": null
+        "listing": "2026-12-17"
       },
       "displayDates": {
         "open": "10-Dec-2026",
         "close": "14-Dec-2026",
         "allotment": "15-Dec-2026",
-        "listing": null
+        "listing": "17-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/lalbaba-engineering-logo.png",
       "urls": {
@@ -7992,13 +7992,13 @@
         "close": "2026-12-14",
         "allotment": "2026-12-15",
         "refunds": "2026-12-16",
-        "listing": null
+        "listing": "2026-12-17"
       },
       "displayDates": {
         "open": "10-Dec-2026",
         "close": "14-Dec-2026",
         "allotment": "15-Dec-2026",
-        "listing": null
+        "listing": "17-Dec-2026"
       },
       "logo": "https://www.chittorgarh.net/images/ipo/fibe.png",
       "urls": {
@@ -8436,6 +8436,78 @@
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/sme/"
+      }
+    },
+    {
+      "ipoId": 2839,
+      "name": "Krishna Buildspace Ltd.",
+      "slug": "krishna-buildspace-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-22",
+        "close": "2026-12-24",
+        "allotment": "2026-12-28",
+        "refunds": "2026-12-29",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "22-Dec-2026",
+        "close": "24-Dec-2026",
+        "allotment": "28-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/krishna-buildspace-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 3233,
+      "name": "Sagar Defence Engineering Ltd.",
+      "slug": "sagar-defence-engineering-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-22",
+        "close": "2026-12-24",
+        "allotment": "2026-12-28",
+        "refunds": "2026-12-29",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "22-Dec-2026",
+        "close": "24-Dec-2026",
+        "allotment": "28-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/sagar-defence-engineering-limited-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2598,
+      "name": "Supreet Chemicals Ltd.",
+      "slug": "supreet-chemicals-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-22",
+        "close": "2026-12-24",
+        "allotment": "2026-12-28",
+        "refunds": "2026-12-29",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "22-Dec-2026",
+        "close": "24-Dec-2026",
+        "allotment": "28-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/logo-supreet.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
       }
     }
   ]
