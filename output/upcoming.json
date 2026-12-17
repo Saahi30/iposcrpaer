@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-16T23:52:32+00:00",
+  "scrapedAt": "2026-12-17T05:12:04+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,11 +15,11 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 14,
+    "upcoming": 10,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 14
+    "total": 10
   },
   "ipos": [
     {
@@ -41,16 +41,16 @@
       "freshIssueCr": null,
       "ofsCr": null,
       "dates": {
-        "open": "2027-03-26",
+        "open": "2027-03-27",
         "close": null,
         "allotment": null,
         "listing": null
       },
       "gmp": {
-        "value": 7.0,
+        "value": null,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "16-Dec 23:37"
+        "updatedOn": "17-Dec 8:37"
       },
       "subscription": {
         "total": null,
@@ -83,11 +83,11 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": null,
-        "max": null,
-        "display": null
+        "min": 134.0,
+        "max": 142.0,
+        "display": "₹134–142"
       },
-      "lotSize": null,
+      "lotSize": 105,
       "issueSize": "₹400.00 Cr",
       "issueSizeCr": 400.0,
       "freshIssueCr": 400.0,
@@ -99,10 +99,10 @@
         "listing": "2026-12-30"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": null,
+        "value": null,
+        "percent": 0.0,
         "xLot": null,
-        "updatedOn": "16-Dec 14:10"
+        "updatedOn": "17-Dec 10:31"
       },
       "subscription": {
         "total": null,
@@ -135,15 +135,15 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": null,
-        "max": null,
-        "display": null
+        "min": 129.0,
+        "max": 136.0,
+        "display": "₹129–136"
       },
-      "lotSize": null,
-      "issueSize": "-",
-      "issueSizeCr": 0.0,
-      "freshIssueCr": null,
-      "ofsCr": null,
+      "lotSize": 110,
+      "issueSize": "₹134.64 Cr",
+      "issueSizeCr": 134.64,
+      "freshIssueCr": 122.4,
+      "ofsCr": 12.24,
       "dates": {
         "open": "2026-12-22",
         "close": "2026-12-24",
@@ -151,10 +151,10 @@
         "listing": "2026-12-30"
       },
       "gmp": {
-        "value": 0.0,
-        "percent": null,
+        "value": null,
+        "percent": 0.0,
         "xLot": null,
-        "updatedOn": "16-Dec 14:50"
+        "updatedOn": "17-Dec 10:34"
       },
       "subscription": {
         "total": null,
@@ -187,14 +187,14 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": 0.0,
-        "max": 0.0,
-        "display": "₹0"
+        "min": 93.0,
+        "max": 98.0,
+        "display": "₹93–98"
       },
-      "lotSize": null,
-      "issueSize": "₹3409.50 Cr",
-      "issueSizeCr": 3409.5,
-      "freshIssueCr": 1200.0,
+      "lotSize": 153,
+      "issueSize": "₹3409.29 Cr",
+      "issueSizeCr": 3409.29,
+      "freshIssueCr": 1199.79,
       "ofsCr": 2209.5,
       "dates": {
         "open": "2026-12-22",
@@ -203,10 +203,10 @@
         "listing": "2026-12-30"
       },
       "gmp": {
-        "value": 27.0,
-        "percent": 0.0,
+        "value": null,
+        "percent": 27.55,
         "xLot": null,
-        "updatedOn": "16-Dec 23:37"
+        "updatedOn": "17-Dec 10:37"
       },
       "subscription": {
         "total": null,
@@ -229,6 +229,58 @@
       "gmpId": 2387,
       "about": "Incorporated on May 16, 2015, Sagar Defence Engineering Limited is an Indian deep-technology company engaged in the design, development, manufacturing, integration and lifecycle support of unmanned and autonomous systems across maritime surface, underwater, aerial and land domains. Its platforms are powered by proprietary AI-enabled autonomy software and cater to defence, scientific, commercial and industrial applications. The Company offers a portfolio of unmanned platforms, including Unmanned ",
       "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "maharaja-polyfab-ipo",
+      "ipoId": 3263,
+      "name": "Maharaja Polyfab",
+      "type": "sme",
+      "status": "upcoming",
+      "exchange": "BSE SME",
+      "pricingMethod": "Fixed Price",
+      "priceBand": {
+        "min": 84.0,
+        "max": 84.0,
+        "display": "₹84"
+      },
+      "lotSize": 1600,
+      "issueSize": "₹47.47 Cr",
+      "issueSizeCr": 47.47,
+      "freshIssueCr": 33.49,
+      "ofsCr": 9.41,
+      "dates": {
+        "open": "2026-12-22",
+        "close": "2026-12-24",
+        "allotment": "2026-12-28",
+        "listing": "2026-12-30"
+      },
+      "gmp": {
+        "value": null,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": null
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Smart Horizon Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/maharaja-polyfab-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/maharaja-polyfab-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=maharaja-polyfab-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/",
+        "gmp": "https://www.investorgain.com/gmp/maharaja-polyfab-ipo/2417/"
+      },
+      "gmpId": 2417,
+      "about": "Incorporated in January 2021, Maharaja Polyfab Limited is engaged in the manufacture of polypropylene (PP) woven packaging products used for packaging, storage and transportation across various industries.The Company’s product portfolio includes PP woven bags, PP printed woven bags, PP colour woven bags, PP laminated bags and BOPP laminated bags. These products cater to customers operating in the animal feeds and nutrition, FMCG, mining and minerals, seeds and crops and PP scraps sectors. The Co",
+      "registrar": "Purva Sharegistry (India) Pvt.Ltd."
     },
     {
       "slug": "neptune-holidays-ipo",
@@ -255,10 +307,10 @@
         "listing": "2026-12-29"
       },
       "gmp": {
-        "value": 0.0,
+        "value": null,
         "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "16-Dec 23:31"
+        "xLot": null,
+        "updatedOn": "17-Dec 10:37"
       },
       "subscription": {
         "total": null,
@@ -307,10 +359,10 @@
         "listing": "2026-12-29"
       },
       "gmp": {
-        "value": 0.0,
+        "value": null,
         "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "16-Dec 23:35"
+        "xLot": null,
+        "updatedOn": "17-Dec 10:28"
       },
       "subscription": {
         "total": null,
@@ -359,10 +411,10 @@
         "listing": "2026-12-28"
       },
       "gmp": {
-        "value": 303.0,
+        "value": null,
         "percent": 56.22,
-        "xLot": 8181.0,
-        "updatedOn": "16-Dec 23:37"
+        "xLot": null,
+        "updatedOn": "17-Dec 10:37"
       },
       "subscription": {
         "total": null,
@@ -411,10 +463,10 @@
         "listing": "2026-12-28"
       },
       "gmp": {
-        "value": 0.0,
+        "value": null,
         "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "16-Dec 23:36"
+        "xLot": null,
+        "updatedOn": "17-Dec 10:32"
       },
       "subscription": {
         "total": null,
@@ -463,10 +515,10 @@
         "listing": "2026-12-31"
       },
       "gmp": {
-        "value": 0.0,
+        "value": null,
         "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "16-Dec 23:29"
+        "xLot": null,
+        "updatedOn": "17-Dec 10:35"
       },
       "subscription": {
         "total": null,
@@ -489,266 +541,6 @@
       "gmpId": 2390,
       "about": "Established as India’s first perpetual warehousing and industrial parks InvIT, NDR Warehousing and Industrial Parks InvIT is an infrastructure investment trust focused on owning, developing and operating warehouses and industrial parks across India. Backed by its Sponsor, NDR Warehousing Private Limited, the Trust manages a total leasable area of 22.97 million sq. ft., of which 21.58 million sq. ft. was developed as of June 30, 2026. Its diversified portfolio comprises 97 warehouses and 40 indus",
       "registrar": "Visit Website"
-    },
-    {
-      "slug": "appl-containers-ipo",
-      "ipoId": 2643,
-      "name": "Appl Containers",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 774.0,
-        "max": 819.0,
-        "display": "₹774–819"
-      },
-      "lotSize": 18,
-      "issueSize": "₹306.72 Cr",
-      "issueSizeCr": 306.72,
-      "freshIssueCr": 100.74,
-      "ofsCr": 205.98,
-      "dates": {
-        "open": "2026-12-17",
-        "close": "2026-12-21",
-        "allotment": "2026-12-22",
-        "listing": "2026-12-24"
-      },
-      "gmp": {
-        "value": 26.0,
-        "percent": 3.17,
-        "xLot": 468.0,
-        "updatedOn": "16-Dec 23:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Cumulative Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/appl-containers-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/appl-containers-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=appl-containers-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
-        "gmp": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/"
-      },
-      "gmpId": 1913,
-      "about": "Appl Containers IPO is a book-built issue of ₹306.72 crores. The issue is a combination of fresh issue of 12.30 lakh shares aggregating to ₹100.74 crores and offer for sale of 25.15 lakh shares aggregating to ₹205.98 crores.\n\nAppl Containers IPO opens for subscription on Dec 17, 2026 and closes on Dec 21, 2026. The allotment for the Appl Containers IPO is expected to be finalized on Dec 22, 2026. Appl Containers IPO will list on NSE and BSE with a tentative listing date fixed as Dec 24, 2026.\n\nA",
-      "registrar": "Bigshare Services Pvt.Ltd."
-    },
-    {
-      "slug": "hotel-polo-towers-ipo",
-      "ipoId": 2649,
-      "name": "Hotel Polo Towers",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 255.0,
-        "max": 268.0,
-        "display": "₹255–268"
-      },
-      "lotSize": 55,
-      "issueSize": "₹418.00 Cr",
-      "issueSizeCr": 418.0,
-      "freshIssueCr": 250.0,
-      "ofsCr": 168.0,
-      "dates": {
-        "open": "2026-12-17",
-        "close": "2026-12-21",
-        "allotment": "2026-12-22",
-        "listing": "2026-12-24"
-      },
-      "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "16-Dec 23:35"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Equirus Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/hotel-polo-towers-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/hotel-polo-towers-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=hotel-polo-towers-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
-        "gmp": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/"
-      },
-      "gmpId": 1918,
-      "about": "Incorporated in 1986, Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands.\n\nAs of March 31, 2026, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 411 keys, 16 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhibi",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "harit-industries-ipo",
-      "ipoId": 2960,
-      "name": "Harit Industries",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "NSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 114.0,
-        "max": 120.0,
-        "display": "₹114–120"
-      },
-      "lotSize": 1200,
-      "issueSize": "₹70.00 Cr",
-      "issueSizeCr": 70.0,
-      "freshIssueCr": 70.0,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-17",
-        "close": "2026-12-21",
-        "allotment": "2026-12-22",
-        "listing": "2026-12-24"
-      },
-      "gmp": {
-        "value": 0.0,
-        "percent": 0.0,
-        "xLot": 0.0,
-        "updatedOn": "16-Dec 23:32"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Indorient Financial",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/harit_industries_logo.png",
-      "hasDetail": true,
-      "detailPath": "details/harit-industries-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=harit-industries-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
-        "gmp": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/"
-      },
-      "gmpId": 2221,
-      "about": "Incorporated on November 1, 2019, Harit Industries Limited is engaged in the manufacturing and processing of home textile products, with a primary focus on ready-made curtains, curtain fabrics and upholstery fabrics. It operates an integrated textile manufacturing model covering design, weaving, processing and finishing, with certain weaving activities outsourced during periods of peak demand. The Company operates through three principal business divisions: fabrics for curtains and upholstery, f",
-      "registrar": "Bigshare Services Pvt.Ltd."
-    },
-    {
-      "slug": "ujin-pharma-ipo",
-      "ipoId": 3154,
-      "name": "Ujin Pharma",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 145.0,
-        "max": 153.0,
-        "display": "₹145–153"
-      },
-      "lotSize": 90,
-      "issueSize": "₹293.02 Cr",
-      "issueSizeCr": 293.02,
-      "freshIssueCr": 181.6,
-      "ofsCr": 111.42,
-      "dates": {
-        "open": "2026-12-17",
-        "close": "2026-12-21",
-        "allotment": "2026-12-22",
-        "listing": "2026-12-24"
-      },
-      "gmp": {
-        "value": 5.0,
-        "percent": 3.27,
-        "xLot": 450.0,
-        "updatedOn": "16-Dec 23:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "SMC Capitals",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/ujin-pharma-ltd-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/ujin-pharma-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=ujin-pharma-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
-        "gmp": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/"
-      },
-      "gmpId": 2308,
-      "about": "Incorporated in May 2024, Ujin Pharma Limited is a chemical distribution and supply company engaged in the trading and distribution of solvents, specialty chemicals, acids, monomers, pharmaceutical raw materials, and nutraceuticals. The company serves a diverse customer base across pharmaceuticals, agrochemicals, specialty chemicals, petrochemicals, automotive, paints & coatings, printing inks, packaging, and industrial sectors.\n\nWith over two decades of industry experience through its predecess",
-      "registrar": "Kfin Technologies Ltd."
-    },
-    {
-      "slug": "carlsberg-india-ipo",
-      "ipoId": 3190,
-      "name": "Carlsberg India",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 404.0,
-        "max": 425.0,
-        "display": "₹404–425"
-      },
-      "lotSize": 35,
-      "issueSize": "₹3672.80 Cr",
-      "issueSizeCr": 3672.8,
-      "freshIssueCr": null,
-      "ofsCr": 3672.8,
-      "dates": {
-        "open": "2026-12-17",
-        "close": "2026-12-21",
-        "allotment": "2026-12-22",
-        "listing": "2026-12-24"
-      },
-      "gmp": {
-        "value": 90.0,
-        "percent": 21.18,
-        "xLot": 3150.0,
-        "updatedOn": "16-Dec 23:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Kotak Mahindra Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/carlsberg-india_logo.png",
-      "hasDetail": true,
-      "detailPath": "details/carlsberg-india-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=carlsberg-india-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
-        "gmp": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/"
-      },
-      "gmpId": 2343,
-      "about": "Incorporated on May 3, 2006, Carlsberg India Limited is engaged in the manufacturing, marketing and distribution of beer and other alcoholic beverages in India. It is part of the Carlsberg Group, an international brewing group with a long-standing presence in the global alcoholic beverages industry. The Company offers a portfolio of internationally recognised beer brands across super-premium, premium and mainstream price segments, including Carlsberg, Tuborg and 1664 Blanc. Its operations focus ",
-      "registrar": "MUFG Intime India Pvt.Ltd."
     }
   ]
 }
