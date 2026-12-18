@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-17T21:54:43+00:00",
+  "scrapedAt": "2026-12-18T04:39:09+00:00",
   "source": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/",
   "feeds": {
     "all": "https://webnodejs.chittorgarh.com/cloud/report/data-read/118/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -9,8 +9,8 @@
   "year": 2026,
   "financialYear": "2026-27",
   "summary": {
-    "total": 355,
-    "mainboard": 138,
+    "total": 356,
+    "mainboard": 139,
     "sme": 217
   },
   "ipos": [
@@ -8531,6 +8531,30 @@
       "logo": "https://www.chittorgarh.net/images/ipo/logo-supreet.png",
       "urls": {
         "chittorgarh": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
+        "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
+      }
+    },
+    {
+      "ipoId": 2575,
+      "name": "Transline Technologies Ltd.",
+      "slug": "transline-technologies-ipo",
+      "type": "mainboard",
+      "dates": {
+        "open": "2026-12-28",
+        "close": "2026-12-30",
+        "allotment": "2026-12-31",
+        "refunds": "2027-01-01",
+        "listing": null
+      },
+      "displayDates": {
+        "open": "28-Dec-2026",
+        "close": "30-Dec-2026",
+        "allotment": "31-Dec-2026",
+        "listing": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/transline-technologies-logo.png",
+      "urls": {
+        "chittorgarh": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
         "timetablePage": "https://www.chittorgarh.com/report/ipo-list-by-time-table-and-lot-size/118/mainboard/"
       }
     }

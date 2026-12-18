@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-17T21:54:34+00:00",
+  "scrapedAt": "2026-12-18T04:39:02+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,11 +15,11 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 10,
+    "upcoming": 7,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 10
+    "total": 7
   },
   "ipos": [
     {
@@ -41,16 +41,16 @@
       "freshIssueCr": null,
       "ofsCr": null,
       "dates": {
-        "open": "2027-03-27",
-        "close": null,
-        "allotment": null,
-        "listing": null
+        "open": "2026-12-28",
+        "close": "2026-12-30",
+        "allotment": "2026-12-31",
+        "listing": "2027-01-04"
       },
       "gmp": {
         "value": null,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "17-Dec 19:37"
+        "updatedOn": "18-Dec 5:55"
       },
       "subscription": {
         "total": null,
@@ -71,7 +71,7 @@
         "gmp": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/"
       },
       "gmpId": 1863,
-      "about": "Incorporated in 2001, Transline Technologies is a specialised technology-solutions provider engaged in integrated security, surveillance, biometric authentication, and AI-driven software platforms. The company generates revenue through system integration contracts, SaaS subscriptions, hardware/software sales, and technical services.\n\nIts proprietary SaaS platforms—StorePulse (AI video analytics), CamStore (video compression & storage optimization), and CheckCam (CCTV health monitoring)—are offer",
+      "about": "Incorporated on February 2, 2001, Transline Technologies Limited is a technology-solutions provider engaged in designing, developing and deploying integrated security and surveillance systems, biometric authentication platforms and artificial intelligence-driven software products. The Company offers a diversified portfolio of solutions across video surveillance, biometric systems, IT infrastructure, software and technical services. Its video surveillance solutions include high-definition IP came",
       "registrar": "Bigshare Services Pvt.Ltd."
     },
     {
@@ -102,7 +102,7 @@
         "value": null,
         "percent": 4.58,
         "xLot": null,
-        "updatedOn": "17-Dec 23:37"
+        "updatedOn": "18-Dec 10:02"
       },
       "subscription": {
         "total": null,
@@ -154,7 +154,7 @@
         "value": null,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "17-Dec 23:33"
+        "updatedOn": "18-Dec 9:58"
       },
       "subscription": {
         "total": null,
@@ -206,7 +206,7 @@
         "value": null,
         "percent": 27.04,
         "xLot": null,
-        "updatedOn": "17-Dec 23:37"
+        "updatedOn": "18-Dec 10:02"
       },
       "subscription": {
         "total": null,
@@ -258,7 +258,7 @@
         "value": null,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "17-Dec 23:31"
+        "updatedOn": "18-Dec 9:54"
       },
       "subscription": {
         "total": null,
@@ -310,7 +310,7 @@
         "value": null,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "17-Dec 23:31"
+        "updatedOn": "18-Dec 10:00"
       },
       "subscription": {
         "total": null,
@@ -362,7 +362,7 @@
         "value": null,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "17-Dec 23:36"
+        "updatedOn": "18-Dec 9:57"
       },
       "subscription": {
         "total": null,
@@ -385,162 +385,6 @@
       "gmpId": 1634,
       "about": "Incorporated in January 2003, Eco Fuel Systems (India) Limited trades, distributes, retrofits, integrates, and tests alternative fuel systems, such as LPG, CNG, and LNG conversion kits for three-wheelers, four-wheelers, and heavy-duty vehicles. The company's operations are primarily conducted on a B2B and retail basis in India. The company has sole distribution rights in India for the promotion, marketing, sale, installation, and aftermarket assistance of LPG, CNG, and LNG conversion kits under ",
       "registrar": "Skyline Financial Services Pvt.Ltd."
-    },
-    {
-      "slug": "anjali-labtech-ipo",
-      "ipoId": 2786,
-      "name": "Anjali Labtech",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 512.0,
-        "max": 539.0,
-        "display": "₹512–539"
-      },
-      "lotSize": 27,
-      "issueSize": "₹1100.00 Cr",
-      "issueSizeCr": 1100.0,
-      "freshIssueCr": 925.0,
-      "ofsCr": 175.0,
-      "dates": {
-        "open": "2026-12-18",
-        "close": "2026-12-22",
-        "allotment": "2026-12-23",
-        "listing": "2026-12-28"
-      },
-      "gmp": {
-        "value": null,
-        "percent": 56.96,
-        "xLot": null,
-        "updatedOn": "17-Dec 23:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "IIFL Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/anjali-labtech-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/anjali-labtech-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=anjali-labtech-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
-        "gmp": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/"
-      },
-      "gmpId": 2040,
-      "about": "Incorporated in May 2021, Anjali LabTech Limited is an Indian company engaged in the lab-grown diamond (LGD) industry, with an integrated presence across the value chain. Its operations cover the design and manufacturing of Microwave Plasma Chemical Vapor Deposition (MPCVD) machines, captive production of rough LGDs, processing of polished LGDs, and manufacturing and sale of LGD-studded jewelry. The company is also engaged in manufacturing diamond wafers used in applications such as semiconducto",
-      "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "apar-advertisers-ipo",
-      "ipoId": 3196,
-      "name": "Apar Advertisers",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "BSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 71.0,
-        "max": 75.0,
-        "display": "₹71–75"
-      },
-      "lotSize": 1600,
-      "issueSize": "₹18.80 Cr",
-      "issueSizeCr": 18.8,
-      "freshIssueCr": 17.86,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-18",
-        "close": "2026-12-22",
-        "allotment": "2026-12-23",
-        "listing": "2026-12-28"
-      },
-      "gmp": {
-        "value": null,
-        "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "17-Dec 23:34"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Pune E Stock Broking",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/chatgpt-image-jul-20-2026-09_57_53-am.png",
-      "hasDetail": true,
-      "detailPath": "details/apar-advertisers-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=apar-advertisers-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
-        "gmp": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/"
-      },
-      "gmpId": 2350,
-      "about": "Incorporated on May 11, 2020, Apar Advertisers Limited is engaged in providing advertising and publicity services, primarily focusing on Out-of-Home (“OOH”) advertising media across India. The Company offers advertising solutions through multiple media formats, including outdoor hoardings, transit media such as railway and bus branding, kiosks, mall branding and digital marketing platforms. Its services also include media planning, advertising space allocation, campaign execution and client mana",
-      "registrar": "Bigshare Services Pvt.Ltd."
-    },
-    {
-      "slug": "ndr-invit-trust-invit",
-      "ipoId": 3236,
-      "name": "NDR InvIT Trust InvIT",
-      "type": "mainboard",
-      "status": "upcoming",
-      "exchange": "BSE, NSE",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 145.0,
-        "max": 145.0,
-        "display": "₹145"
-      },
-      "lotSize": 103,
-      "issueSize": "₹750.00 Cr",
-      "issueSizeCr": 750.0,
-      "freshIssueCr": 450.0,
-      "ofsCr": 300.0,
-      "dates": {
-        "open": "2026-12-18",
-        "close": "2026-12-22",
-        "allotment": "2026-12-28",
-        "listing": "2026-12-31"
-      },
-      "gmp": {
-        "value": null,
-        "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "17-Dec 23:32"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "ICICI Securities",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/ndr-invit-trust-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/ndr-invit-trust-invit.json",
-      "urls": {
-        "local": "./ipo.html?slug=ndr-invit-trust-invit",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/ndr-invit-trust-invit/3236/",
-        "gmp": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/"
-      },
-      "gmpId": 2390,
-      "about": "Established as India’s first perpetual warehousing and industrial parks InvIT, NDR Warehousing and Industrial Parks InvIT is an infrastructure investment trust focused on owning, developing and operating warehouses and industrial parks across India. Backed by its Sponsor, NDR Warehousing Private Limited, the Trust manages a total leasable area of 22.97 million sq. ft., of which 21.58 million sq. ft. was developed as of June 30, 2026. Its diversified portfolio comprises 97 warehouses and 40 indus",
-      "registrar": "Visit Website"
     }
   ]
 }
