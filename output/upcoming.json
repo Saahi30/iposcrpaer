@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-20T21:16:53+00:00",
+  "scrapedAt": "2026-12-21T04:45:58+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,11 +15,11 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 7,
+    "upcoming": 6,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 7
+    "total": 6
   },
   "ipos": [
     {
@@ -31,15 +31,15 @@
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
-        "min": 0.0,
-        "max": 0.0,
-        "display": "₹0"
+        "min": 252.0,
+        "max": 265.0,
+        "display": "₹252–265"
       },
-      "lotSize": null,
-      "issueSize": "-",
-      "issueSizeCr": 0.0,
+      "lotSize": 56,
+      "issueSize": "₹429.07 Cr",
+      "issueSizeCr": 429.07,
       "freshIssueCr": null,
-      "ofsCr": null,
+      "ofsCr": 429.07,
       "dates": {
         "open": "2026-12-28",
         "close": "2026-12-30",
@@ -48,9 +48,9 @@
       },
       "gmp": {
         "value": null,
-        "percent": 0.0,
+        "percent": 6.79,
         "xLot": null,
-        "updatedOn": "20-Dec 5:55"
+        "updatedOn": "21-Dec 10:02"
       },
       "subscription": {
         "total": null,
@@ -73,6 +73,58 @@
       "gmpId": 1863,
       "about": "Incorporated on February 2, 2001, Transline Technologies Limited is a technology-solutions provider engaged in designing, developing and deploying integrated security and surveillance systems, biometric authentication platforms and artificial intelligence-driven software products. The Company offers a diversified portfolio of solutions across video surveillance, biometric systems, IT infrastructure, software and technical services. Its video surveillance solutions include high-definition IP came",
       "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
+      "slug": "conceptia-technologies-ipo",
+      "ipoId": 3330,
+      "name": "Conceptia Technologies",
+      "type": "sme",
+      "status": "upcoming",
+      "exchange": "NSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 77.0,
+        "max": 81.0,
+        "display": "₹77–81"
+      },
+      "lotSize": 1600,
+      "issueSize": "₹21.07 Cr",
+      "issueSizeCr": 21.07,
+      "freshIssueCr": 20.01,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-28",
+        "close": "2026-12-30",
+        "allotment": "2026-12-31",
+        "listing": "2027-01-04"
+      },
+      "gmp": {
+        "value": null,
+        "percent": null,
+        "xLot": null,
+        "updatedOn": null
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "GYR Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/conceptia-ipo-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/conceptia-technologies-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=conceptia-technologies-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
+        "gmp": "https://www.investorgain.com/gmp/conceptia-technologies-ipo/2488/"
+      },
+      "gmpId": 2488,
+      "about": "Incorporated in 2004, Conceptia Software Technologies Limited is enagaged in the engineering technology company in naval architecture and marine engineering services. The company organised through specialised divisions serving the Marine, Shipbuilding, Aerospace & Defence, Engineering, Energy and Manufacturing sectors.\n\nThe company operate through four primary specialized divisions: C-Marine, C-Konnect, C-MPower and CM Techno. The company is managed by an experienced and professionally qualified",
+      "registrar": "Integrated Registry Management Services Pvt.Ltd."
     },
     {
       "slug": "supreet-chemicals-ipo",
@@ -102,7 +154,7 @@
         "value": null,
         "percent": 7.04,
         "xLot": null,
-        "updatedOn": "20-Dec 23:37"
+        "updatedOn": "21-Dec 10:02"
       },
       "subscription": {
         "total": null,
@@ -154,7 +206,7 @@
         "value": null,
         "percent": 5.15,
         "xLot": null,
-        "updatedOn": "20-Dec 23:37"
+        "updatedOn": "21-Dec 10:02"
       },
       "subscription": {
         "total": null,
@@ -206,7 +258,7 @@
         "value": null,
         "percent": 4.08,
         "xLot": null,
-        "updatedOn": "20-Dec 23:37"
+        "updatedOn": "21-Dec 10:02"
       },
       "subscription": {
         "total": null,
@@ -258,7 +310,7 @@
         "value": null,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "20-Dec 23:34"
+        "updatedOn": "21-Dec 9:57"
       },
       "subscription": {
         "total": null,
@@ -281,110 +333,6 @@
       "gmpId": 2417,
       "about": "Incorporated on January 20, 2021, Maharaja Polyfab Limited is engaged in the manufacture of polypropylene (“PP”) woven packaging products used for packaging, storage and transportation across various industries. The Company’s product portfolio includes PP woven bags, PP printed woven bags, PP colour woven bags, PP laminated bags, BOPP laminated bags and PP woven rolls. These products are available in different sizes, colours and fabric weights ranging from 40 GSM to 90 GSM, with load-bearing cap",
       "registrar": "Purva Sharegistry (India) Pvt.Ltd."
-    },
-    {
-      "slug": "neptune-holidays-ipo",
-      "ipoId": 2044,
-      "name": "Neptune Holidays",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "BSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 68.0,
-        "max": 72.0,
-        "display": "₹68–72"
-      },
-      "lotSize": 1600,
-      "issueSize": "₹33.18 Cr",
-      "issueSizeCr": 33.18,
-      "freshIssueCr": 24.03,
-      "ofsCr": 6.5,
-      "dates": {
-        "open": "2026-12-21",
-        "close": "2026-12-23",
-        "allotment": "2026-12-24",
-        "listing": "2026-12-29"
-      },
-      "gmp": {
-        "value": null,
-        "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "20-Dec 23:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Smart Horizon Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/neptune-holidays-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/neptune-holidays-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=neptune-holidays-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
-        "gmp": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/"
-      },
-      "gmpId": 1629,
-      "about": "Incorporated in February 2009, Neptune Holidays Limited is a B2B travel service provider specializing in customized solutions for corporate clients and travel agencies. The company offers value-added services like guides, travel insurance, passport and visa processing, activity tickets, and traditional guest welcoming arrangements. The company offers travel services to Bhutan, East and North-East India and Rajasthan.\n\nThe company offers a comprehensive range of travel-related products and servic",
-      "registrar": "Bigshare Services Pvt.Ltd."
-    },
-    {
-      "slug": "ecofuel-systems-india-ipo",
-      "ipoId": 2060,
-      "name": "Ecofuel Systems India",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "NSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 102.0,
-        "max": 108.0,
-        "display": "₹102–108"
-      },
-      "lotSize": 1200,
-      "issueSize": "₹64.83 Cr",
-      "issueSizeCr": 64.83,
-      "freshIssueCr": 61.57,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-21",
-        "close": "2026-12-23",
-        "allotment": "2026-12-24",
-        "listing": "2026-12-29"
-      },
-      "gmp": {
-        "value": null,
-        "percent": 9.26,
-        "xLot": null,
-        "updatedOn": "20-Dec 23:37"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Arihant Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/ecofuel-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/ecofuel-systems-india-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=ecofuel-systems-india-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
-        "gmp": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/"
-      },
-      "gmpId": 1634,
-      "about": "Incorporated in January 2003, Eco Fuel Systems (India) Limited trades, distributes, retrofits, integrates, and tests alternative fuel systems, such as LPG, CNG, and LNG conversion kits for three-wheelers, four-wheelers, and heavy-duty vehicles. The company's operations are primarily conducted on a B2B and retail basis in India. The company has sole distribution rights in India for the promotion, marketing, sale, installation, and aftermarket assistance of LPG, CNG, and LNG conversion kits under ",
-      "registrar": "Skyline Financial Services Pvt.Ltd."
     }
   ]
 }
