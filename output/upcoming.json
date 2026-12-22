@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-22T00:13:22+00:00",
+  "scrapedAt": "2026-12-22T13:43:11+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,11 +15,11 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 2,
+    "upcoming": 4,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 2
+    "total": 4
   },
   "ipos": [
     {
@@ -50,7 +50,7 @@
         "value": null,
         "percent": 6.79,
         "xLot": null,
-        "updatedOn": "21-Dec 23:37"
+        "updatedOn": "22-Dec 19:02"
       },
       "subscription": {
         "total": null,
@@ -73,6 +73,110 @@
       "gmpId": 1863,
       "about": "Incorporated on February 2, 2001, Transline Technologies Limited is a technology-solutions provider engaged in designing, developing and deploying integrated security and surveillance systems, biometric authentication platforms and artificial intelligence-driven software products. The Company offers a diversified portfolio of solutions across video surveillance, biometric systems, IT infrastructure, software and technical services. Its video surveillance solutions include high-definition IP came",
       "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
+      "slug": "shriram-food-industry-ipo",
+      "ipoId": 2613,
+      "name": "Shriram Food Industry",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 52.0,
+        "max": 57.0,
+        "display": "₹52–57"
+      },
+      "lotSize": 260,
+      "issueSize": "₹150.43 Cr",
+      "issueSizeCr": 150.43,
+      "freshIssueCr": 120.79,
+      "ofsCr": 29.64,
+      "dates": {
+        "open": "2026-12-28",
+        "close": "2026-12-30",
+        "allotment": "2026-12-31",
+        "listing": "2027-01-04"
+      },
+      "gmp": {
+        "value": null,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "22-Dec 19:02"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Choice Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/shriram-food-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/shriram-food-industry-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=shriram-food-industry-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
+        "gmp": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/"
+      },
+      "gmpId": 1893,
+      "about": "Incorporated on January 22, 2014, Shriram Food Industry Limited is primarily engaged in the export of rice to international markets through a business-to-business (B2B) model. The Company engaged in various sectors, including steel, scrap metal recycling, power generation, mineral exploration and food processing. The Company represents the Group's presence in the agri-commodity sector, with a focus on the rice industry. The Company's product portfolio includes Parboiled Rice, White Rice and 100%",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "oswal-cables-ipo",
+      "ipoId": 2677,
+      "name": "Oswal Cables",
+      "type": "mainboard",
+      "status": "upcoming",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 100.0,
+        "max": 106.0,
+        "display": "₹100–106"
+      },
+      "lotSize": 141,
+      "issueSize": "₹435.00 Cr",
+      "issueSizeCr": 435.0,
+      "freshIssueCr": 300.0,
+      "ofsCr": 135.0,
+      "dates": {
+        "open": "2026-12-28",
+        "close": "2026-12-30",
+        "allotment": "2026-12-31",
+        "listing": "2027-01-04"
+      },
+      "gmp": {
+        "value": null,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "22-Dec 18:55"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Pantomath Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/oswal-cables-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/oswal-cables-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=oswal-cables-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
+        "gmp": "https://www.investorgain.com/gmp/oswal-cables-ipo/1942/"
+      },
+      "gmpId": 1942,
+      "about": "Incorporated on September 6, 1971, Oswal Cables Limited is an integrated manufacturer of high-voltage conductors and cables, catering to the energy transmission and distribution industry, renewable energy integration, railways and industrial applications. Its products are designed for voltage applications of up to 765 kV. The Company's product portfolio includes standard conductors, advanced conductors, aerial bunched cables, low-voltage energy cables, railway signalling cables, service drop cab",
+      "registrar": "MUFG Intime India Pvt.Ltd."
     },
     {
       "slug": "conceptia-technologies-ipo",
@@ -100,9 +204,9 @@
       },
       "gmp": {
         "value": null,
-        "percent": 0.0,
+        "percent": 24.69,
         "xLot": null,
-        "updatedOn": "21-Dec 23:33"
+        "updatedOn": "22-Dec 19:02"
       },
       "subscription": {
         "total": null,
