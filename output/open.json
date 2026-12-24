@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-23T22:41:54+00:00",
+  "scrapedAt": "2026-12-24T05:28:51+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -14,12 +14,12 @@
     "limit": null
   },
   "summary": {
-    "open": 6,
+    "open": 4,
     "upcoming": 0,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 6
+    "total": 4
   },
   "ipos": [
     {
@@ -50,10 +50,10 @@
         "value": null,
         "percent": 3.52,
         "xLot": null,
-        "updatedOn": "23-Dec 23:37"
+        "updatedOn": "24-Dec 10:37"
       },
       "subscription": {
-        "total": 2.59,
+        "total": 4.54,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -64,45 +64,45 @@
           },
           {
             "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "2.03",
+            "Subscription (x)": "2.04",
             "Shares Offered*": "56,33,804",
-            "Shares bid for": "1,14,58,545",
-            "Total Amt* (₹ Cr.)": "162.711"
+            "Shares bid for": "1,14,71,565",
+            "Total Amt* (₹ Cr.)": "162.896"
           },
           {
             "Category": "NII",
-            "Subscription (x)": "4.65",
+            "Subscription (x)": "10.01",
             "Shares Offered*": "42,25,352",
-            "Shares bid for": "1,96,53,900",
-            "Total Amt* (₹ Cr.)": "279.085"
+            "Shares bid for": "4,23,07,230",
+            "Total Amt* (₹ Cr.)": "600.763"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "5.55",
+            "Subscription (x)": "11.32",
             "Shares Offered*": "28,16,902",
-            "Shares bid for": "1,56,22,530",
-            "Total Amt* (₹ Cr.)": "221.840"
+            "Shares bid for": "3,18,87,345",
+            "Total Amt* (₹ Cr.)": "452.800"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "2.86",
+            "Subscription (x)": "7.40",
             "Shares Offered*": "14,08,450",
-            "Shares bid for": "40,31,370",
-            "Total Amt* (₹ Cr.)": "57.245"
+            "Shares bid for": "1,04,19,885",
+            "Total Amt* (₹ Cr.)": "147.962"
           },
           {
             "Category": "Retail",
-            "Subscription (x)": "2.03",
+            "Subscription (x)": "3.63",
             "Shares Offered*": "98,59,154",
-            "Shares bid for": "2,00,36,835",
-            "Total Amt* (₹ Cr.)": "284.523"
+            "Shares bid for": "3,58,01,535",
+            "Total Amt* (₹ Cr.)": "508.382"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "2.59",
+            "Subscription (x)": "4.54",
             "Shares Offered*": "1,97,18,310",
-            "Shares bid for": "5,11,49,280",
-            "Total Amt* (₹ Cr.)": "726.320"
+            "Shares bid for": "8,95,80,330",
+            "Total Amt* (₹ Cr.)": "1,272.041"
           }
         ],
         "applications": null
@@ -153,10 +153,10 @@
         "value": null,
         "percent": 2.57,
         "xLot": null,
-        "updatedOn": "23-Dec 23:37"
+        "updatedOn": "24-Dec 10:37"
       },
       "subscription": {
-        "total": 1.01,
+        "total": 1.48,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -174,38 +174,38 @@
           },
           {
             "Category": "NII",
-            "Subscription (x)": "0.61",
+            "Subscription (x)": "1.06",
             "Shares Offered*": "14,85,000",
-            "Shares bid for": "9,00,460",
-            "Total Amt* (₹ Cr.)": "12.246"
+            "Shares bid for": "15,70,250",
+            "Total Amt* (₹ Cr.)": "21.355"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "0.56",
+            "Subscription (x)": "0.87",
             "Shares Offered*": "9,90,000",
-            "Shares bid for": "5,55,390",
-            "Total Amt* (₹ Cr.)": "7.553"
+            "Shares bid for": "8,57,560",
+            "Total Amt* (₹ Cr.)": "11.663"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.70",
+            "Subscription (x)": "1.44",
             "Shares Offered*": "4,95,000",
-            "Shares bid for": "3,45,070",
-            "Total Amt* (₹ Cr.)": "4.693"
+            "Shares bid for": "7,12,690",
+            "Total Amt* (₹ Cr.)": "9.693"
           },
           {
             "Category": "Retail",
-            "Subscription (x)": "1.18",
+            "Subscription (x)": "1.94",
             "Shares Offered*": "34,65,000",
-            "Shares bid for": "41,01,460",
-            "Total Amt* (₹ Cr.)": "55.780"
+            "Shares bid for": "67,05,930",
+            "Total Amt* (₹ Cr.)": "91.201"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "1.01",
+            "Subscription (x)": "1.48",
             "Shares Offered*": "69,30,000",
-            "Shares bid for": "69,89,620",
-            "Total Amt* (₹ Cr.)": "95.059"
+            "Shares bid for": "1,02,63,880",
+            "Total Amt* (₹ Cr.)": "139.589"
           }
         ],
         "applications": null
@@ -254,12 +254,12 @@
       },
       "gmp": {
         "value": null,
-        "percent": 0.56,
+        "percent": 0.46,
         "xLot": null,
-        "updatedOn": "23-Dec 23:37"
+        "updatedOn": "24-Dec 10:37"
       },
       "subscription": {
-        "total": 0.27,
+        "total": 0.36,
         "byCategory": [
           {
             "Category": "Anchor",
@@ -272,50 +272,50 @@
             "Category": "QIB (Ex Anchor)",
             "Subscription (x)": "0.00",
             "Shares Offered*": "10,68,53,464",
-            "Shares bid for": "69,156",
-            "Total Amt* (₹ Cr.)": "0.678"
+            "Shares bid for": "87,975",
+            "Total Amt* (₹ Cr.)": "0.862"
           },
           {
             "Category": "NII",
-            "Subscription (x)": "0.31",
+            "Subscription (x)": "0.44",
             "Shares Offered*": "5,21,51,785",
-            "Shares bid for": "1,62,09,585",
-            "Total Amt* (₹ Cr.)": "158.854"
+            "Shares bid for": "2,30,64,750",
+            "Total Amt* (₹ Cr.)": "226.035"
           },
           {
             "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "0.25",
+            "Subscription (x)": "0.35",
             "Shares Offered*": "3,47,67,857",
-            "Shares bid for": "86,16,654",
-            "Total Amt* (₹ Cr.)": "84.443"
+            "Shares bid for": "1,23,08,850",
+            "Total Amt* (₹ Cr.)": "120.627"
           },
           {
             "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.44",
+            "Subscription (x)": "0.62",
             "Shares Offered*": "1,73,83,928",
-            "Shares bid for": "75,92,931",
-            "Total Amt* (₹ Cr.)": "74.411"
+            "Shares bid for": "1,07,55,900",
+            "Total Amt* (₹ Cr.)": "105.408"
           },
           {
             "Category": "Retail",
-            "Subscription (x)": "1.01",
+            "Subscription (x)": "1.33",
             "Shares Offered*": "3,47,67,857",
-            "Shares bid for": "3,49,64,019",
-            "Total Amt* (₹ Cr.)": "342.647"
+            "Shares bid for": "4,61,71,422",
+            "Total Amt* (₹ Cr.)": "452.480"
           },
           {
             "Category": "Employees",
-            "Subscription (x)": "2.52",
+            "Subscription (x)": "2.95",
             "Shares Offered*": "2,29,591",
-            "Shares bid for": "5,78,952",
-            "Total Amt* (₹ Cr.)": "5.674"
+            "Shares bid for": "6,77,790",
+            "Total Amt* (₹ Cr.)": "6.642"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.27",
+            "Subscription (x)": "0.36",
             "Shares Offered*": "19,40,02,697",
-            "Shares bid for": "5,18,21,712",
-            "Total Amt* (₹ Cr.)": "507.853"
+            "Shares bid for": "7,00,01,937",
+            "Total Amt* (₹ Cr.)": "686.019"
           }
         ],
         "applications": null
@@ -366,10 +366,10 @@
         "value": null,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "23-Dec 23:36"
+        "updatedOn": "24-Dec 10:33"
       },
       "subscription": {
-        "total": 0.99,
+        "total": 1.05,
         "byCategory": [
           {
             "Category": "Market Maker",
@@ -380,24 +380,24 @@
           },
           {
             "Category": "NII***",
-            "Subscription (x)": "0.70",
+            "Subscription (x)": "0.71",
             "Shares Offered*": "25,47,200",
-            "Shares bid for": "17,90,400",
-            "Total Amt* (₹ Cr.)": "15.04"
+            "Shares bid for": "18,00,000",
+            "Total Amt* (₹ Cr.)": "15.12"
           },
           {
             "Category": "Individual Investors",
-            "Subscription (x)": "1.28",
+            "Subscription (x)": "1.40",
             "Shares Offered*": "25,60,000",
-            "Shares bid for": "32,70,400",
-            "Total Amt* (₹ Cr.)": "27.47"
+            "Shares bid for": "35,80,800",
+            "Total Amt* (₹ Cr.)": "30.08"
           },
           {
             "Category": "Total **",
-            "Subscription (x)": "0.99",
+            "Subscription (x)": "1.05",
             "Shares Offered*": "51,07,200",
-            "Shares bid for": "50,60,800",
-            "Total Amt* (₹ Cr.)": "42.51"
+            "Shares bid for": "53,80,800",
+            "Total Amt* (₹ Cr.)": "45.20"
           }
         ],
         "applications": null
@@ -419,212 +419,6 @@
       "gmpId": 2417,
       "about": "Incorporated on January 20, 2021, Maharaja Polyfab Limited is engaged in the manufacture of polypropylene (“PP”) woven packaging products used for packaging, storage and transportation across various industries. The Company’s product portfolio includes PP woven bags, PP printed woven bags, PP colour woven bags, PP laminated bags, BOPP laminated bags and PP woven rolls. These products are available in different sizes, colours and fabric weights ranging from 40 GSM to 90 GSM, with load-bearing cap",
       "registrar": "Purva Sharegistry (India) Pvt.Ltd."
-    },
-    {
-      "slug": "neptune-holidays-ipo",
-      "ipoId": 2044,
-      "name": "Neptune Holidays",
-      "type": "sme",
-      "status": "open",
-      "exchange": "BSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 68.0,
-        "max": 72.0,
-        "display": "₹68–72"
-      },
-      "lotSize": 1600,
-      "issueSize": "₹33.18 Cr",
-      "issueSizeCr": 33.18,
-      "freshIssueCr": 24.03,
-      "ofsCr": 6.5,
-      "dates": {
-        "open": "2026-12-21",
-        "close": "2026-12-23",
-        "allotment": "2026-12-24",
-        "listing": "2026-12-29"
-      },
-      "gmp": {
-        "value": null,
-        "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "23-Dec 23:31"
-      },
-      "subscription": {
-        "total": 1.12,
-        "byCategory": [
-          {
-            "Category": "Market Maker",
-            "Subscription (x)": "1",
-            "Shares Offered*": "3,68,000",
-            "Shares bid for": "3,68,000",
-            "Total Amt* (₹ Cr.)": "2.650"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "2.46",
-            "Shares Offered*": "44,800",
-            "Shares bid for": "1,10,400",
-            "Total Amt* (₹ Cr.)": "0.795"
-          },
-          {
-            "Category": "NII***",
-            "Subscription (x)": "3.66",
-            "Shares Offered*": "10,59,200",
-            "Shares bid for": "38,78,400",
-            "Total Amt* (₹ Cr.)": "27.924"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "5.32",
-            "Shares Offered*": "7,05,600",
-            "Shares bid for": "37,52,000",
-            "Total Amt* (₹ Cr.)": "27.014"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "0.36",
-            "Shares Offered*": "3,53,600",
-            "Shares bid for": "1,26,400",
-            "Total Amt* (₹ Cr.)": "0.910"
-          },
-          {
-            "Category": "Individual Investors",
-            "Subscription (x)": "0.24",
-            "Shares Offered*": "31,36,000",
-            "Shares bid for": "7,64,800",
-            "Total Amt* (₹ Cr.)": "5.507"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "1.12",
-            "Shares Offered*": "42,40,000",
-            "Shares bid for": "47,53,600",
-            "Total Amt* (₹ Cr.)": "34.226"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "Smart Horizon Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/neptune-holidays-logo.png",
-      "hasDetail": true,
-      "detailPath": "details/neptune-holidays-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=neptune-holidays-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
-        "gmp": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/"
-      },
-      "gmpId": 1629,
-      "about": "Incorporated in February 2009, Neptune Holidays Limited is a B2B travel service provider specializing in customized solutions for corporate clients and travel agencies. The company offers value-added services like guides, travel insurance, passport and visa processing, activity tickets, and traditional guest welcoming arrangements. The company offers travel services to Bhutan, East and North-East India and Rajasthan.\n\nThe company offers a comprehensive range of travel-related products and servic",
-      "registrar": "Bigshare Services Pvt.Ltd."
-    },
-    {
-      "slug": "ecofuel-systems-india-ipo",
-      "ipoId": 2060,
-      "name": "Ecofuel Systems India",
-      "type": "sme",
-      "status": "open",
-      "exchange": "NSE SME",
-      "pricingMethod": "Bookbuilding",
-      "priceBand": {
-        "min": 102.0,
-        "max": 108.0,
-        "display": "₹102–108"
-      },
-      "lotSize": 1200,
-      "issueSize": "₹64.83 Cr",
-      "issueSizeCr": 64.83,
-      "freshIssueCr": 61.57,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-21",
-        "close": "2026-12-23",
-        "allotment": "2026-12-24",
-        "listing": "2026-12-29"
-      },
-      "gmp": {
-        "value": null,
-        "percent": 11.11,
-        "xLot": null,
-        "updatedOn": "23-Dec 23:37"
-      },
-      "subscription": {
-        "total": 3.89,
-        "byCategory": [
-          {
-            "Category": "Market Maker",
-            "Subscription (x)": "1",
-            "Shares Offered*": "3,01,200",
-            "Shares bid for": "3,01,200",
-            "Total Amt* (₹ Cr.)": "3.253"
-          },
-          {
-            "Category": "QIB (Ex Anchor)",
-            "Subscription (x)": "4.35",
-            "Shares Offered*": "58,800",
-            "Shares bid for": "2,55,600",
-            "Total Amt* (₹ Cr.)": "2.760"
-          },
-          {
-            "Category": "NII***",
-            "Subscription (x)": "2.84",
-            "Shares Offered*": "19,94,400",
-            "Shares bid for": "56,61,600",
-            "Total Amt* (₹ Cr.)": "61.145"
-          },
-          {
-            "Category": "bNII (> ₹10L)",
-            "Subscription (x)": "2.66",
-            "Shares Offered*": "13,29,600",
-            "Shares bid for": "35,34,000",
-            "Total Amt* (₹ Cr.)": "38.167"
-          },
-          {
-            "Category": "sNII (< ₹10L)",
-            "Subscription (x)": "3.20",
-            "Shares Offered*": "6,64,800",
-            "Shares bid for": "21,27,600",
-            "Total Amt* (₹ Cr.)": "22.978"
-          },
-          {
-            "Category": "Individual Investors",
-            "Subscription (x)": "4.46",
-            "Shares Offered*": "36,48,000",
-            "Shares bid for": "1,62,86,400",
-            "Total Amt* (₹ Cr.)": "175.893"
-          },
-          {
-            "Category": "Total **",
-            "Subscription (x)": "3.89",
-            "Shares Offered*": "57,01,200",
-            "Shares bid for": "2,22,03,600",
-            "Total Amt* (₹ Cr.)": "239.799"
-          }
-        ],
-        "applications": null
-      },
-      "leadManager": "Arihant Capital",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/ecofuel-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/ecofuel-systems-india-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=ecofuel-systems-india-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
-        "gmp": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/"
-      },
-      "gmpId": 1634,
-      "about": "Incorporated in January 2003, Eco Fuel Systems (India) Limited trades, distributes, retrofits, integrates, and tests alternative fuel systems, such as LPG, CNG, and LNG conversion kits for three-wheelers, four-wheelers, and heavy-duty vehicles. The company's operations are primarily conducted on a B2B and retail basis in India. The company has sole distribution rights in India for the promotion, marketing, sale, installation, and aftermarket assistance of LPG, CNG, and LNG conversion kits under ",
-      "registrar": "Skyline Financial Services Pvt.Ltd."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-23T22:42:04+00:00",
+  "scrapedAt": "2026-12-24T05:28:58+00:00",
   "source": {
     "mainboard": "https://www.chittorgarh.com/calendar/ipo-calendar/1/",
     "sme": "https://www.chittorgarh.com/calendar/sme-ipo-calendar/2/"
@@ -17,11 +17,11 @@
     }
   ],
   "summary": {
-    "totalEvents": 162,
-    "mainboard": 98,
+    "totalEvents": 163,
+    "mainboard": 99,
     "sme": 64,
     "byEventType": {
-      "allotment": 35,
+      "allotment": 36,
       "close": 52,
       "listing": 20,
       "open": 51,
@@ -38,8 +38,8 @@
         "sme": "https://www.chittorgarh.com/calendar/sme-ipo-calendar/2/?month=12&year=2026"
       },
       "summary": {
-        "total": 160,
-        "mainboard": 97,
+        "total": 161,
+        "mainboard": 98,
         "sme": 63
       },
       "byDate": {
@@ -2722,6 +2722,25 @@
         ],
         "2026-12-23": [
           {
+            "title": "Anjali Labtech IPO Allotment Status",
+            "company": "Anjali Labtech",
+            "eventType": "allotment",
+            "date": "2026-12-23",
+            "dateEnd": "2026-12-23",
+            "details": "The allotment status of Anjali Labtech Ltd. IPO is now available online. The public issue of Anjali Labtech IPO was open on Dec 18, 2026 and closed for subscription on Dec 22, 2026. The equity shares",
+            "type": "mainboard",
+            "slug": "anjali-labtech-ipo",
+            "ipoId": 2786,
+            "eventId": 16090,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/anjali-labtech-ipo/2786/#16090",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Anjali%20Labtech%20IPO%20Allotment%20Status&location=&dates=20261223/20261224&details=The%20allotment%20status%20of%20Anjali%20Labtech%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Anjali%20Labtech%20IPO%20was%20open%20on%20Dec%2018%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2022%2C%202026.%20The%20equity%20shares%20"
+            }
+          },
+          {
             "title": "Carlsberg India IPO Allotment Status",
             "company": "Carlsberg India",
             "eventType": "allotment",
@@ -4763,6 +4782,25 @@
             "news": "https://www.chittorgarh.com/ipo_news/svatantra-microfin-ipo/3220/#16074",
             "chittorgarh": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
             "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Svatantra%20Microfin%20IPO%20Allotment%20Status&location=&dates=20261222/20261223&details=The%20allotment%20status%20of%20Svatantra%20Microfin%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Svatantra%20Microfin%20IPO%20was%20open%20on%20Dec%2016%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2018%2C%202026.%20The%20equity"
+          }
+        },
+        {
+          "title": "Anjali Labtech IPO Allotment Status",
+          "company": "Anjali Labtech",
+          "eventType": "allotment",
+          "date": "2026-12-23",
+          "dateEnd": "2026-12-23",
+          "details": "The allotment status of Anjali Labtech Ltd. IPO is now available online. The public issue of Anjali Labtech IPO was open on Dec 18, 2026 and closed for subscription on Dec 22, 2026. The equity shares",
+          "type": "mainboard",
+          "slug": "anjali-labtech-ipo",
+          "ipoId": 2786,
+          "eventId": 16090,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/anjali-labtech-ipo/2786/#16090",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Anjali%20Labtech%20IPO%20Allotment%20Status&location=&dates=20261223/20261224&details=The%20allotment%20status%20of%20Anjali%20Labtech%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Anjali%20Labtech%20IPO%20was%20open%20on%20Dec%2018%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2022%2C%202026.%20The%20equity%20shares%20"
           }
         },
         {
@@ -7903,6 +7941,25 @@
         "news": "https://www.chittorgarh.com/ipo_news/svatantra-microfin-ipo/3220/#16074",
         "chittorgarh": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
         "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Svatantra%20Microfin%20IPO%20Allotment%20Status&location=&dates=20261222/20261223&details=The%20allotment%20status%20of%20Svatantra%20Microfin%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Svatantra%20Microfin%20IPO%20was%20open%20on%20Dec%2016%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2018%2C%202026.%20The%20equity"
+      }
+    },
+    {
+      "title": "Anjali Labtech IPO Allotment Status",
+      "company": "Anjali Labtech",
+      "eventType": "allotment",
+      "date": "2026-12-23",
+      "dateEnd": "2026-12-23",
+      "details": "The allotment status of Anjali Labtech Ltd. IPO is now available online. The public issue of Anjali Labtech IPO was open on Dec 18, 2026 and closed for subscription on Dec 22, 2026. The equity shares",
+      "type": "mainboard",
+      "slug": "anjali-labtech-ipo",
+      "ipoId": 2786,
+      "eventId": 16090,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/anjali-labtech-ipo/2786/#16090",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Anjali%20Labtech%20IPO%20Allotment%20Status&location=&dates=20261223/20261224&details=The%20allotment%20status%20of%20Anjali%20Labtech%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Anjali%20Labtech%20IPO%20was%20open%20on%20Dec%2018%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2022%2C%202026.%20The%20equity%20shares%20"
       }
     },
     {
