@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-24T22:36:47+00:00",
+  "scrapedAt": "2026-12-25T05:12:16+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,11 +15,11 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 5,
+    "upcoming": 4,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 5
+    "total": 4
   },
   "ipos": [
     {
@@ -50,7 +50,7 @@
         "value": null,
         "percent": 5.28,
         "xLot": null,
-        "updatedOn": "24-Dec 23:37"
+        "updatedOn": "25-Dec 10:37"
       },
       "subscription": {
         "total": null,
@@ -102,7 +102,7 @@
         "value": null,
         "percent": 0.0,
         "xLot": null,
-        "updatedOn": "24-Dec 23:34"
+        "updatedOn": "25-Dec 10:29"
       },
       "subscription": {
         "total": null,
@@ -154,7 +154,7 @@
         "value": null,
         "percent": 5.66,
         "xLot": null,
-        "updatedOn": "24-Dec 23:37"
+        "updatedOn": "25-Dec 10:37"
       },
       "subscription": {
         "total": null,
@@ -177,58 +177,6 @@
       "gmpId": 1942,
       "about": "Incorporated on September 6, 1971, Oswal Cables Limited is an integrated manufacturer of high-voltage conductors and cables, catering to the energy transmission and distribution industry, renewable energy integration, railways and industrial applications. Its products are designed for voltage applications of up to 765 kV. The Company's product portfolio includes standard conductors, advanced conductors, aerial bunched cables, low-voltage energy cables, railway signalling cables, service drop cab",
       "registrar": "MUFG Intime India Pvt.Ltd."
-    },
-    {
-      "slug": "utazzo-services-ipo",
-      "ipoId": 3147,
-      "name": "Utazzo Services",
-      "type": "sme",
-      "status": "upcoming",
-      "exchange": "BSE SME",
-      "pricingMethod": "Fixed Price",
-      "priceBand": {
-        "min": 63.0,
-        "max": 63.0,
-        "display": "₹63"
-      },
-      "lotSize": 2000,
-      "issueSize": "₹17.49 Cr",
-      "issueSizeCr": 17.49,
-      "freshIssueCr": 16.61,
-      "ofsCr": null,
-      "dates": {
-        "open": "2026-12-28",
-        "close": "2026-12-30",
-        "allotment": "2026-12-31",
-        "listing": "2027-01-04"
-      },
-      "gmp": {
-        "value": null,
-        "percent": 0.0,
-        "xLot": null,
-        "updatedOn": "24-Dec 22:31"
-      },
-      "subscription": {
-        "total": null,
-        "byCategory": []
-      },
-      "leadManager": "Horizon Management",
-      "symbols": {
-        "isin": null,
-        "bse": null,
-        "nse": null
-      },
-      "logo": "https://www.chittorgarh.net/images/ipo/utazzo-logo.jpg",
-      "hasDetail": true,
-      "detailPath": "details/utazzo-services-ipo.json",
-      "urls": {
-        "local": "./ipo.html?slug=utazzo-services-ipo",
-        "chittorgarh": "https://www.chittorgarh.com/ipo/utazzo-services-ipo/3147/",
-        "gmp": "https://www.investorgain.com/gmp/utazzo-services-ipo/2301/"
-      },
-      "gmpId": 2301,
-      "about": "Incorporated on March 10, 2012, Utazzo Services Limited is engaged in providing comprehensive travel and holiday solutions in India and international markets. The Company offers a diversified portfolio of travel services, including customized domestic and international holiday packages, group tours, corporate and MICE travel services, airline and hotel bookings, visa assistance and travel insurance. Its services cater to individuals, families, high-net-worth individuals and corporate clients thr",
-      "registrar": "MAS Services Ltd."
     },
     {
       "slug": "conceptia-technologies-ipo",
@@ -258,7 +206,7 @@
         "value": null,
         "percent": 61.73,
         "xLot": null,
-        "updatedOn": "24-Dec 23:37"
+        "updatedOn": "25-Dec 10:37"
       },
       "subscription": {
         "total": null,
