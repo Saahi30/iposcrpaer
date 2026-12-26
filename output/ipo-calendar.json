@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T05:10:41+00:00",
+  "scrapedAt": "2026-12-26T12:40:15+00:00",
   "source": {
     "mainboard": "https://www.chittorgarh.com/calendar/ipo-calendar/1/",
     "sme": "https://www.chittorgarh.com/calendar/sme-ipo-calendar/2/"
@@ -17,11 +17,11 @@
     }
   ],
   "summary": {
-    "totalEvents": 170,
-    "mainboard": 103,
-    "sme": 67,
+    "totalEvents": 172,
+    "mainboard": 104,
+    "sme": 68,
     "byEventType": {
-      "allotment": 37,
+      "allotment": 39,
       "close": 52,
       "listing": 26,
       "open": 51,
@@ -38,9 +38,9 @@
         "sme": "https://www.chittorgarh.com/calendar/sme-ipo-calendar/2/?month=12&year=2026"
       },
       "summary": {
-        "total": 168,
-        "mainboard": 102,
-        "sme": 66
+        "total": 170,
+        "mainboard": 103,
+        "sme": 67
       },
       "byDate": {
         "2026-12-01": [
@@ -3049,6 +3049,46 @@
             }
           }
         ],
+        "2026-12-26": [
+          {
+            "title": "Appl Containers IPO Allotment Status",
+            "company": "Appl Containers",
+            "eventType": "allotment",
+            "date": "2026-12-26",
+            "dateEnd": "2026-12-26",
+            "details": "The allotment status of Appl Containers Ltd. IPO is now available online. The public issue of Appl Containers IPO was open on Dec 17, 2026 and closed for subscription on Dec 21, 2026. The equity share",
+            "type": "mainboard",
+            "slug": "appl-containers-ipo",
+            "ipoId": 2643,
+            "eventId": 16100,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/appl-containers-ipo/2643/#16100",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Appl%20Containers%20IPO%20Allotment%20Status&location=&dates=20261226/20261227&details=The%20allotment%20status%20of%20Appl%20Containers%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Appl%20Containers%20IPO%20was%20open%20on%20Dec%2017%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20share"
+            }
+          },
+          {
+            "title": "Harit Industries IPO Allotment Status",
+            "company": "Harit Industries",
+            "eventType": "allotment",
+            "date": "2026-12-26",
+            "dateEnd": "2026-12-26",
+            "details": "The allotment status of Harit Industries Ltd. IPO is now available online. The public issue of Harit Industries IPO was open on Dec 17, 2026 and closed for subscription on Dec 21, 2026. The equity sha",
+            "type": "sme",
+            "slug": "harit-industries-ipo",
+            "ipoId": 2960,
+            "eventId": 16101,
+            "month": 12,
+            "year": 2026,
+            "urls": {
+              "news": "https://www.chittorgarh.com/ipo_news/harit-industries-ipo/2960/#16101",
+              "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+              "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Harit%20Industries%20IPO%20Allotment%20Status&location=&dates=20261226/20261227&details=The%20allotment%20status%20of%20Harit%20Industries%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Harit%20Industries%20IPO%20was%20open%20on%20Dec%2017%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20sha"
+            }
+          }
+        ],
         "2026-12-28": [
           {
             "title": "Anjali Labtech IPO Listing Date & Info",
@@ -5089,6 +5129,25 @@
           }
         },
         {
+          "title": "Appl Containers IPO Allotment Status",
+          "company": "Appl Containers",
+          "eventType": "allotment",
+          "date": "2026-12-26",
+          "dateEnd": "2026-12-26",
+          "details": "The allotment status of Appl Containers Ltd. IPO is now available online. The public issue of Appl Containers IPO was open on Dec 17, 2026 and closed for subscription on Dec 21, 2026. The equity share",
+          "type": "mainboard",
+          "slug": "appl-containers-ipo",
+          "ipoId": 2643,
+          "eventId": 16100,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/appl-containers-ipo/2643/#16100",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Appl%20Containers%20IPO%20Allotment%20Status&location=&dates=20261226/20261227&details=The%20allotment%20status%20of%20Appl%20Containers%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Appl%20Containers%20IPO%20was%20open%20on%20Dec%2017%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20share"
+          }
+        },
+        {
           "title": "Anjali Labtech IPO Listing Date & Info",
           "company": "Anjali Labtech",
           "eventType": "listing",
@@ -6378,6 +6437,25 @@
             "news": null,
             "chittorgarh": null,
             "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Holiday%20-%20Christmas&location=&dates=20261225/20261226&details=Christmas"
+          }
+        },
+        {
+          "title": "Harit Industries IPO Allotment Status",
+          "company": "Harit Industries",
+          "eventType": "allotment",
+          "date": "2026-12-26",
+          "dateEnd": "2026-12-26",
+          "details": "The allotment status of Harit Industries Ltd. IPO is now available online. The public issue of Harit Industries IPO was open on Dec 17, 2026 and closed for subscription on Dec 21, 2026. The equity sha",
+          "type": "sme",
+          "slug": "harit-industries-ipo",
+          "ipoId": 2960,
+          "eventId": 16101,
+          "month": 12,
+          "year": 2026,
+          "urls": {
+            "news": "https://www.chittorgarh.com/ipo_news/harit-industries-ipo/2960/#16101",
+            "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+            "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Harit%20Industries%20IPO%20Allotment%20Status&location=&dates=20261226/20261227&details=The%20allotment%20status%20of%20Harit%20Industries%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Harit%20Industries%20IPO%20was%20open%20on%20Dec%2017%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20sha"
           }
         },
         {
@@ -8381,6 +8459,25 @@
       }
     },
     {
+      "title": "Appl Containers IPO Allotment Status",
+      "company": "Appl Containers",
+      "eventType": "allotment",
+      "date": "2026-12-26",
+      "dateEnd": "2026-12-26",
+      "details": "The allotment status of Appl Containers Ltd. IPO is now available online. The public issue of Appl Containers IPO was open on Dec 17, 2026 and closed for subscription on Dec 21, 2026. The equity share",
+      "type": "mainboard",
+      "slug": "appl-containers-ipo",
+      "ipoId": 2643,
+      "eventId": 16100,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/appl-containers-ipo/2643/#16100",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Appl%20Containers%20IPO%20Allotment%20Status&location=&dates=20261226/20261227&details=The%20allotment%20status%20of%20Appl%20Containers%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Appl%20Containers%20IPO%20was%20open%20on%20Dec%2017%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20share"
+      }
+    },
+    {
       "title": "Anjali Labtech IPO Listing Date & Info",
       "company": "Anjali Labtech",
       "eventType": "listing",
@@ -9670,6 +9767,25 @@
         "news": null,
         "chittorgarh": null,
         "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Holiday%20-%20Christmas&location=&dates=20261225/20261226&details=Christmas"
+      }
+    },
+    {
+      "title": "Harit Industries IPO Allotment Status",
+      "company": "Harit Industries",
+      "eventType": "allotment",
+      "date": "2026-12-26",
+      "dateEnd": "2026-12-26",
+      "details": "The allotment status of Harit Industries Ltd. IPO is now available online. The public issue of Harit Industries IPO was open on Dec 17, 2026 and closed for subscription on Dec 21, 2026. The equity sha",
+      "type": "sme",
+      "slug": "harit-industries-ipo",
+      "ipoId": 2960,
+      "eventId": 16101,
+      "month": 12,
+      "year": 2026,
+      "urls": {
+        "news": "https://www.chittorgarh.com/ipo_news/harit-industries-ipo/2960/#16101",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
+        "googleCalendar": "https://www.google.com/calendar/render?action=TEMPLATE&sf=true&output=xml&text=Harit%20Industries%20IPO%20Allotment%20Status&location=&dates=20261226/20261227&details=The%20allotment%20status%20of%20Harit%20Industries%20Ltd.%20IPO%20is%20now%20available%20online.%20The%20public%20issue%20of%20Harit%20Industries%20IPO%20was%20open%20on%20Dec%2017%2C%202026%20and%20closed%20for%20subscription%20on%20Dec%2021%2C%202026.%20The%20equity%20sha"
       }
     },
     {
