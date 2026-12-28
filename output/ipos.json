@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-27T21:58:37+00:00",
+  "scrapedAt": "2026-12-28T05:27:39+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -15,8 +15,8 @@
     "limit": null
   },
   "summary": {
-    "open": 0,
-    "upcoming": 4,
+    "open": 4,
+    "upcoming": 0,
     "closed": 0,
     "listed": 0,
     "other": 0,
@@ -28,7 +28,7 @@
       "ipoId": 2575,
       "name": "Transline Technologies",
       "type": "mainboard",
-      "status": "upcoming",
+      "status": "open",
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
@@ -51,11 +51,62 @@
         "value": null,
         "percent": 4.53,
         "xLot": null,
-        "updatedOn": "27-Dec 23:37"
+        "updatedOn": "28-Dec 10:37"
       },
       "subscription": {
-        "total": null,
-        "byCategory": []
+        "total": 0.22,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "48,57,450",
+            "Shares bid for": "48,57,450",
+            "Total Amt* (₹ Cr.)": "128.722"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.00",
+            "Shares Offered*": "32,38,300",
+            "Shares bid for": "0",
+            "Total Amt* (₹ Cr.)": "0"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "0.64",
+            "Shares Offered*": "24,28,725",
+            "Shares bid for": "15,52,992",
+            "Total Amt* (₹ Cr.)": "41.154"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "0.89",
+            "Shares Offered*": "16,19,150",
+            "Shares bid for": "14,45,752",
+            "Total Amt* (₹ Cr.)": "38.312"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "0.13",
+            "Shares Offered*": "8,09,575",
+            "Shares bid for": "1,07,240",
+            "Total Amt* (₹ Cr.)": "2.842"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "0.16",
+            "Shares Offered*": "56,67,025",
+            "Shares bid for": "8,95,832",
+            "Total Amt* (₹ Cr.)": "23.740"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "0.22",
+            "Shares Offered*": "1,13,34,050",
+            "Shares bid for": "24,48,824",
+            "Total Amt* (₹ Cr.)": "64.894"
+          }
+        ],
+        "applications": null
       },
       "leadManager": "Motilal Oswal Investment",
       "symbols": {
@@ -80,7 +131,7 @@
       "ipoId": 2613,
       "name": "Shriram Food Industry",
       "type": "mainboard",
-      "status": "upcoming",
+      "status": "open",
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
@@ -103,11 +154,62 @@
         "value": null,
         "percent": 7.89,
         "xLot": null,
-        "updatedOn": "27-Dec 23:37"
+        "updatedOn": "28-Dec 10:37"
       },
       "subscription": {
-        "total": null,
-        "byCategory": []
+        "total": 0.31,
+        "byCategory": [
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.00",
+            "Shares Offered*": "2,63,000",
+            "Shares bid for": "0",
+            "Total Amt* (₹ Cr.)": "0"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "0.89",
+            "Shares Offered*": "76,27,000",
+            "Shares bid for": "68,05,760",
+            "Total Amt* (₹ Cr.)": "38.793"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "1.27",
+            "Shares Offered*": "50,84,667",
+            "Shares bid for": "64,35,520",
+            "Total Amt* (₹ Cr.)": "36.682"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "0.15",
+            "Shares Offered*": "25,42,333",
+            "Shares bid for": "3,70,240",
+            "Total Amt* (₹ Cr.)": "2.110"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "0.07",
+            "Shares Offered*": "1,84,10,000",
+            "Shares bid for": "13,37,440",
+            "Total Amt* (₹ Cr.)": "7.623"
+          },
+          {
+            "Category": "Employees",
+            "Subscription (x)": "0.15",
+            "Shares Offered*": "1,00,000",
+            "Shares bid for": "14,560",
+            "Total Amt* (₹ Cr.)": "0.083"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "0.31",
+            "Shares Offered*": "2,64,00,000",
+            "Shares bid for": "81,57,760",
+            "Total Amt* (₹ Cr.)": "46.499"
+          }
+        ],
+        "applications": null
       },
       "leadManager": "Choice Capital",
       "symbols": {
@@ -132,7 +234,7 @@
       "ipoId": 2677,
       "name": "Oswal Cables",
       "type": "mainboard",
-      "status": "upcoming",
+      "status": "open",
       "exchange": "BSE, NSE",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
@@ -155,11 +257,62 @@
         "value": null,
         "percent": 7.55,
         "xLot": null,
-        "updatedOn": "27-Dec 23:37"
+        "updatedOn": "28-Dec 10:37"
       },
       "subscription": {
-        "total": null,
-        "byCategory": []
+        "total": 0.09,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "1,23,11,365",
+            "Shares bid for": "1,23,11,365",
+            "Total Amt* (₹ Cr.)": "130.500"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.00",
+            "Shares Offered*": "1,23,11,365",
+            "Shares bid for": "0",
+            "Total Amt* (₹ Cr.)": "0"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "0.09",
+            "Shares Offered*": "61,55,682",
+            "Shares bid for": "5,43,132",
+            "Total Amt* (₹ Cr.)": "5.757"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "0.07",
+            "Shares Offered*": "41,03,788",
+            "Shares bid for": "2,99,625",
+            "Total Amt* (₹ Cr.)": "3.176"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "0.12",
+            "Shares Offered*": "20,51,894",
+            "Shares bid for": "2,43,507",
+            "Total Amt* (₹ Cr.)": "2.581"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "0.17",
+            "Shares Offered*": "1,43,63,260",
+            "Shares bid for": "24,23,367",
+            "Total Amt* (₹ Cr.)": "25.688"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "0.09",
+            "Shares Offered*": "3,28,30,307",
+            "Shares bid for": "29,66,499",
+            "Total Amt* (₹ Cr.)": "31.445"
+          }
+        ],
+        "applications": null
       },
       "leadManager": "Pantomath Capital",
       "symbols": {
@@ -184,7 +337,7 @@
       "ipoId": 3330,
       "name": "Conceptia Technologies",
       "type": "sme",
-      "status": "upcoming",
+      "status": "open",
       "exchange": "NSE SME",
       "pricingMethod": "Bookbuilding",
       "priceBand": {
@@ -205,13 +358,71 @@
       },
       "gmp": {
         "value": null,
-        "percent": 61.73,
+        "percent": 51.85,
         "xLot": null,
-        "updatedOn": "27-Dec 23:37"
+        "updatedOn": "28-Dec 10:37"
       },
       "subscription": {
-        "total": null,
-        "byCategory": []
+        "total": 3.97,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "7,36,000",
+            "Shares bid for": "7,36,000",
+            "Total Amt* (₹ Cr.)": "5.962"
+          },
+          {
+            "Category": "Market Maker",
+            "Subscription (x)": "1",
+            "Shares Offered*": "1,31,200",
+            "Shares bid for": "1,31,200",
+            "Total Amt* (₹ Cr.)": "1.063"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.00",
+            "Shares Offered*": "4,92,800",
+            "Shares bid for": "0",
+            "Total Amt* (₹ Cr.)": "0"
+          },
+          {
+            "Category": "NII***",
+            "Subscription (x)": "4.85",
+            "Shares Offered*": "3,74,400",
+            "Shares bid for": "18,14,400",
+            "Total Amt* (₹ Cr.)": "14.697"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "4.85",
+            "Shares Offered*": "2,49,600",
+            "Shares bid for": "12,09,600",
+            "Total Amt* (₹ Cr.)": "9.798"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "4.85",
+            "Shares Offered*": "1,24,800",
+            "Shares bid for": "6,04,800",
+            "Total Amt* (₹ Cr.)": "4.899"
+          },
+          {
+            "Category": "Individual Investors",
+            "Subscription (x)": "5.84",
+            "Shares Offered*": "8,67,200",
+            "Shares bid for": "50,65,600",
+            "Total Amt* (₹ Cr.)": "41.031"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "3.97",
+            "Shares Offered*": "17,34,400",
+            "Shares bid for": "68,80,000",
+            "Total Amt* (₹ Cr.)": "55.728"
+          }
+        ],
+        "applications": null
       },
       "leadManager": "GYR Capital",
       "symbols": {

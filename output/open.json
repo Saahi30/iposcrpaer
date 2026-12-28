@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-27T21:58:37+00:00",
+  "scrapedAt": "2026-12-28T05:27:39+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
     "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
@@ -14,12 +14,432 @@
     "limit": null
   },
   "summary": {
-    "open": 0,
+    "open": 4,
     "upcoming": 0,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 0
+    "total": 4
   },
-  "ipos": []
+  "ipos": [
+    {
+      "slug": "transline-technologies-ipo",
+      "ipoId": 2575,
+      "name": "Transline Technologies",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 252.0,
+        "max": 265.0,
+        "display": "₹252–265"
+      },
+      "lotSize": 56,
+      "issueSize": "₹429.07 Cr",
+      "issueSizeCr": 429.07,
+      "freshIssueCr": null,
+      "ofsCr": 429.07,
+      "dates": {
+        "open": "2026-12-28",
+        "close": "2026-12-30",
+        "allotment": "2026-12-31",
+        "listing": "2027-01-04"
+      },
+      "gmp": {
+        "value": null,
+        "percent": 4.53,
+        "xLot": null,
+        "updatedOn": "28-Dec 10:37"
+      },
+      "subscription": {
+        "total": 0.22,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "48,57,450",
+            "Shares bid for": "48,57,450",
+            "Total Amt* (₹ Cr.)": "128.722"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.00",
+            "Shares Offered*": "32,38,300",
+            "Shares bid for": "0",
+            "Total Amt* (₹ Cr.)": "0"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "0.64",
+            "Shares Offered*": "24,28,725",
+            "Shares bid for": "15,52,992",
+            "Total Amt* (₹ Cr.)": "41.154"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "0.89",
+            "Shares Offered*": "16,19,150",
+            "Shares bid for": "14,45,752",
+            "Total Amt* (₹ Cr.)": "38.312"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "0.13",
+            "Shares Offered*": "8,09,575",
+            "Shares bid for": "1,07,240",
+            "Total Amt* (₹ Cr.)": "2.842"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "0.16",
+            "Shares Offered*": "56,67,025",
+            "Shares bid for": "8,95,832",
+            "Total Amt* (₹ Cr.)": "23.740"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "0.22",
+            "Shares Offered*": "1,13,34,050",
+            "Shares bid for": "24,48,824",
+            "Total Amt* (₹ Cr.)": "64.894"
+          }
+        ],
+        "applications": null
+      },
+      "leadManager": "Motilal Oswal Investment",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/transline-technologies-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/transline-technologies-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=transline-technologies-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
+        "gmp": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/"
+      },
+      "gmpId": 1863,
+      "about": "Incorporated on February 2, 2001, Transline Technologies Limited is a technology-solutions provider engaged in designing, developing and deploying integrated security and surveillance systems, biometric authentication platforms and artificial intelligence-driven software products. The Company offers a diversified portfolio of solutions across video surveillance, biometric systems, IT infrastructure, software and technical services. Its video surveillance solutions include high-definition IP came",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    },
+    {
+      "slug": "shriram-food-industry-ipo",
+      "ipoId": 2613,
+      "name": "Shriram Food Industry",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 52.0,
+        "max": 57.0,
+        "display": "₹52–57"
+      },
+      "lotSize": 260,
+      "issueSize": "₹150.43 Cr",
+      "issueSizeCr": 150.43,
+      "freshIssueCr": 120.79,
+      "ofsCr": 29.64,
+      "dates": {
+        "open": "2026-12-28",
+        "close": "2026-12-30",
+        "allotment": "2026-12-31",
+        "listing": "2027-01-04"
+      },
+      "gmp": {
+        "value": null,
+        "percent": 7.89,
+        "xLot": null,
+        "updatedOn": "28-Dec 10:37"
+      },
+      "subscription": {
+        "total": 0.31,
+        "byCategory": [
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.00",
+            "Shares Offered*": "2,63,000",
+            "Shares bid for": "0",
+            "Total Amt* (₹ Cr.)": "0"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "0.89",
+            "Shares Offered*": "76,27,000",
+            "Shares bid for": "68,05,760",
+            "Total Amt* (₹ Cr.)": "38.793"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "1.27",
+            "Shares Offered*": "50,84,667",
+            "Shares bid for": "64,35,520",
+            "Total Amt* (₹ Cr.)": "36.682"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "0.15",
+            "Shares Offered*": "25,42,333",
+            "Shares bid for": "3,70,240",
+            "Total Amt* (₹ Cr.)": "2.110"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "0.07",
+            "Shares Offered*": "1,84,10,000",
+            "Shares bid for": "13,37,440",
+            "Total Amt* (₹ Cr.)": "7.623"
+          },
+          {
+            "Category": "Employees",
+            "Subscription (x)": "0.15",
+            "Shares Offered*": "1,00,000",
+            "Shares bid for": "14,560",
+            "Total Amt* (₹ Cr.)": "0.083"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "0.31",
+            "Shares Offered*": "2,64,00,000",
+            "Shares bid for": "81,57,760",
+            "Total Amt* (₹ Cr.)": "46.499"
+          }
+        ],
+        "applications": null
+      },
+      "leadManager": "Choice Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/shriram-food-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/shriram-food-industry-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=shriram-food-industry-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
+        "gmp": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/"
+      },
+      "gmpId": 1893,
+      "about": "Incorporated on January 22, 2014, Shriram Food Industry Limited is primarily engaged in the export of rice to international markets through a business-to-business (B2B) model. The Company engaged in various sectors, including steel, scrap metal recycling, power generation, mineral exploration and food processing. The Company represents the Group's presence in the agri-commodity sector, with a focus on the rice industry. The Company's product portfolio includes Parboiled Rice, White Rice and 100%",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "oswal-cables-ipo",
+      "ipoId": 2677,
+      "name": "Oswal Cables",
+      "type": "mainboard",
+      "status": "open",
+      "exchange": "BSE, NSE",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 100.0,
+        "max": 106.0,
+        "display": "₹100–106"
+      },
+      "lotSize": 141,
+      "issueSize": "₹435.00 Cr",
+      "issueSizeCr": 435.0,
+      "freshIssueCr": 300.0,
+      "ofsCr": 135.0,
+      "dates": {
+        "open": "2026-12-28",
+        "close": "2026-12-30",
+        "allotment": "2026-12-31",
+        "listing": "2027-01-04"
+      },
+      "gmp": {
+        "value": null,
+        "percent": 7.55,
+        "xLot": null,
+        "updatedOn": "28-Dec 10:37"
+      },
+      "subscription": {
+        "total": 0.09,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "1,23,11,365",
+            "Shares bid for": "1,23,11,365",
+            "Total Amt* (₹ Cr.)": "130.500"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.00",
+            "Shares Offered*": "1,23,11,365",
+            "Shares bid for": "0",
+            "Total Amt* (₹ Cr.)": "0"
+          },
+          {
+            "Category": "NII",
+            "Subscription (x)": "0.09",
+            "Shares Offered*": "61,55,682",
+            "Shares bid for": "5,43,132",
+            "Total Amt* (₹ Cr.)": "5.757"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "0.07",
+            "Shares Offered*": "41,03,788",
+            "Shares bid for": "2,99,625",
+            "Total Amt* (₹ Cr.)": "3.176"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "0.12",
+            "Shares Offered*": "20,51,894",
+            "Shares bid for": "2,43,507",
+            "Total Amt* (₹ Cr.)": "2.581"
+          },
+          {
+            "Category": "Retail",
+            "Subscription (x)": "0.17",
+            "Shares Offered*": "1,43,63,260",
+            "Shares bid for": "24,23,367",
+            "Total Amt* (₹ Cr.)": "25.688"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "0.09",
+            "Shares Offered*": "3,28,30,307",
+            "Shares bid for": "29,66,499",
+            "Total Amt* (₹ Cr.)": "31.445"
+          }
+        ],
+        "applications": null
+      },
+      "leadManager": "Pantomath Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/oswal-cables-logo.jpg",
+      "hasDetail": true,
+      "detailPath": "details/oswal-cables-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=oswal-cables-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
+        "gmp": "https://www.investorgain.com/gmp/oswal-cables-ipo/1942/"
+      },
+      "gmpId": 1942,
+      "about": "Incorporated on September 6, 1971, Oswal Cables Limited is an integrated manufacturer of high-voltage conductors and cables, catering to the energy transmission and distribution industry, renewable energy integration, railways and industrial applications. Its products are designed for voltage applications of up to 765 kV. The Company's product portfolio includes standard conductors, advanced conductors, aerial bunched cables, low-voltage energy cables, railway signalling cables, service drop cab",
+      "registrar": "MUFG Intime India Pvt.Ltd."
+    },
+    {
+      "slug": "conceptia-technologies-ipo",
+      "ipoId": 3330,
+      "name": "Conceptia Technologies",
+      "type": "sme",
+      "status": "open",
+      "exchange": "NSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 77.0,
+        "max": 81.0,
+        "display": "₹77–81"
+      },
+      "lotSize": 1600,
+      "issueSize": "₹21.07 Cr",
+      "issueSizeCr": 21.07,
+      "freshIssueCr": 20.01,
+      "ofsCr": null,
+      "dates": {
+        "open": "2026-12-28",
+        "close": "2026-12-30",
+        "allotment": "2026-12-31",
+        "listing": "2027-01-04"
+      },
+      "gmp": {
+        "value": null,
+        "percent": 51.85,
+        "xLot": null,
+        "updatedOn": "28-Dec 10:37"
+      },
+      "subscription": {
+        "total": 3.97,
+        "byCategory": [
+          {
+            "Category": "Anchor",
+            "Subscription (x)": "1",
+            "Shares Offered*": "7,36,000",
+            "Shares bid for": "7,36,000",
+            "Total Amt* (₹ Cr.)": "5.962"
+          },
+          {
+            "Category": "Market Maker",
+            "Subscription (x)": "1",
+            "Shares Offered*": "1,31,200",
+            "Shares bid for": "1,31,200",
+            "Total Amt* (₹ Cr.)": "1.063"
+          },
+          {
+            "Category": "QIB (Ex Anchor)",
+            "Subscription (x)": "0.00",
+            "Shares Offered*": "4,92,800",
+            "Shares bid for": "0",
+            "Total Amt* (₹ Cr.)": "0"
+          },
+          {
+            "Category": "NII***",
+            "Subscription (x)": "4.85",
+            "Shares Offered*": "3,74,400",
+            "Shares bid for": "18,14,400",
+            "Total Amt* (₹ Cr.)": "14.697"
+          },
+          {
+            "Category": "bNII (> ₹10L)",
+            "Subscription (x)": "4.85",
+            "Shares Offered*": "2,49,600",
+            "Shares bid for": "12,09,600",
+            "Total Amt* (₹ Cr.)": "9.798"
+          },
+          {
+            "Category": "sNII (< ₹10L)",
+            "Subscription (x)": "4.85",
+            "Shares Offered*": "1,24,800",
+            "Shares bid for": "6,04,800",
+            "Total Amt* (₹ Cr.)": "4.899"
+          },
+          {
+            "Category": "Individual Investors",
+            "Subscription (x)": "5.84",
+            "Shares Offered*": "8,67,200",
+            "Shares bid for": "50,65,600",
+            "Total Amt* (₹ Cr.)": "41.031"
+          },
+          {
+            "Category": "Total **",
+            "Subscription (x)": "3.97",
+            "Shares Offered*": "17,34,400",
+            "Shares bid for": "68,80,000",
+            "Total Amt* (₹ Cr.)": "55.728"
+          }
+        ],
+        "applications": null
+      },
+      "leadManager": "GYR Capital",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/conceptia-ipo-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/conceptia-technologies-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=conceptia-technologies-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
+        "gmp": "https://www.investorgain.com/gmp/conceptia-technologies-ipo/2488/"
+      },
+      "gmpId": 2488,
+      "about": "Incorporated on June 17, 2004, Conceptia Technologies Limited is an engineering technology company with its foundation in naval architecture and marine engineering services. It provides engineering services, engineering software, digital solutions and skilled technical manpower to customers across the marine, shipbuilding, aerospace and defence, engineering, energy and manufacturing sectors. The Company operates through four specialised divisions: C-Marine, C-Konnect, C-MPower and CM Techno. C-M",
+      "registrar": "Integrated Registry Management Services Pvt.Ltd."
+    }
+  ]
 }
