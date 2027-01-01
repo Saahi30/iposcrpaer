@@ -1,9 +1,9 @@
 {
-  "scrapedAt": "2026-12-31T23:17:09+00:00",
+  "scrapedAt": "2027-01-01T05:57:21+00:00",
   "source": "https://www.chittorgarh.com/",
   "feeds": {
-    "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/12/2026/2026-27/0/all/0?search=&v=14-08",
-    "gmp": "https://webnodejs.investorgain.com/cloud/v2/report/data-read/331/1/12/2026/2026-27/0/all?search="
+    "list": "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/1/1/2027/2026-27/0/all/0?search=&v=14-08",
+    "gmp": "https://webnodejs.investorgain.com/cloud/v2/report/data-read/331/1/1/2027/2026-27/0/all?search="
   },
   "filters": {
     "status": [
@@ -15,11 +15,64 @@
   },
   "summary": {
     "open": 0,
-    "upcoming": 0,
+    "upcoming": 1,
     "closed": 0,
     "listed": 0,
     "other": 0,
-    "total": 0
+    "total": 1
   },
-  "ipos": []
+  "ipos": [
+    {
+      "slug": "nexa-defence-ipo",
+      "ipoId": 3285,
+      "name": "Nexa Defence",
+      "type": "sme",
+      "status": "upcoming",
+      "exchange": "NSE SME",
+      "pricingMethod": "Bookbuilding",
+      "priceBand": {
+        "min": 119.0,
+        "max": 125.0,
+        "display": "₹119–125"
+      },
+      "lotSize": 1000,
+      "issueSize": "₹42.05 Cr",
+      "issueSizeCr": 42.05,
+      "freshIssueCr": 39.53,
+      "ofsCr": null,
+      "dates": {
+        "open": "2027-01-07",
+        "close": "2027-01-11",
+        "allotment": "2027-01-12",
+        "listing": "2027-01-14"
+      },
+      "gmp": {
+        "value": null,
+        "percent": 0.0,
+        "xLot": null,
+        "updatedOn": "1-Jan 10:59"
+      },
+      "subscription": {
+        "total": null,
+        "byCategory": []
+      },
+      "leadManager": "Diggi Corporate Advisors",
+      "symbols": {
+        "isin": null,
+        "bse": null,
+        "nse": null
+      },
+      "logo": "https://www.chittorgarh.net/images/ipo/nexa-logo.png",
+      "hasDetail": true,
+      "detailPath": "details/nexa-defence-ipo.json",
+      "urls": {
+        "local": "./ipo.html?slug=nexa-defence-ipo",
+        "chittorgarh": "https://www.chittorgarh.com/ipo/nexa-defence-ipo/3285/",
+        "gmp": "https://www.investorgain.com/gmp/nexa-defence-ipo/2439/"
+      },
+      "gmpId": 2439,
+      "about": "Incorporated on March 7, 2025, Nexa Defence (I) Limited. The Company is an engineering-driven manufacturing company engaged in the design, development, manufacturing, assembly, indigenisation, testing, supply and servicing of Ground Support Equipment (GSE), Test Rigs and Test Benches, and Test Equipment for the aerospace and defence sectors. Its product portfolio includes a diverse range of specialised equipment such as aircraft towbars, hydraulic servicing trolleys, ground power units, weapon l",
+      "registrar": "Bigshare Services Pvt.Ltd."
+    }
+  ]
 }
