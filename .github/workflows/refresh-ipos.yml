@@ -48,6 +48,9 @@ jobs:
             --calendar-out output/ipo-calendar.json \
             --timetable-out output/ipo-timetable.json
 
+      - name: Build past-IPO archive
+        run: python build_archive.py
+
       - name: Commit refreshed data
         id: commit
         run: |
